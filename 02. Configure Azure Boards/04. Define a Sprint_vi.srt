@@ -1,0 +1,575 @@
+1
+00:00:00,000 --> 00:00:02,000
+(âm thanh đồ họa lướt qua)
+
+2
+00:00:02,000 --> 00:00:04,000
+: Một trong những điều thú vị
+
+3
+00:00:04,000 --> 00:00:08,000
+về Azure DevOps là nó đại diện cho sự giao thoa
+
+4
+00:00:08,000 --> 00:00:10,000
+của nhiều lĩnh vực khác nhau.
+
+5
+00:00:10,000 --> 00:00:13,000
+Đó là nơi hoạt động và phát triển phần mềm,
+
+6
+00:00:13,000 --> 00:00:15,000
+và quản lý dự án cùng kết hợp lại.
+
+7
+00:00:15,000 --> 00:00:17,000
+Ít nhất đó là điều thú vị về,
+
+8
+00:00:17,000 --> 00:00:18,000
+và một trong những điều thú vị
+
+9
+00:00:18,000 --> 00:00:20,000
+về nó đối với tôi, bạn có thể không đồng ý,
+
+10
+00:00:20,000 --> 00:00:22,000
+bạn có thể nghĩ rằng nó quá tải hoặc khó hiểu,
+
+11
+00:00:22,000 --> 00:00:25,000
+và tôi chắc chắn hiểu quan điểm đó.
+
+12
+00:00:25,000 --> 00:00:27,000
+Khi chúng ta làm việc với Azure Boards,
+
+13
+00:00:27,000 --> 00:00:31,000
+chúng ta chắc chắn đang làm việc với quản lý dự án
+
+14
+00:00:31,000 --> 00:00:33,000
+trong lĩnh vực phát triển phần mềm.
+
+15
+00:00:33,000 --> 00:00:35,000
+Cái gì sẽ được hoàn thành?
+
+16
+00:00:35,000 --> 00:00:36,000
+Sẽ mất bao lâu?
+
+17
+00:00:36,000 --> 00:00:38,000
+Sản phẩm bàn giao sẽ là gì?
+
+18
+00:00:38,000 --> 00:00:40,000
+Đây là những loại điều được hỏi,
+
+19
+00:00:40,000 --> 00:00:42,000
+những loại câu hỏi được hỏi, và những loại
+
+20
+00:00:42,000 --> 00:00:47,000
+công việc được theo dõi bằng Azure DevOps Board.
+
+21
+00:00:47,000 --> 00:00:50,000
+Và trong bài học này, chúng ta sẽ định nghĩa một sprint.
+
+22
+00:00:50,000 --> 00:00:52,000
+Vì vậy, nếu bạn đến từ nền tảng quản lý dự án,
+
+23
+00:00:52,000 --> 00:00:54,000
+bạn chắc chắn biết sprint là gì.
+
+24
+00:00:54,000 --> 00:00:56,000
+Nhưng đối với những người không quen thuộc
+
+25
+00:00:56,000 --> 00:00:58,000
+với thuật ngữ này, hoặc có thể mới tiếp cận DevOps
+
+26
+00:00:58,000 --> 00:01:01,000
+lần đầu, sprint là
+
+27
+00:01:01,000 --> 00:01:04,000
+một khoảng thời gian có giới hạn thời gian
+
+28
+00:01:04,000 --> 00:01:07,000
+khi một nhóm hoàn thành một lượng công việc đã lên kế hoạch.
+
+29
+00:01:07,000 --> 00:01:10,000
+Vì vậy, khi chúng ta định nghĩa các tác vụ mà chúng ta đang làm,
+
+30
+00:01:10,000 --> 00:01:14,000
+hoặc các vấn đề mà chúng ta sẽ viết mã
+
+31
+00:01:14,000 --> 00:01:18,000
+để giải quyết, sprint giống như một
+
+32
+00:01:18,000 --> 00:01:20,000
+thực thể tổ chức nói rằng, được rồi, hãy thu thập
+
+33
+00:01:20,000 --> 00:01:23,000
+tất cả những thứ này lại, và chúng ta hãy làm việc với những thứ này
+
+34
+00:01:23,000 --> 00:01:24,000
+trong một thời gian ngắn.
+
+35
+00:01:24,000 --> 00:01:26,000
+Vì vậy, thường thì khoảng thời gian đó, tùy thuộc vào công ty
+
+36
+00:01:26,000 --> 00:01:30,000
+hoặc tổ chức, là một tuần, hai tuần, ba tuần.
+
+37
+00:01:30,000 --> 00:01:34,000
+Phổ biến nhất, tôi phải nói là khoảng hai tuần cho hầu hết các sprint.
+
+38
+00:01:34,000 --> 00:01:38,000
+Vì vậy, điều mà các nhà quản lý dự án thích ở sprint
+
+39
+00:01:38,000 --> 00:01:41,000
+là, đó là một cách để xác định đây là công việc
+
+40
+00:01:41,000 --> 00:01:42,000
+sẽ được thực hiện.
+
+41
+00:01:42,000 --> 00:01:45,000
+Đó là một cách để chia nhỏ các dự án lớn
+
+42
+00:01:45,000 --> 00:01:49,000
+thành các phần công việc nhỏ hơn, và sau đó bạn có thời hạn
+
+43
+00:01:49,000 --> 00:01:52,000
+hoặc sản phẩm bàn giao trong các phần công việc nhỏ hơn đó.
+
+44
+00:01:52,000 --> 00:01:54,000
+Vì vậy, chúng ta không phải hoàn thành toàn bộ dự án.
+
+45
+00:01:54,000 --> 00:01:56,000
+Toàn bộ dự án có thể mất vài tháng
+
+46
+00:01:56,000 --> 00:01:58,000
+hoặc đôi khi vài năm,
+
+47
+00:01:59,000 --> 00:02:01,000
+nhưng chúng ta có một bộ các công việc được xác định,
+
+48
+00:02:01,000 --> 00:02:03,000
+một bộ sản phẩm bàn giao được xác định sẽ được thực hiện
+
+49
+00:02:03,000 --> 00:02:05,000
+trong một khoảng thời gian cố định.
+
+50
+00:02:05,000 --> 00:02:07,000
+Bây giờ, tại sao chúng ta lại nói về nó bây giờ?
+
+51
+00:02:07,000 --> 00:02:09,000
+Lý do là vì bạn có thể lên kế hoạch cho các sprint
+
+52
+00:02:09,000 --> 00:02:11,000
+bằng Azure DevOps Board.
+
+53
+00:02:11,000 --> 00:02:13,000
+Vì vậy, hãy xem xét điều đó ngay bây giờ.
+
+54
+00:02:13,000 --> 00:02:16,000
+Bây giờ, ngay cả khi chúng ta đang sử dụng quy trình làm việc cơ bản,
+
+55
+00:02:16,000 --> 00:02:19,000
+mà chúng ta đã chọn khi thiết lập tổ chức,
+
+56
+00:02:19,000 --> 00:02:21,000
+hãy nhớ, và như bạn sẽ thấy ngay sau đây, điều này được thực hiện
+
+57
+00:02:21,000 --> 00:02:25,000
+ở cấp độ tổ chức, không phải cấp độ dự án.
+
+58
+00:02:25,000 --> 00:02:27,000
+Ngay cả khi chúng ta đang làm việc với bảng dự án,
+
+59
+00:02:27,000 --> 00:02:30,000
+mỗi dự án sẽ có bảng của riêng mình.
+
+60
+00:02:30,000 --> 00:02:33,000
+Nếu bạn bật tính năng đó, bạn không nhất thiết phải bật nó.
+
+61
+00:02:33,000 --> 00:02:37,000
+Nhưng ngay cả khi bạn làm bảng cơ bản nhất có thể tưởng tượng được,
+
+62
+00:02:37,000 --> 00:02:39,000
+như bảng tôi đã thiết lập ở đây,
+
+63
+00:02:39,000 --> 00:02:43,000
+với một mục đã đi từ "cần làm" sang "đang làm" sang "hoàn thành",
+
+64
+00:02:43,000 --> 00:02:46,000
+bạn vẫn có công việc được tổ chức
+
+65
+00:02:46,000 --> 00:02:49,000
+trong một container tổ chức của sprint.
+
+66
+00:02:49,000 --> 00:02:52,000
+Và nếu tôi nhấp vào sprint, tôi có thể thấy các mục công việc đó.
+
+67
+00:02:52,000 --> 00:02:55,000
+Đây là mục công việc được tổ chức trên bảng tác vụ.
+
+68
+00:02:55,000 --> 00:02:58,000
+Nhưng về vị trí của sprint, bạn đang nhìn
+
+69
+00:02:58,000 --> 00:03:01,000
+vào sprint, ngay cả khi bạn có thể không thấy nó ngay lập tức,
+
+70
+00:03:01,000 --> 00:03:03,000
+nó nằm ở phía bên phải này.
+
+71
+00:03:03,000 --> 00:03:08,000
+Vì dự án này trải dài nhiều tuần và nhiều tháng,
+
+72
+00:03:08,000 --> 00:03:11,000
+chúng ta có thể muốn tổ chức công việc cần thực hiện
+
+73
+00:03:11,000 --> 00:03:14,000
+bằng cách tiếp tục thêm các sprint.
+
+74
+00:03:14,000 --> 00:03:17,000
+Hoặc trong trường hợp sprint một, bạn có thể muốn đổi tên nó.
+
+75
+00:03:17,000 --> 00:03:21,000
+Vì vậy, ngay cả khi bạn muốn lên kế hoạch cho sprint của mình,
+
+76
+00:03:21,000 --> 00:03:23,000
+và sprint sẽ không diễn ra trong hai tháng nữa,
+
+77
+00:03:23,000 --> 00:03:24,000
+bạn vẫn có thể lên kế hoạch cho nó
+
+78
+00:03:24,000 --> 00:03:26,000
+và chỉ cần tạo container trống
+
+79
+00:03:26,000 --> 00:03:29,000
+cho sprint, và chỉ cần đặt tên cho sprint,
+
+80
+00:03:29,000 --> 00:03:32,000
+ngày bắt đầu và kết thúc, và sau đó là vị trí,
+
+81
+00:03:32,000 --> 00:03:35,000
+sprint này sẽ thuộc về dự án nào?
+
+82
+00:03:35,000 --> 00:03:37,000
+Vì vậy, việc tạo
+
+83
+00:03:37,000 --> 00:03:41,000
+container tổ chức mới cho các mục công việc của bạn là rất, rất đơn giản.
+
+84
+00:03:41,000 --> 00:03:43,000
+Bây giờ, điều khác bạn nên biết
+
+85
+00:03:43,000 --> 00:03:46,000
+về sprint là nó thường được sử dụng nhất
+
+86
+00:03:46,000 --> 00:03:51,000
+bởi các nhà quản lý dự án hoặc chủ sở hữu sản phẩm khi họ nói
+
+87
+00:03:51,000 --> 00:03:54,000
+về quy trình phát triển phần mềm Agile,
+
+88
+00:03:54,000 --> 00:03:56,000
+hoặc họ đang đề cập đến các nhóm Scrum.
+
+89
+00:03:56,000 --> 00:03:59,000
+Bây giờ, điều này giới thiệu một chủ đề mà chúng ta có thể đi sâu vào,
+
+90
+00:03:59,000 --> 00:04:02,000
+và chúng ta có thể ở đây thêm một giờ nữa.
+
+91
+00:04:02,000 --> 00:04:04,000
+Và nếu bạn là một nhà quản lý dự án ngay bây giờ,
+
+92
+00:04:04,000 --> 00:04:05,000
+bạn sẽ nghĩ, vâng, vâng, tôi hiểu rồi,
+
+93
+00:04:05,000 --> 00:04:07,000
+tôi sống và thở với những điều này mỗi ngày.
+
+94
+00:04:07,000 --> 00:04:10,000
+Về việc định nghĩa sprint của bạn
+
+95
+00:04:10,000 --> 00:04:15,000
+trong quy trình làm việc Agile hoặc Scrum, tôi chỉ muốn nhắc lại
+
+96
+00:04:15,000 --> 00:04:18,000
+rằng bạn có thể thay đổi ý định của mình về việc sử dụng cơ bản
+
+97
+00:04:18,000 --> 00:04:22,000
+hoặc Agile, hoặc Scrum bằng cách truy cập cài đặt tổ chức,
+
+98
+00:04:22,000 --> 00:04:25,000
+đây là một cách để thực hiện, để bạn có thể khám phá các cài đặt
+
+99
+00:04:25,000 --> 00:04:28,000
+của bảng của mình, cấu hình dự án.
+
+100
+00:04:28,000 --> 00:04:31,000
+Và đây là một cách khác để xem các sprint
+
+101
+00:04:31,000 --> 00:04:33,000
+và mở rộng các sprint khác nhau đã được thực hiện.
+
+102
+00:04:33,000 --> 00:04:35,000
+Nhưng bạn sẽ nhận thấy ở đây rằng các dự án, thường thì
+
+103
+00:04:35,000 --> 00:04:38,000
+quy trình cơ bản để tùy chỉnh các loại mục công việc của bạn
+
+104
+00:04:38,000 --> 00:04:40,000
+đi tới trang tùy chỉnh quy trình.
+
+105
+00:04:40,000 --> 00:04:41,000
+Nếu bạn nhấp vào đó,
+
+106
+00:04:41,000 --> 00:04:45,000
+nó sẽ đưa bạn đến cài đặt tổ chức.
+
+107
+00:04:45,000 --> 00:04:46,000
+Và như tôi vừa đề cập,
+
+108
+00:04:46,000 --> 00:04:51,000
+đây là nơi chúng ta xác định các loại mục công việc, quy trình bảng,
+
+109
+00:04:52,000 --> 00:04:55,000
+và nếu tôi nhấp vào quy trình ở đây,
+
+110
+00:04:55,000 --> 00:04:59,000
+bây giờ tôi có thể chuyển từ cơ bản sang Agile,
+
+111
+00:04:59,000 --> 00:05:02,000
+sang Scrum và có các loại mục công việc khác nhau xuất hiện
+
+112
+00:05:02,000 --> 00:05:04,000
+khi tôi tạo các mục công việc của mình.
+
+113
+00:05:04,000 --> 00:05:08,000
+Bây giờ, tôi cũng muốn chỉ ra rằng về mặt kỹ thuật,
+
+114
+00:05:08,000 --> 00:05:12,000
+Agile không phải là một quy trình, nó giống một triết lý hơn.
+
+115
+00:05:12,000 --> 00:05:17,000
+Scrum là khuôn khổ phù hợp chặt chẽ với phương pháp phát triển phần mềm Agile
+
+116
+00:05:17,000 --> 00:05:19,000
+triết lý phát triển phần mềm Agile
+
+117
+00:05:19,000 --> 00:05:21,000
+lặp lại nhanh chóng trên phần mềm.
+
+118
+00:05:21,000 --> 00:05:23,000
+Nhưng tất nhiên, sự khác biệt
+
+119
+00:05:23,000 --> 00:05:26,000
+đặc biệt là khi chúng ta xử lý DevOps, là về mặt lý thuyết.
+
+120
+00:05:26,000 --> 00:05:30,000
+Điều tôi khuyên là với điều này được ghi nhớ rõ ràng,
+
+121
+00:05:30,000 --> 00:05:33,000
+bạn có thể chuyển sang Scrum.
+
+122
+00:05:33,000 --> 00:05:34,000
+Và bạn có thể thấy các loại
+
+123
+00:05:34,000 --> 00:05:39,000
+mục công việc có thể tạo khi bạn sử dụng Scrum
+
+124
+00:05:39,000 --> 00:05:41,000
+làm quy trình công việc trong Azure DevOps.
+
+125
+00:05:41,000 --> 00:05:43,000
+Vì vậy, đó là một cái nhìn nhanh
+
+126
+00:05:43,000 --> 00:05:46,000
+về các quy trình khác nhau bạn có thể sử dụng,
+
+127
+00:05:46,000 --> 00:05:47,000
+và các mục khác nhau bạn có thể tạo.
+
+128
+00:05:47,000 --> 00:05:50,000
+Và nếu bạn là người có chức danh là Scrum Master,
+
+129
+00:05:50,000 --> 00:05:52,000
+bạn sẽ gật đầu và nói, ồ, tuyệt vời,
+
+130
+00:05:52,000 --> 00:05:55,000
+bây giờ tôi có thể thêm các blocker, tôi có thể ghi lại các mục này.
+
+131
+00:05:55,000 --> 00:05:58,000
+Sau đó, chúng ta có thể bắt đầu làm việc với chúng như một nhóm.
+
+132
+00:05:58,000 --> 00:06:00,000
+Về việc tạo một dự án mới,
+
+133
+00:06:00,000 --> 00:06:02,000
+tất cả những gì bạn phải làm là đến đây.
+
+134
+00:06:02,000 --> 00:06:05,000
+Vì vậy, ngay cả khi bạn có, đây là mặc định, chỉ cần nhấp vào
+
+135
+00:06:05,000 --> 00:06:08,000
+dấu ba chấm, tạo một dự án nhóm mới, đặt tên cho nó,
+
+136
+00:06:08,000 --> 00:06:11,000
+và sau đó bạn sẽ thấy rằng quy trình mục công việc là Scrum.
+
+137
+00:06:11,000 --> 00:06:12,000
+Bây giờ, chúng ta sẽ không biến điều này
+
+138
+00:06:12,000 --> 00:06:15,000
+thành một lớp học về các khuôn khổ quản lý dự án.
+
+139
+00:06:15,000 --> 00:06:19,000
+Có các khóa học khác trong thư viện đi sâu vào Agile
+
+140
+00:06:19,000 --> 00:06:22,000
+và Scrum chi tiết hơn nhiều.
+
+141
+00:06:22,000 --> 00:06:23,000
+Nhưng tôi muốn dành một chút thời gian
+
+142
+00:06:23,000 --> 00:06:25,000
+và thực hiện một số thao tác nhấp nút liên quan
+
+143
+00:06:25,000 --> 00:06:28,000
+đến việc xác định các tính năng và epic của bạn,
+
+144
+00:06:28,000 --> 00:06:30,000
+và chúng ta sẽ làm điều đó trong bài học tiếp theo.

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:03,000
+: Vì vậy, mục đích của bài học này là để bạn biết
+
+2
+00:00:03,000 --> 00:00:08,000
+rằng tôi muốn áp dụng cách tiếp cận DevOps cho khóa học này.
+
+3
+00:00:08,000 --> 00:00:11,000
+Có rất nhiều hướng đi
+
+4
+00:00:11,000 --> 00:00:14,000
+mà chúng ta có thể thực hiện để xây dựng dựa trên nền tảng này
+
+5
+00:00:14,000 --> 00:00:18,000
+và tôi muốn lắng nghe ý kiến của bạn về hướng đi đó.
+
+6
+00:00:18,000 --> 00:00:21,000
+Vì vậy, tôi đã đính kèm một khảo sát một câu hỏi cho bài học này.
+
+7
+00:00:21,000 --> 00:00:23,000
+Nếu bạn không muốn làm, cũng không sao, nhưng một lần nữa
+
+8
+00:00:23,000 --> 00:00:26,000
+bạn sẽ chỉ mất 12 giây hoặc ít hơn.
+
+9
+00:00:26,000 --> 00:00:29,000
+Bạn chỉ cần nhấp vào một nút, một trong các phản hồi
+
+10
+00:00:29,000 --> 00:00:33,000
+và điều đó sẽ thực sự giúp tôi tạo ra mô-đun tiếp theo
+
+11
+00:00:33,000 --> 00:00:37,000
+hoặc khóa học tiếp theo phù hợp nhất với bạn.
+
+12
+00:00:37,000 --> 00:00:38,000
+Vậy chúng ta có nên học về Docker không?
+
+13
+00:00:38,000 --> 00:00:40,000
+Chúng ta có nên học về chứng chỉ không?
+
+14
+00:00:40,000 --> 00:00:42,000
+Chúng ta có nên mở rộng hơn nữa về một số
+
+15
+00:00:42,000 --> 00:00:44,000
+chủ đề đã được đề cập trong khóa học này không?
+
+16
+00:00:44,000 --> 00:00:46,000
+Hãy cho tôi biết.
+
+17
+00:00:46,000 --> 00:00:47,000
+Cảm ơn rất nhiều.

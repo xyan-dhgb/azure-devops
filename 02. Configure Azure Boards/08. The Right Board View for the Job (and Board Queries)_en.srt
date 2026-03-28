@@ -1,0 +1,600 @@
+1
+00:00:00,000 --> 00:00:02,000
+(whipping noise)
+
+2
+00:00:02,000 --> 00:00:04,000
+-: Now we have spent time looking at
+
+3
+00:00:04,000 --> 00:00:06,000
+almost all of the nodes
+
+4
+00:00:06,000 --> 00:00:10,000
+under the board's pane in Azure DevOps boards.
+
+5
+00:00:10,000 --> 00:00:13,000
+The only one we haven't looked at so far is queries
+
+6
+00:00:13,000 --> 00:00:15,000
+and I'm gonna point out queries
+
+7
+00:00:15,000 --> 00:00:19,000
+but I'm gonna use it to launch into a larger discussion.
+
+8
+00:00:19,000 --> 00:00:23,000
+You probably can understand very quickly what to do
+
+9
+00:00:23,000 --> 00:00:25,000
+with the queries page if you've used
+
+10
+00:00:25,000 --> 00:00:27,000
+almost any other piece of software
+
+11
+00:00:27,000 --> 00:00:30,000
+for project management or simple data mining
+
+12
+00:00:30,000 --> 00:00:31,000
+or a thousand other things.
+
+13
+00:00:31,000 --> 00:00:35,000
+So again, this is not terribly complicated
+
+14
+00:00:35,000 --> 00:00:37,000
+but you can use queries to do something like
+
+15
+00:00:37,000 --> 00:00:42,000
+run a new query where querying work item type equals
+
+16
+00:00:42,000 --> 00:00:45,000
+any the, let's just say assigned to,
+
+17
+00:00:45,000 --> 00:00:48,000
+and that's going to equal
+
+18
+00:00:48,000 --> 00:00:50,000
+and then search users in groups.
+
+19
+00:00:50,000 --> 00:00:53,000
+Obviously you have tons and tons of choices here
+
+20
+00:00:53,000 --> 00:00:55,000
+but I'll just narrow it down to one user.
+
+21
+00:00:55,000 --> 00:01:00,000
+I will run the query and then these are the results I get.
+
+22
+00:01:00,000 --> 00:01:03,000
+Now notice I'm still on the editor page here,
+
+23
+00:01:03,000 --> 00:01:05,000
+but I can go to the results tab
+
+24
+00:01:05,000 --> 00:01:07,000
+and then start investigating
+
+25
+00:01:07,000 --> 00:01:09,000
+each of the work items in a little more detail.
+
+26
+00:01:09,000 --> 00:01:10,000
+All I have to do is select one,
+
+27
+00:01:10,000 --> 00:01:12,000
+you get the details over here
+
+28
+00:01:12,000 --> 00:01:14,000
+and then the nice thing here is
+
+29
+00:01:14,000 --> 00:01:16,000
+that you can save this query
+
+30
+00:01:16,000 --> 00:01:18,000
+so it can update dynamically
+
+31
+00:01:18,000 --> 00:01:21,000
+if you're trying to find stories that are not finished
+
+32
+00:01:21,000 --> 00:01:25,000
+or stories that have a large number of user points assigned
+
+33
+00:01:25,000 --> 00:01:28,000
+to them that are are behind, whatever,
+
+34
+00:01:28,000 --> 00:01:33,000
+there's a 1,001 uses for queries as you might guess.
+
+35
+00:01:33,000 --> 00:01:35,000
+But you can export it to a CSV,
+
+36
+00:01:35,000 --> 00:01:38,000
+you can save and then email the query if you want to.
+
+37
+00:01:38,000 --> 00:01:41,000
+So if you do something like export the CSV,
+
+38
+00:01:41,000 --> 00:01:44,000
+again a nice project management tool at your disposal
+
+39
+00:01:44,000 --> 00:01:48,000
+if you're using boards for your development work management.
+
+40
+00:01:48,000 --> 00:01:50,000
+So I won't take you through the whole process.
+
+41
+00:01:50,000 --> 00:01:51,000
+You could probably guess what's going to happen
+
+42
+00:01:51,000 --> 00:01:52,000
+if I save this
+
+43
+00:01:52,000 --> 00:01:56,000
+I would save a two row spreadsheet
+
+44
+00:01:56,000 --> 00:01:58,000
+that contains each of these items here,
+
+45
+00:01:58,000 --> 00:02:00,000
+these work items the user story of the feature.
+
+46
+00:02:00,000 --> 00:02:03,000
+You get the idea and you can certainly duplicate this
+
+47
+00:02:03,000 --> 00:02:05,000
+on your own very quickly.
+
+48
+00:02:05,000 --> 00:02:06,000
+As I mentioned,
+
+49
+00:02:06,000 --> 00:02:08,000
+I will use this to launch into
+
+50
+00:02:08,000 --> 00:02:11,000
+a general discussion about picking
+
+51
+00:02:11,000 --> 00:02:14,000
+the best boards tool for the job,
+
+52
+00:02:14,000 --> 00:02:15,000
+whether it be queries,
+
+53
+00:02:15,000 --> 00:02:18,000
+whether it be work items, sprints and so on.
+
+54
+00:02:18,000 --> 00:02:20,000
+So it answers that age old computer question
+
+55
+00:02:20,000 --> 00:02:21,000
+of depends.
+
+56
+00:02:21,000 --> 00:02:23,000
+What is the best tool for the job?
+
+57
+00:02:23,000 --> 00:02:26,000
+It depends on what you're trying to accomplish.
+
+58
+00:02:26,000 --> 00:02:28,000
+So when it comes to queries
+
+59
+00:02:28,000 --> 00:02:31,000
+what you need to remember about queries
+
+60
+00:02:31,000 --> 00:02:34,000
+is that it's a good tool to run simple reports.
+
+61
+00:02:34,000 --> 00:02:37,000
+Certainly you can export a list of items,
+
+62
+00:02:37,000 --> 00:02:38,000
+get them into a spreadsheet,
+
+63
+00:02:38,000 --> 00:02:40,000
+chart them out if you need to.
+
+64
+00:02:40,000 --> 00:02:43,000
+You can also do bulk updates and assign
+
+65
+00:02:43,000 --> 00:02:45,000
+or reassign items.
+
+66
+00:02:45,000 --> 00:02:48,000
+So especially if you're in the role of a scrub master
+
+67
+00:02:48,000 --> 00:02:49,000
+over a development team
+
+68
+00:02:49,000 --> 00:02:52,000
+you can use queries to find items
+
+69
+00:02:52,000 --> 00:02:53,000
+and then reassign them
+
+70
+00:02:53,000 --> 00:02:57,000
+so that work stays on track for the end of a spread.
+
+71
+00:02:57,000 --> 00:02:58,000
+You can also, as you just saw,
+
+72
+00:02:58,000 --> 00:03:02,000
+email a list of work items that remains to be done
+
+73
+00:03:02,000 --> 00:03:04,000
+or just that meet a certain criteria,
+
+74
+00:03:04,000 --> 00:03:06,000
+whatever you determine.
+
+75
+00:03:06,000 --> 00:03:08,000
+In terms of some of the common uses
+
+76
+00:03:08,000 --> 00:03:09,000
+for the work items,
+
+77
+00:03:09,000 --> 00:03:11,000
+this is something that typically
+
+78
+00:03:11,000 --> 00:03:13,000
+would be used to investigate your own work.
+
+79
+00:03:13,000 --> 00:03:16,000
+What are the work items that have been assigned
+
+80
+00:03:16,000 --> 00:03:19,000
+to you or what are the items that you are following.
+
+81
+00:03:19,000 --> 00:03:21,000
+You can follow work items
+
+82
+00:03:21,000 --> 00:03:23,000
+or maybe that you were mentioned.
+
+83
+00:03:23,000 --> 00:03:25,000
+So maybe there's things that need your attention
+
+84
+00:03:25,000 --> 00:03:28,000
+that other people have questions on,
+
+85
+00:03:28,000 --> 00:03:29,000
+mentioned you as a blocker
+
+86
+00:03:29,000 --> 00:03:31,000
+and you can use work items
+
+87
+00:03:31,000 --> 00:03:34,000
+to see work items that were recently viewed,
+
+88
+00:03:34,000 --> 00:03:36,000
+updated, created or completed
+
+89
+00:03:36,000 --> 00:03:38,000
+that are attached to a project.
+
+90
+00:03:38,000 --> 00:03:41,000
+What are some of the best use cases for boards?
+
+91
+00:03:41,000 --> 00:03:42,000
+As you have seen
+
+92
+00:03:42,000 --> 00:03:45,000
+and maybe you use already in your organization,
+
+93
+00:03:45,000 --> 00:03:47,000
+it's a great place to implement Kanban.
+
+94
+00:03:47,000 --> 00:03:50,000
+So whether you're using an agile process
+
+95
+00:03:50,000 --> 00:03:51,000
+or a basic work process,
+
+96
+00:03:51,000 --> 00:03:54,000
+you can see works in progress.
+
+97
+00:03:54,000 --> 00:03:56,000
+That's a big part of Kanban,
+
+98
+00:03:56,000 --> 00:03:58,000
+is it lets you just visualize
+
+99
+00:03:58,000 --> 00:03:59,000
+here's all the work that's moving
+
+100
+00:03:59,000 --> 00:04:01,000
+through the pipeline right now.
+
+101
+00:04:01,000 --> 00:04:04,000
+So that's a great use of a board.
+
+102
+00:04:04,000 --> 00:04:07,000
+So it lets you view the flow of work
+
+103
+00:04:07,000 --> 00:04:08,000
+through your development team
+
+104
+00:04:08,000 --> 00:04:13,000
+and it lets you quickly add items to the product backlog.
+
+105
+00:04:13,000 --> 00:04:15,000
+You saw earlier in the very first example
+
+106
+00:04:15,000 --> 00:04:18,000
+in this section that I just click on new,
+
+107
+00:04:18,000 --> 00:04:20,000
+started typing and as soon as I hit enter,
+
+108
+00:04:20,000 --> 00:04:23,000
+I have added a user story to our backlog.
+
+109
+00:04:23,000 --> 00:04:24,000
+And then finally,
+
+110
+00:04:24,000 --> 00:04:27,000
+boards is a great way to quickly update the status
+
+111
+00:04:27,000 --> 00:04:29,000
+of your backlog items,
+
+112
+00:04:29,000 --> 00:04:31,000
+move them from doing to done
+
+113
+00:04:31,000 --> 00:04:35,000
+or move them from to do to doing.
+
+114
+00:04:35,000 --> 00:04:36,000
+When it comes to backlogs
+
+115
+00:04:36,000 --> 00:04:38,000
+this is a great place to plan a sprint.
+
+116
+00:04:38,000 --> 00:04:41,000
+So this may be a tool that your scrub masters
+
+117
+00:04:41,000 --> 00:04:45,000
+or product owners are going to spend their most time in
+
+118
+00:04:45,000 --> 00:04:48,000
+so they can use it to groom the backlog.
+
+119
+00:04:48,000 --> 00:04:50,000
+So you use it to develop your project plan,
+
+120
+00:04:50,000 --> 00:04:54,000
+move backlog items in some kind of prioritized list
+
+121
+00:04:54,000 --> 00:04:57,000
+and then you can also do some filtering
+
+122
+00:04:57,000 --> 00:05:00,000
+and tagging of work items that are going
+
+123
+00:05:00,000 --> 00:05:02,000
+to be done during a given sprint.
+
+124
+00:05:02,000 --> 00:05:03,000
+And then finally,
+
+125
+00:05:03,000 --> 00:05:05,000
+in terms of the sprints themselves,
+
+126
+00:05:05,000 --> 00:05:07,000
+it's a great place where you go in
+
+127
+00:05:07,000 --> 00:05:09,000
+and implement a scrum framework.
+
+128
+00:05:09,000 --> 00:05:11,000
+You can define what the sprints are,
+
+129
+00:05:11,000 --> 00:05:13,000
+you can name the sprints,
+
+130
+00:05:13,000 --> 00:05:15,000
+time box those sprints,
+
+131
+00:05:15,000 --> 00:05:18,000
+you can then add tasks to backlog items.
+
+132
+00:05:18,000 --> 00:05:22,000
+You can also configure and monitor the team capacity
+
+133
+00:05:22,000 --> 00:05:25,000
+which is a big part of planning a sprint.
+
+134
+00:05:25,000 --> 00:05:27,000
+And then for you scrub masters out there
+
+135
+00:05:27,000 --> 00:05:31,000
+you can also monitor your team's burn down charts.
+
+136
+00:05:31,000 --> 00:05:34,000
+So my parting thought for this section
+
+137
+00:05:34,000 --> 00:05:39,000
+is to keep in mind that Azure DevOps is such a massive tool
+
+138
+00:05:39,000 --> 00:05:41,000
+and DevOps is such a massive subject
+
+139
+00:05:41,000 --> 00:05:43,000
+that it's certainly not feasible
+
+140
+00:05:43,000 --> 00:05:46,000
+or practical to give you some kind
+
+141
+00:05:46,000 --> 00:05:49,000
+of a data dump where we just cover each and every button
+
+142
+00:05:49,000 --> 00:05:53,000
+on each and every panel and each and every screen
+
+143
+00:05:53,000 --> 00:05:56,000
+and dialogue box that you can possibly interact with.
+
+144
+00:05:56,000 --> 00:05:58,000
+You are are not going to use
+
+145
+00:05:58,000 --> 00:06:02,000
+90 to maybe 98%
+
+146
+00:06:02,000 --> 00:06:04,000
+of all of the possibilities of Azure DevOps.
+
+147
+00:06:04,000 --> 00:06:06,000
+The idea here is to build
+
+148
+00:06:06,000 --> 00:06:08,000
+that foundational knowledge
+
+149
+00:06:08,000 --> 00:06:11,000
+and then pick up particular skills
+
+150
+00:06:11,000 --> 00:06:14,000
+that would best suit your development environment.
+

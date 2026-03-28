@@ -1,0 +1,799 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Vậy là chúng ta đã bắt đầu tạo
+
+2
+00:00:04,000 --> 00:00:07,000
+cái mà đáng lẽ là pipeline Azure DevOps đầu tiên của chúng ta
+
+3
+00:00:07,000 --> 00:00:10,000
+bằng cách sử dụng một kho lưu trữ gần như trống.
+
+4
+00:00:10,000 --> 00:00:12,000
+Trong bài học này, chúng ta sẽ tiếp tục điều đó
+
+5
+00:00:12,000 --> 00:00:16,000
+và giải quyết một ví dụ thực tế hơn nhiều
+
+6
+00:00:16,000 --> 00:00:17,000
+và đó là cái này ngay đây
+
+7
+00:00:17,000 --> 00:00:20,000
+trò chơi fletters mà chúng ta đã làm việc
+
+8
+00:00:20,000 --> 00:00:23,000
+với và thiết lập kho lưu trữ cho nó.
+
+9
+00:00:23,000 --> 00:00:26,000
+Vì vậy, đối với cái này, chúng ta chỉ muốn sao chép
+
+10
+00:00:26,000 --> 00:00:27,000
+việc nhấp nút và chỉ cho bạn thấy một số
+
+11
+00:00:27,000 --> 00:00:31,000
+các tùy chọn bạn có trước mặt.
+
+12
+00:00:31,000 --> 00:00:34,000
+Một lần nữa, chúng ta không thể bao gồm mọi trường hợp cụ thể
+
+13
+00:00:34,000 --> 00:00:36,000
+về cách điều này có thể hoạt động
+
+14
+00:00:36,000 --> 00:00:38,000
+nhưng chúng ta có thể hướng bạn đi đúng hướng
+
+15
+00:00:38,000 --> 00:00:41,000
+về việc khám phá những khả năng khác đó
+
+16
+00:00:41,000 --> 00:00:44,000
+sẽ áp dụng được trong môi trường phát triển của bạn.
+
+17
+00:00:44,000 --> 00:00:48,000
+Vậy là chúng ta đã ở phần pipelines, Đã điều hướng đến Builds
+
+18
+00:00:48,000 --> 00:00:50,000
+và tôi có thể nhấp vào đây và tạo một pipeline build mới.
+
+19
+00:00:50,000 --> 00:00:53,000
+Tôi cũng có thể nhập một pipeline
+
+20
+00:00:53,000 --> 00:00:56,000
+và tôi chỉ muốn giới thiệu sơ qua về hình thức của nó.
+
+21
+00:00:56,000 --> 00:00:58,000
+Bạn có thể chọn một tệp JSON pipeline build
+
+22
+00:00:58,000 --> 00:01:00,000
+để nhập nội dung của nó.
+
+23
+00:01:00,000 --> 00:01:02,000
+Vì vậy, lý do tôi đưa ra điều này là
+
+24
+00:01:02,000 --> 00:01:06,000
+nếu bạn đang sử dụng một công cụ DevOps như Jenkins
+
+25
+00:01:06,000 --> 00:01:09,000
+để thực hiện tích hợp và triển khai liên tục của bạn
+
+26
+00:01:09,000 --> 00:01:12,000
+bạn có thể sử dụng giải pháp hiện có đó
+
+27
+00:01:12,000 --> 00:01:15,000
+công việc hiện có đã được lưu vào các tệp JSON
+
+28
+00:01:15,000 --> 00:01:19,000
+và nhập tệp đó và sử dụng tệp JSON
+
+29
+00:01:19,000 --> 00:01:23,000
+mà Jenkins đang sử dụng trong giải pháp Azure DevOps của bạn.
+
+30
+00:01:23,000 --> 00:01:25,000
+Nhưng một lần nữa, đây không phải là một khóa học về Jenkins
+
+31
+00:01:25,000 --> 00:01:28,000
+về cách Jenkins được sử dụng để triển khai mã.
+
+32
+00:01:28,000 --> 00:01:30,000
+Đây là một khóa học về Azure DevOps.
+
+33
+00:01:30,000 --> 00:01:32,000
+Và vì vậy tôi chỉ muốn chỉ ra điều đó.
+
+34
+00:01:32,000 --> 00:01:35,000
+Đây là một tùy chọn khác mà bạn có.
+
+35
+00:01:37,000 --> 00:01:39,000
+Vì vậy, khi chúng ta xây dựng pipeline này
+
+36
+00:01:39,000 --> 00:01:41,000
+với trò chơi fletters,
+
+37
+00:01:41,000 --> 00:01:43,000
+tôi sẽ tạo một pipeline build mới.
+
+38
+00:01:43,000 --> 00:01:47,000
+Bây giờ pipeline mà mã nằm ở đây
+
+39
+00:01:47,000 --> 00:01:48,000
+và chúng ta biết nó nằm ở đây
+
+40
+00:01:48,000 --> 00:01:50,000
+vì đó là những gì chúng ta đã xử lý trước đây.
+
+41
+00:01:50,000 --> 00:01:52,000
+Vì vậy, tất cả những gì tôi phải làm là nhấp và chọn,
+
+42
+00:01:52,000 --> 00:01:54,000
+nhưng điều này chỉ đơn giản là sao chép chính xác
+
+43
+00:01:54,000 --> 00:01:57,000
+những gì chúng ta đã làm trước đây.
+
+44
+00:01:57,000 --> 00:01:58,000
+Như tôi đã đề cập,
+
+45
+00:01:58,000 --> 00:01:59,000
+Azure DevOps rất theo mô-đun
+
+46
+00:01:59,000 --> 00:02:03,000
+vì vậy bạn không cần phải sử dụng Azure repos
+
+47
+00:02:03,000 --> 00:02:06,000
+để tận dụng lợi ích
+
+48
+00:02:06,000 --> 00:02:08,000
+của việc tạo pipeline Azure.
+
+49
+00:02:08,000 --> 00:02:10,000
+Bạn có thể bắt đầu ở đây nếu muốn
+
+50
+00:02:10,000 --> 00:02:12,000
+nếu mã của bạn nằm trong một thứ gì đó như GitHub
+
+51
+00:02:12,000 --> 00:02:15,000
+và đó sẽ là một ví dụ rất phổ biến
+
+52
+00:02:15,000 --> 00:02:18,000
+về cách mọi người có thể bắt đầu với Azure DevOps.
+
+53
+00:02:18,000 --> 00:02:21,000
+Vì vậy, loại này, tôi sẽ nhấp vào GitHub
+
+54
+00:02:21,000 --> 00:02:24,000
+vì tất nhiên mã mà tôi đã fork
+
+55
+00:02:24,000 --> 00:02:27,000
+vào Azure repo trước đó nằm trên GitHub.
+
+56
+00:02:27,000 --> 00:02:29,000
+Nó bắt đầu từ GitHub,
+
+57
+00:02:29,000 --> 00:02:33,000
+vì vậy tôi sẽ sử dụng GitHub làm nơi mã của tôi nằm
+
+58
+00:02:33,000 --> 00:02:35,000
+và bây giờ tôi chỉ cần chọn một kho lưu trữ.
+
+59
+00:02:35,000 --> 00:02:37,000
+Bây giờ để làm điều này, bạn phải đảm bảo
+
+60
+00:02:37,000 --> 00:02:40,000
+rằng một kết nối đã được thiết lập
+
+61
+00:02:40,000 --> 00:02:43,000
+giữa Azure DevOps và tài khoản GitHub của bạn.
+
+62
+00:02:43,000 --> 00:02:46,000
+Và vì vậy điều đó đã được thực hiện trong ví dụ này
+
+63
+00:02:46,000 --> 00:02:48,000
+bạn có thể thấy trong môi trường demo này mà tôi đã thiết lập.
+
+64
+00:02:48,000 --> 00:02:51,000
+Tôi có kho lưu trữ đầu tiên của mình, đó là hello world
+
+65
+00:02:51,000 --> 00:02:54,000
+và tôi có cái này, fletters, cái được fork
+
+66
+00:02:54,000 --> 00:02:56,000
+từ một kho lưu trữ hiện có.
+
+67
+00:02:56,000 --> 00:02:57,000
+Vì vậy, điều đầu tiên bạn phải làm là đảm bảo
+
+68
+00:02:57,000 --> 00:02:59,000
+rằng bạn cung cấp quyền truy cập.
+
+69
+00:02:59,000 --> 00:03:00,000
+Vì vậy, tôi sẽ chỉ tiếp tục và cho bạn thấy
+
+70
+00:03:00,000 --> 00:03:01,000
+điều này sẽ trông như thế nào
+
+71
+00:03:01,000 --> 00:03:04,000
+nếu bạn đã kết nối,
+
+72
+00:03:04,000 --> 00:03:07,000
+bạn sẽ vào GitHub và bạn sẽ
+
+73
+00:03:07,000 --> 00:03:11,000
+cài đặt một thứ gì đó do Microsoft cung cấp
+
+74
+00:03:11,000 --> 00:03:12,000
+và nó được gọi là Azure Pipelines.
+
+75
+00:03:12,000 --> 00:03:14,000
+Vì vậy, nếu tôi ở đây trong tài khoản GitHub của mình
+
+76
+00:03:14,000 --> 00:03:18,000
+và tôi đang xem kho lưu trữ cụ thể này
+
+77
+00:03:18,000 --> 00:03:23,000
+tôi có thể thiết lập kết nối đó bằng cách vào marketplace.
+
+78
+00:03:23,000 --> 00:03:24,000
+Và một khi bạn vào marketplace
+
+79
+00:03:24,000 --> 00:03:26,000
+chỉ cần tìm kiếm, chỉ Azure.
+
+80
+00:03:28,000 --> 00:03:31,000
+Bạn có thể bắt đầu với Azure pipelines
+
+81
+00:03:31,000 --> 00:03:34,000
+bạn sẽ tìm thấy nó và sau đó nhấp vào đó,
+
+82
+00:03:34,000 --> 00:03:36,000
+và sau đó bạn sẽ thiết lập kế hoạch của mình.
+
+83
+00:03:36,000 --> 00:03:37,000
+Bây giờ điều này lẽ ra là miễn phí.
+
+84
+00:03:37,000 --> 00:03:40,000
+Không có lý do gì khi bạn bắt đầu
+
+85
+00:03:40,000 --> 00:03:45,000
+và xây dựng kiến thức cơ bản về Azure DevOps của bạn
+
+86
+00:03:45,000 --> 00:03:47,000
+để bạn phải trả tiền cho các job song song,
+
+87
+00:03:47,000 --> 00:03:48,000
+bạn thiết lập một tài khoản miễn phí,
+
+88
+00:03:48,000 --> 00:03:50,000
+cài đặt nó miễn phí,
+
+89
+00:03:50,000 --> 00:03:52,000
+và sau đó một lần nữa, bạn sẽ có kết nối này
+
+90
+00:03:52,000 --> 00:03:56,000
+giữa tài khoản GitHub và Azure DevOps.
+
+91
+00:03:56,000 --> 00:03:59,000
+Và lời khuyên của tôi là bạn nên thiết lập
+
+92
+00:03:59,000 --> 00:04:03,000
+quyền đó cho tất cả các kho lưu trữ của bạn,
+
+93
+00:04:03,000 --> 00:04:06,000
+nhưng một lần nữa, bạn có thể làm điều đó từng cái một.
+
+94
+00:04:06,000 --> 00:04:10,000
+Vì vậy, một lần nữa, chúng ta quay lại việc chọn kho lưu trữ
+
+95
+00:04:10,000 --> 00:04:11,000
+khi chúng ta tạo bản build này,
+
+96
+00:04:11,000 --> 00:04:14,000
+tôi sẽ chọn kho lưu trữ đó và một khi,
+
+97
+00:04:14,000 --> 00:04:16,000
+khi bạn thiết lập kết nối
+
+98
+00:04:16,000 --> 00:04:18,000
+tới GitHub, tới kho lưu trữ,
+
+99
+00:04:18,000 --> 00:04:20,000
+nó sẽ tìm trong các tệp.
+
+100
+00:04:20,000 --> 00:04:24,000
+Nó đang xem tệp JSON nằm trong kho lưu trữ đó
+
+101
+00:04:24,000 --> 00:04:27,000
+và nó sử dụng thông tin đó để đề xuất
+
+102
+00:04:27,000 --> 00:04:29,000
+cách chúng ta cấu hình pipeline này.
+
+103
+00:04:29,000 --> 00:04:33,000
+Tôi sẽ đề xuất node js với react này.
+
+104
+00:04:33,000 --> 00:04:37,000
+Không nhất thiết phải có câu trả lời đúng hay sai ở đây
+
+105
+00:04:37,000 --> 00:04:39,000
+và nó sẽ sử dụng lựa chọn ở đây,
+
+106
+00:04:39,000 --> 00:04:43,000
+mẫu này để xây dựng một tệp YAML
+
+107
+00:04:43,000 --> 00:04:46,000
+cũng sẽ trở thành một phần của kho lưu trữ.
+
+108
+00:04:46,000 --> 00:04:48,000
+Bạn cũng sẽ nhận thấy ở đây, trong trường hợp của tôi,
+
+109
+00:04:48,000 --> 00:04:51,000
+tôi nhận được một thông báo ở đây về một kho lưu trữ công khai.
+
+110
+00:04:51,000 --> 00:04:53,000
+Nó không phải là một dự án công khai.
+
+111
+00:04:53,000 --> 00:04:54,000
+Tôi có thể thay đổi nếu tôi muốn
+
+112
+00:04:54,000 --> 00:04:56,000
+nó sẽ không thực sự ảnh hưởng đến bất cứ điều gì
+
+113
+00:04:56,000 --> 00:04:58,000
+nhưng tôi sẽ chỉ cho bạn thấy điều này sẽ trông như thế nào
+
+114
+00:04:58,000 --> 00:05:02,000
+nếu bạn thay đổi khả năng hiển thị từ riêng tư sang công khai.
+
+115
+00:05:02,000 --> 00:05:05,000
+Một lần nữa, không có vấn đề lớn trong trường hợp này ở đây
+
+116
+00:05:05,000 --> 00:05:10,000
+vì chúng ta chỉ đang tạo công việc build cho kho lưu trữ này.
+
+117
+00:05:10,000 --> 00:05:12,000
+Vì vậy, bây giờ bạn có thể thấy một số nội dung
+
+118
+00:05:12,000 --> 00:05:15,000
+của tệp YAML nói về trigger
+
+119
+00:05:15,000 --> 00:05:16,000
+của sự thay đổi đối với nhánh master.
+
+120
+00:05:16,000 --> 00:05:18,000
+Các script sẽ được chạy
+
+121
+00:05:18,000 --> 00:05:20,000
+npm install, npm run build.
+
+122
+00:05:20,000 --> 00:05:24,000
+Nếu bạn tò mò về ý nghĩa
+
+123
+00:05:24,000 --> 00:05:25,000
+của một số script này,
+
+124
+00:05:25,000 --> 00:05:27,000
+tất nhiên chúng có ý nghĩa.
+
+125
+00:05:27,000 --> 00:05:30,000
+Nhưng một lời giải thích đầy đủ về chủ đề cụ thể này
+
+126
+00:05:30,000 --> 00:05:32,000
+nằm ngoài phạm vi của khóa học này.
+
+127
+00:05:32,000 --> 00:05:35,000
+Đây là các script cài đặt và build
+
+128
+00:05:35,000 --> 00:05:37,000
+thường được chạy kết hợp
+
+129
+00:05:37,000 --> 00:05:39,000
+với một ứng dụng JavaScript.
+
+130
+00:05:39,000 --> 00:05:42,000
+Vì vậy, tất cả những gì chúng ta cần làm ngay bây giờ để bắt đầu
+
+131
+00:05:42,000 --> 00:05:44,000
+công việc build mà chúng ta vừa tạo
+
+132
+00:05:44,000 --> 00:05:48,000
+với kho lưu trữ GitHub này là đây.
+
+133
+00:05:48,000 --> 00:05:49,000
+Vì vậy, bây giờ tôi sẽ chỉ cho cái này,
+
+134
+00:05:49,000 --> 00:05:51,000
+chỉ cần chỉnh sửa thông báo commit này
+
+135
+00:05:53,000 --> 00:05:56,000
+và tôi sẽ thay đổi nó thành Fletters GitHub CI
+
+136
+00:05:56,000 --> 00:05:58,000
+với Azure Pipelines, lưu và chạy.
+
+137
+00:05:58,000 --> 00:06:00,000
+Vì vậy, nếu bạn đã theo dõi
+
+138
+00:06:00,000 --> 00:06:01,000
+bạn sẽ thấy điều gì đó tương tự
+
+139
+00:06:01,000 --> 00:06:03,000
+với những gì bạn đang thấy trước mặt bây giờ,
+
+140
+00:06:03,000 --> 00:06:05,000
+đó là công việc build đã chạy.
+
+141
+00:06:05,000 --> 00:06:08,000
+Sẽ mất khoảng một phút để bạn thấy
+
+142
+00:06:08,000 --> 00:06:11,000
+để các script chạy, cài đặt
+
+143
+00:06:11,000 --> 00:06:12,000
+và các script build chạy,
+
+144
+00:06:12,000 --> 00:06:15,000
+nhưng mọi thứ lẽ ra đã thành công.
+
+145
+00:06:15,000 --> 00:06:18,000
+Chỉ một cập nhật nhỏ nhanh chóng cho những gì bạn đã thấy cho đến nay.
+
+146
+00:06:18,000 --> 00:06:22,000
+Microsoft tiếp tục cập nhật Azure DevOps
+
+147
+00:06:22,000 --> 00:06:24,000
+và vì vậy, bạn sẽ thấy những thay đổi nhỏ
+
+148
+00:06:24,000 --> 00:06:28,000
+đối với giao diện trong pipelines, đặc biệt là,
+
+149
+00:06:28,000 --> 00:06:30,000
+và những gì trước đây là pipelines
+
+150
+00:06:30,000 --> 00:06:33,000
+rồi đến builds giờ đã thay đổi thành pipelines.
+
+151
+00:06:33,000 --> 00:06:36,000
+Pipelines, nhưng mọi thứ khác lẽ ra vẫn giống nhau
+
+152
+00:06:36,000 --> 00:06:37,000
+đặc biệt là khi chúng ta đang kết nối
+
+153
+00:06:37,000 --> 00:06:40,000
+với kho lưu trữ GitHub đó và tạo
+
+154
+00:06:40,000 --> 00:06:42,000
+công việc build của chúng ta từ đó,
+
+155
+00:06:42,000 --> 00:06:46,000
+sử dụng kho lưu trữ GitHub Fletters-lab
+
+156
+00:06:46,000 --> 00:06:50,000
+mà bạn có lẽ đã fork trước đó trong các bài học trước.
+
+157
+00:06:50,000 --> 00:06:53,000
+Cũng có một chút thay đổi
+
+158
+00:06:53,000 --> 00:06:55,000
+đối với các nút bạn thấy ở đây.
+
+159
+00:06:55,000 --> 00:06:56,000
+Trước đây có nút release,
+
+160
+00:06:56,000 --> 00:06:59,000
+giờ nằm dưới dấu ba chấm này,
+
+161
+00:06:59,000 --> 00:07:01,000
+hoặc menu thả xuống more actions ở đây.
+
+162
+00:07:01,000 --> 00:07:04,000
+Vì vậy, nếu bạn muốn tạo pipeline release của mình ngay
+
+163
+00:07:04,000 --> 00:07:05,000
+sau khi tạo pipeline build,
+
+164
+00:07:05,000 --> 00:07:06,000
+thì hãy cứ làm.
+
+165
+00:07:06,000 --> 00:07:07,000
+Nếu bạn nhấp vào run new
+
+166
+00:07:07,000 --> 00:07:11,000
+nó sẽ chỉ chạy lại pipeline build.
+
+167
+00:07:11,000 --> 00:07:13,000
+Về việc xem chi tiết
+
+168
+00:07:13,000 --> 00:07:16,000
+các tệp log được tạo, bạn có thể nhấp vào đó.
+
+169
+00:07:16,000 --> 00:07:19,000
+Trước đây nó liệt kê từng cái một.
+
+170
+00:07:19,000 --> 00:07:21,000
+Điều này dễ điều hướng hơn một chút.
+
+171
+00:07:21,000 --> 00:07:23,000
+Vì vậy, nếu bạn muốn xem các bước riêng lẻ
+
+172
+00:07:23,000 --> 00:07:26,000
+và mã đã tham gia vào việc tạo
+
+173
+00:07:26,000 --> 00:07:29,000
+công việc build đó, bạn có thể nhấp vào chúng
+
+174
+00:07:29,000 --> 00:07:30,000
+và điều hướng theo cách này,
+
+175
+00:07:30,000 --> 00:07:32,000
+và đây là điều cần thiết
+
+176
+00:07:32,000 --> 00:07:36,000
+khi bạn gặp lỗi trong công việc build.
+
+177
+00:07:36,000 --> 00:07:37,000
+Để quay lại, bạn nhấp vào back.
+
+178
+00:07:37,000 --> 00:07:39,000
+Vì vậy, một lần nữa, nó khá đơn giản.
+
+179
+00:07:39,000 --> 00:07:43,000
+Sự khác biệt khác bạn sẽ thấy là môi trường node này
+
+180
+00:07:43,000 --> 00:07:46,000
+và tôi sẽ nói về điều đó vào thời điểm thích hợp.
+
+181
+00:07:46,000 --> 00:07:49,000
+Vì vậy, nếu bạn đã theo dõi chính xác,
+
+182
+00:07:49,000 --> 00:07:51,000
+và bạn có thể nếu bạn muốn
+
+183
+00:07:51,000 --> 00:07:52,000
+hoặc bạn có thể thử nghiệm
+
+184
+00:07:52,000 --> 00:07:54,000
+với kho lưu trữ của riêng bạn.
+
+185
+00:07:54,000 --> 00:07:57,000
+Bây giờ bạn nên nhấp vào pipelines,
+
+186
+00:07:57,000 --> 00:07:59,000
+và bạn sẽ thấy hai cái, cái đầu tiên chúng ta đã xây dựng
+
+187
+00:07:59,000 --> 00:08:03,000
+McGuffin, về cơ bản là kho lưu trữ trống đó
+
+188
+00:08:03,000 --> 00:08:05,000
+với tệp ReadMe và cái mới này,
+
+189
+00:08:05,000 --> 00:08:08,000
+kết nối với kho lưu trữ GitHub
+
+190
+00:08:08,000 --> 00:08:12,000
+của Fletters-lab hoặc bất cứ tên nào bạn đặt
+
+191
+00:08:12,000 --> 00:08:13,000
+ở phía bạn.
+
+192
+00:08:13,000 --> 00:08:16,000
+Bạn cũng sẽ nhận thấy rằng nếu bạn quay lại GitHub
+
+193
+00:08:16,000 --> 00:08:18,000
+bạn sẽ nhận thấy tệp này.
+
+194
+00:08:18,000 --> 00:08:21,000
+Vì vậy, tệp này đã được đặt vào kho lưu trữ.
+
+195
+00:08:21,000 --> 00:08:24,000
+Đây là cấu hình của bạn dưới dạng mã (configuration as code)
+
+196
+00:08:24,000 --> 00:08:27,000
+và nó là một phần của kho lưu trữ GitHub đó.
+
+197
+00:08:27,000 --> 00:08:29,000
+Bây giờ, điều tiếp theo sau khi bạn đã xây dựng mã đó là gì?
+
+198
+00:08:29,000 --> 00:08:31,000
+Đó là thời gian để triển khai mã đó.
+
+199
+00:08:31,000 --> 00:08:33,000
+Đó là thời gian để phát hành mã đó
+
+200
+00:08:33,000 --> 00:08:35,000
+vào môi trường sản xuất.

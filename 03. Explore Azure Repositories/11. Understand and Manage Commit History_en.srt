@@ -1,0 +1,492 @@
+1
+00:00:00,000 --> 00:00:02,000
+(swooshing)
+
+2
+00:00:02,000 --> 00:00:05,000
+-: One of the most significant advantages
+
+3
+00:00:05,000 --> 00:00:07,000
+of using a Git based workflow
+
+4
+00:00:07,000 --> 00:00:11,000
+and using DevOps is that you have a history of your commits
+
+5
+00:00:11,000 --> 00:00:15,000
+and you can use that history to roll back a change anytime
+
+6
+00:00:15,000 --> 00:00:19,000
+that a problem is introduced when you do a code merge.
+
+7
+00:00:19,000 --> 00:00:24,000
+So we'll start this by looking at our repos
+
+8
+00:00:24,000 --> 00:00:28,000
+and look at the two places where you can view your commits
+
+9
+00:00:28,000 --> 00:00:30,000
+and then do a rollback if you need to.
+
+10
+00:00:30,000 --> 00:00:35,000
+So if you go to repos and then choose files,
+
+11
+00:00:35,000 --> 00:00:37,000
+you can see you can investigate the history
+
+12
+00:00:37,000 --> 00:00:41,000
+of an individual file or the entire repo.
+
+13
+00:00:41,000 --> 00:00:44,000
+So with the repo selected here,
+
+14
+00:00:44,000 --> 00:00:47,000
+I can go next to contents and there's a history tab.
+
+15
+00:00:47,000 --> 00:00:50,000
+So this history tab shows me all of the changes first
+
+16
+00:00:50,000 --> 00:00:54,000
+in a graphical format and then the individual commit.
+
+17
+00:00:54,000 --> 00:00:56,000
+I can click on the link.
+
+18
+00:00:56,000 --> 00:00:58,000
+Each of these is hyperlinked,
+
+19
+00:00:58,000 --> 00:01:01,000
+and if I want to investigate the commit in more detail,
+
+20
+00:01:01,000 --> 00:01:02,000
+I can click on it
+
+21
+00:01:02,000 --> 00:01:06,000
+and then it opens up that commit in its own webpage.
+
+22
+00:01:06,000 --> 00:01:10,000
+Notice also that the commit opens up
+
+23
+00:01:10,000 --> 00:01:13,000
+and it takes me to the commits node under repos.
+
+24
+00:01:13,000 --> 00:01:15,000
+And this of course is the other place
+
+25
+00:01:15,000 --> 00:01:19,000
+that you can go to investigate your commits.
+
+26
+00:01:19,000 --> 00:01:20,000
+So in this case here,
+
+27
+00:01:20,000 --> 00:01:23,000
+by clicking on that particular commit takes me here
+
+28
+00:01:23,000 --> 00:01:25,000
+and it shows me the changes that have been made
+
+29
+00:01:25,000 --> 00:01:28,000
+in a side by side differential view.
+
+30
+00:01:28,000 --> 00:01:30,000
+This can be changed, of course,
+
+31
+00:01:30,000 --> 00:01:31,000
+you just hover over it.
+
+32
+00:01:31,000 --> 00:01:33,000
+It says click to switch to inline mode.
+
+33
+00:01:33,000 --> 00:01:34,000
+And there's the inline mode.
+
+34
+00:01:34,000 --> 00:01:36,000
+It just highlights what the change was
+
+35
+00:01:36,000 --> 00:01:38,000
+to that particular file.
+
+36
+00:01:38,000 --> 00:01:41,000
+So now that we've seen a way that you can drill
+
+37
+00:01:41,000 --> 00:01:43,000
+into your commits and investigate the changes
+
+38
+00:01:43,000 --> 00:01:45,000
+that have been made to your repos,
+
+39
+00:01:45,000 --> 00:01:47,000
+let's just click on the commits node over here,
+
+40
+00:01:47,000 --> 00:01:48,000
+under repos.
+
+41
+00:01:48,000 --> 00:01:51,000
+You could also navigate to it here.
+
+42
+00:01:51,000 --> 00:01:56,000
+And this presents a different view of your code, your repo.
+
+43
+00:01:56,000 --> 00:01:59,000
+And what this view does is essentially
+
+44
+00:01:59,000 --> 00:02:02,000
+gives you the entire commit history for your repo.
+
+45
+00:02:02,000 --> 00:02:05,000
+So it'd be very similar to go into the repo in files,
+
+46
+00:02:05,000 --> 00:02:06,000
+choosing the repo,
+
+47
+00:02:06,000 --> 00:02:09,000
+and then going to the history tab.
+
+48
+00:02:09,000 --> 00:02:10,000
+So you see here,
+
+49
+00:02:10,000 --> 00:02:11,000
+reading left to right,
+
+50
+00:02:11,000 --> 00:02:12,000
+we see the graph
+
+51
+00:02:12,000 --> 00:02:15,000
+of the changes that have been made, new branch,
+
+52
+00:02:15,000 --> 00:02:18,000
+and then a new merge has been made here.
+
+53
+00:02:18,000 --> 00:02:20,000
+So again, there's the change and there is the merge.
+
+54
+00:02:20,000 --> 00:02:24,000
+And these are all clickable links that you can go to.
+
+55
+00:02:24,000 --> 00:02:28,000
+What's also very useful is that you can narrow down
+
+56
+00:02:28,000 --> 00:02:31,000
+your list of commits that's available here
+
+57
+00:02:31,000 --> 00:02:32,000
+either by author,
+
+58
+00:02:32,000 --> 00:02:34,000
+you can filter by author or filter by date.
+
+59
+00:02:34,000 --> 00:02:36,000
+So this is fairly self-explanatory,
+
+60
+00:02:36,000 --> 00:02:40,000
+but because you have cloned the entire repo first,
+
+61
+00:02:40,000 --> 00:02:42,000
+starting with a fork in GitHub,
+
+62
+00:02:42,000 --> 00:02:46,000
+you've got all of the commits that's part of the repo.
+
+63
+00:02:46,000 --> 00:02:49,000
+So you can see the individual changes that have been made.
+
+64
+00:02:49,000 --> 00:02:50,000
+So I'm gonna narrow this down
+
+65
+00:02:50,000 --> 00:02:52,000
+to just the changes that I've made.
+
+66
+00:02:52,000 --> 00:02:53,000
+And of course,
+
+67
+00:02:53,000 --> 00:02:57,000
+it just shows me the one commit that's been made.
+
+68
+00:02:57,000 --> 00:03:00,000
+Now again, I'll use the hyperlink here to navigate
+
+69
+00:03:00,000 --> 00:03:01,000
+to that particular commit.
+
+70
+00:03:01,000 --> 00:03:04,000
+And then up here on the right hand side,
+
+71
+00:03:04,000 --> 00:03:08,000
+if I decide I don't want this change in my code,
+
+72
+00:03:08,000 --> 00:03:09,000
+I can revert.
+
+73
+00:03:09,000 --> 00:03:10,000
+When you do this revert,
+
+74
+00:03:10,000 --> 00:03:14,000
+you're actually creating a separate branch that's created
+
+75
+00:03:14,000 --> 00:03:16,000
+with the reverted changes
+
+76
+00:03:16,000 --> 00:03:19,000
+and then you create another pull request.
+
+77
+00:03:19,000 --> 00:03:21,000
+And then that is the request,
+
+78
+00:03:21,000 --> 00:03:22,000
+when that is merged,
+
+79
+00:03:22,000 --> 00:03:24,000
+that really undoes the previous changes that you've made
+
+80
+00:03:24,000 --> 00:03:26,000
+from this commit.
+
+81
+00:03:26,000 --> 00:03:27,000
+So all I have to really do here,
+
+82
+00:03:27,000 --> 00:03:30,000
+in the target branch it will be the master.
+
+83
+00:03:30,000 --> 00:03:31,000
+This is all pre-populated.
+
+84
+00:03:31,000 --> 00:03:33,000
+You don't really have to change anything
+
+85
+00:03:33,000 --> 00:03:35,000
+when you are reverting a particular commit
+
+86
+00:03:35,000 --> 00:03:37,000
+that you have navigated to.
+
+87
+00:03:37,000 --> 00:03:39,000
+So I'm gonna click on revert.
+
+88
+00:03:39,000 --> 00:03:40,000
+Now you can see
+
+89
+00:03:40,000 --> 00:03:43,000
+that the revert is successful in creating this new branch.
+
+90
+00:03:43,000 --> 00:03:45,000
+There's the name of that branch.
+
+91
+00:03:45,000 --> 00:03:46,000
+Now I'll create a pull request.
+
+92
+00:03:46,000 --> 00:03:50,000
+Notice that Azure DevOps kind of knows the workflow
+
+93
+00:03:50,000 --> 00:03:51,000
+that needs to happen right here.
+
+94
+00:03:51,000 --> 00:03:55,000
+So it pre-populates a title that's fairly descriptive,
+
+95
+00:03:55,000 --> 00:03:57,000
+it identifies the exact commits
+
+96
+00:03:57,000 --> 00:03:59,000
+that description as the same thing.
+
+97
+00:03:59,000 --> 00:04:02,000
+I'm ready to create this pull request.
+
+98
+00:04:02,000 --> 00:04:05,000
+And then once the pull request has been created,
+
+99
+00:04:05,000 --> 00:04:08,000
+it acts like any other pull request.
+
+100
+00:04:08,000 --> 00:04:11,000
+It will take you down to pull requests.
+
+101
+00:04:11,000 --> 00:04:12,000
+And then once this is ready,
+
+102
+00:04:12,000 --> 00:04:15,000
+you can complete the revert.
+
+103
+00:04:15,000 --> 00:04:18,000
+So ready to complete the merge.
+
+104
+00:04:18,000 --> 00:04:20,000
+And now once that is done,
+
+105
+00:04:20,000 --> 00:04:21,000
+let's go ahead
+
+106
+00:04:21,000 --> 00:04:24,000
+and close the loop by going back up to files.
+
+107
+00:04:24,000 --> 00:04:26,000
+Let's see the changes that have been made
+
+108
+00:04:26,000 --> 00:04:28,000
+or not made to README.
+
+109
+00:04:28,000 --> 00:04:30,000
+So I'll give it a click,
+
+110
+00:04:30,000 --> 00:04:31,000
+takes me to preview.
+
+111
+00:04:31,000 --> 00:04:33,000
+I want to investigate the contents.
+
+112
+00:04:33,000 --> 00:04:35,000
+And once I am here in the contents,
+
+113
+00:04:35,000 --> 00:04:37,000
+notice that that line I added
+
+114
+00:04:37,000 --> 00:04:41,000
+in that README file is now gone.
+
+115
+00:04:41,000 --> 00:04:42,000
+So as you've seen,
+
+116
+00:04:42,000 --> 00:04:46,000
+this is how Azure DevOps uses Git
+
+117
+00:04:46,000 --> 00:04:48,000
+to present commits in your repos
+
+118
+00:04:48,000 --> 00:04:51,000
+and how you can then look
+
+119
+00:04:51,000 --> 00:04:54,000
+into those commits to investigate what has happened,
+
+120
+00:04:54,000 --> 00:04:55,000
+how it's happened,
+
+121
+00:04:55,000 --> 00:04:57,000
+who did the changes.
+
+122
+00:04:57,000 --> 00:04:58,000
+And then if you need to,
+
+123
+00:04:58,000 --> 00:05:01,000
+you can always undo any changes to your code.
+

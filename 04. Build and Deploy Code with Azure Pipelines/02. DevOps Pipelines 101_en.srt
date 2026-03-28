@@ -1,0 +1,180 @@
+1
+00:00:02,000 --> 00:00:08,000
+Now, before we get into the actual button clicking and start creating our pipelines in Azure DevOps,
+
+2
+00:00:08,000 --> 00:00:12,000
+let's answer this fundamental question what are build pipelines?
+
+3
+00:00:12,000 --> 00:00:18,000
+And to give the proper context to that answer, we really need to start with this concept right here
+
+4
+00:00:18,000 --> 00:00:19,000
+ci CD.
+
+5
+00:00:19,000 --> 00:00:25,000
+So this is a term that you may have heard of when the conversation turns to DevOps.
+
+6
+00:00:25,000 --> 00:00:30,000
+But it stands for continuous integration and continuous deployment.
+
+7
+00:00:30,000 --> 00:00:35,000
+So this is a concept or really a goal that DevOps strives for.
+
+8
+00:00:35,000 --> 00:00:39,000
+And the pipeline is a manifestation of that concept.
+
+9
+00:00:39,000 --> 00:00:46,000
+So in other words, the pipeline is where the rubber meets the road in terms of CI, CD, always building
+
+10
+00:00:46,000 --> 00:00:49,000
+code, always deploying code specifically.
+
+11
+00:00:49,000 --> 00:00:50,000
+Here's what I mean here.
+
+12
+00:00:50,000 --> 00:00:58,000
+If you look at the pipelines definition from Microsoft in the DevOps page, as they are explaining what
+
+13
+00:00:58,000 --> 00:01:03,000
+DevOps is, you'll see that the definition is that this is the place where you build, test, deploy
+
+14
+00:01:03,000 --> 00:01:09,000
+with CI, CD that works with any language, platform or cloud, and you can connect to GitHub or any
+
+15
+00:01:09,000 --> 00:01:13,000
+other git provider and deploy continuously.
+
+16
+00:01:13,000 --> 00:01:18,000
+So really, to fully understand what Microsoft is getting at here, you need to understand CI, CD,
+
+17
+00:01:18,000 --> 00:01:20,000
+and you need to also understand GitHub and git.
+
+18
+00:01:20,000 --> 00:01:24,000
+And I'll talk about GitHub and git in a separate lesson.
+
+19
+00:01:24,000 --> 00:01:31,000
+But what's important to understand for now about an Azure pipeline or about any DevOps pipeline, is
+
+20
+00:01:31,000 --> 00:01:36,000
+that it is the execution of the continuous integration process.
+
+21
+00:01:36,000 --> 00:01:40,000
+It's where the CI process happens.
+
+22
+00:01:40,000 --> 00:01:46,000
+The pipeline that we will end up creating is something that will run when we submit code changes.
+
+23
+00:01:46,000 --> 00:01:55,000
+When we submit code, a series of tasks run so those tasks can be run automatically or they can be run
+
+24
+00:01:55,000 --> 00:01:56,000
+manually.
+
+25
+00:01:56,000 --> 00:02:04,000
+What's more, they will run on the code repositories that live in a place like GitHub or Bitbucket or
+
+26
+00:02:04,000 --> 00:02:04,000
+Subversion.
+
+27
+00:02:04,000 --> 00:02:10,000
+Now one of those tasks is going to be the building or the deploying of the code.
+
+28
+00:02:10,000 --> 00:02:15,000
+And the thing that does that in the pipeline is something that's known as a build agent.
+
+29
+00:02:15,000 --> 00:02:21,000
+An agent is installable software that runs one build or deployment job at a time.
+
+30
+00:02:21,000 --> 00:02:26,000
+So in the world of Azure, we use a Microsoft hosted build agent.
+
+31
+00:02:26,000 --> 00:02:31,000
+And the advantage there is that the maintenance of that agent is outsourced to Microsoft.
+
+32
+00:02:31,000 --> 00:02:35,000
+So its installable code, but we don't have to install it locally.
+
+33
+00:02:35,000 --> 00:02:39,000
+We can let Microsoft configure and manage the build agent.
+
+34
+00:02:39,000 --> 00:02:44,000
+Finally, know that the end result of a pipeline is something that's known as a build artifact.
+
+35
+00:02:44,000 --> 00:02:51,000
+So the term artifact in this context refers to the smallest compiled unit that we need to test or deploy
+
+36
+00:02:52,000 --> 00:02:53,000
+our application.
+
+37
+00:02:53,000 --> 00:03:00,000
+So here are a couple of artifact examples that we may encounter as we are using a DevOps pipeline.
+
+38
+00:03:00,000 --> 00:03:06,000
+One of them is a Java or dotnet application that's packaged into a zip file.
+
+39
+00:03:06,000 --> 00:03:14,000
+Another example might be a library of JavaScript or C plus plus or a virtual machine, or an image like
+
+40
+00:03:14,000 --> 00:03:17,000
+a Docker image, where our code will execute.
+
+41
+00:03:17,000 --> 00:03:23,000
+Now, if you're not 100% familiar with a virtual machine or a Docker image, don't worry, we'll give
+
+42
+00:03:23,000 --> 00:03:26,000
+those terms the proper context as we continue on.
+
+43
+00:03:26,000 --> 00:03:32,000
+The purpose of this lesson is just to give you a quick overview of some of the vocabulary that's associated
+
+44
+00:03:32,000 --> 00:03:39,000
+with Azure pipelines, especially understanding that continuous integration and continuous deployment
+
+45
+00:03:39,000 --> 00:03:40,000
+process.
+

@@ -1,0 +1,372 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: We'll continue where we left off
+
+2
+00:00:04,000 --> 00:00:06,000
+and create that pull request in this lesson.
+
+3
+00:00:06,000 --> 00:00:08,000
+Now that the change has been made
+
+4
+00:00:08,000 --> 00:00:10,000
+you can preview if you want to.
+
+5
+00:00:10,000 --> 00:00:13,000
+So you can see the new heading and the new text.
+
+6
+00:00:13,000 --> 00:00:16,000
+Go back to the contents and I'm ready to commit my change.
+
+7
+00:00:16,000 --> 00:00:18,000
+There's the little save icon, again,
+
+8
+00:00:18,000 --> 00:00:22,000
+very similar in concept to working with an Office document.
+
+9
+00:00:22,000 --> 00:00:24,000
+So I do a commit.
+
+10
+00:00:24,000 --> 00:00:25,000
+The difference here is
+
+11
+00:00:25,000 --> 00:00:28,000
+that you can add some comment about,
+
+12
+00:00:28,000 --> 00:00:29,000
+"Hey, here's what I'm doing."
+
+13
+00:00:29,000 --> 00:00:33,000
+This is good for communicating with a team of developers,
+
+14
+00:00:33,000 --> 00:00:34,000
+but this is what I did.
+
+15
+00:00:34,000 --> 00:00:36,000
+I updated the README file.
+
+16
+00:00:36,000 --> 00:00:38,000
+I'm ready to commit my change.
+
+17
+00:00:38,000 --> 00:00:41,000
+So now you see that the change has been committed,
+
+18
+00:00:41,000 --> 00:00:43,000
+and you see an indicator right here.
+
+19
+00:00:43,000 --> 00:00:46,000
+So there's the commit details that you can link to,
+
+20
+00:00:46,000 --> 00:00:50,000
+and you have a history where you can see that,
+
+21
+00:00:50,000 --> 00:00:54,000
+hey here's the timestamp for the committed change.
+
+22
+00:00:54,000 --> 00:00:57,000
+So now what you'll see in Azure DevOps is
+
+23
+00:00:57,000 --> 00:01:01,000
+that the system is pretty intelligent on your behalf.
+
+24
+00:01:01,000 --> 00:01:03,000
+So it knows that you've created a change
+
+25
+00:01:03,000 --> 00:01:05,000
+and that you're ready to create a pull request.
+
+26
+00:01:05,000 --> 00:01:08,000
+Of course, you can navigate under Repos,
+
+27
+00:01:08,000 --> 00:01:12,000
+you see this little node here that you can give a click on.
+
+28
+00:01:12,000 --> 00:01:15,000
+And again, the pull request is right here.
+
+29
+00:01:15,000 --> 00:01:19,000
+Or you can create a new manual pull request
+
+30
+00:01:19,000 --> 00:01:21,000
+using this button right here.
+
+31
+00:01:21,000 --> 00:01:25,000
+I'm gonna use this link that's been created.
+
+32
+00:01:25,000 --> 00:01:29,000
+And now you just give the pull request a title,
+
+33
+00:01:29,000 --> 00:01:32,000
+a description, and then you can see the files here.
+
+34
+00:01:32,000 --> 00:01:35,000
+And then it's already highlighting the part
+
+35
+00:01:35,000 --> 00:01:36,000
+that has been changed.
+
+36
+00:01:36,000 --> 00:01:39,000
+So I'm not really even gonna make any changes here
+
+37
+00:01:39,000 --> 00:01:41,000
+because the title is descriptive enough
+
+38
+00:01:41,000 --> 00:01:43,000
+in this very simple example here.
+
+39
+00:01:43,000 --> 00:01:45,000
+And then in a team environment,
+
+40
+00:01:45,000 --> 00:01:47,000
+this is going to be significant.
+
+41
+00:01:47,000 --> 00:01:49,000
+So you can click on the dropdown
+
+42
+00:01:49,000 --> 00:01:52,000
+and add other users who are going
+
+43
+00:01:52,000 --> 00:01:54,000
+to be reviewing the changes that you have made.
+
+44
+00:01:54,000 --> 00:01:57,000
+So when you create this pull request,
+
+45
+00:01:57,000 --> 00:01:59,000
+that poll request is going to be loaded
+
+46
+00:01:59,000 --> 00:02:01,000
+into the pull request page here.
+
+47
+00:02:01,000 --> 00:02:03,000
+So now as you are working
+
+48
+00:02:03,000 --> 00:02:06,000
+with this in a more real-world environment
+
+49
+00:02:06,000 --> 00:02:09,000
+you might see that there might be five, 10
+
+50
+00:02:09,000 --> 00:02:12,000
+or dozens of pull requests lined up here
+
+51
+00:02:12,000 --> 00:02:16,000
+for review and for ultimate approval.
+
+52
+00:02:16,000 --> 00:02:18,000
+So in this case here you can see at the top
+
+53
+00:02:18,000 --> 00:02:21,000
+you have a poll request that this edit is going
+
+54
+00:02:21,000 --> 00:02:26,000
+to be merged into the master branch when it is approved.
+
+55
+00:02:27,000 --> 00:02:30,000
+And then from here, depending on who the reviewer is,
+
+56
+00:02:30,000 --> 00:02:31,000
+you can click on Files
+
+57
+00:02:31,000 --> 00:02:34,000
+and you can look at the original file.
+
+58
+00:02:34,000 --> 00:02:36,000
+And then here are the changes,
+
+59
+00:02:36,000 --> 00:02:40,000
+they can, you've got a side by side difference here.
+
+60
+00:02:40,000 --> 00:02:42,000
+You can preview these things
+
+61
+00:02:42,000 --> 00:02:44,000
+and see what the changes are going to look like.
+
+62
+00:02:44,000 --> 00:02:45,000
+You can click on this little icon here
+
+63
+00:02:45,000 --> 00:02:48,000
+to go back to the raw content.
+
+64
+00:02:48,000 --> 00:02:51,000
+So now the approval has the ability to take one
+
+65
+00:02:51,000 --> 00:02:53,000
+of several actions on the changes
+
+66
+00:02:53,000 --> 00:02:55,000
+that have been made to this branch.
+
+67
+00:02:55,000 --> 00:02:58,000
+They can approve, they can click on the dropdown
+
+68
+00:02:58,000 --> 00:02:59,000
+and approve with suggestions,
+
+69
+00:02:59,000 --> 00:03:00,000
+they can reject,
+
+70
+00:03:00,000 --> 00:03:02,000
+they can reset their feedback,
+
+71
+00:03:02,000 --> 00:03:05,000
+they can go back over to overview,
+
+72
+00:03:05,000 --> 00:03:07,000
+and they can add a comment.
+
+73
+00:03:07,000 --> 00:03:09,000
+So here, we'll just say, "Looks good."
+
+74
+00:03:09,000 --> 00:03:12,000
+And if it does look good indeed,
+
+75
+00:03:12,000 --> 00:03:15,000
+and we're ready to complete this pull request,
+
+76
+00:03:15,000 --> 00:03:17,000
+we can click on Complete.
+
+77
+00:03:17,000 --> 00:03:20,000
+So now you'll complete the pull request here
+
+78
+00:03:20,000 --> 00:03:25,000
+and we will merge this into the master branch of the code.
+
+79
+00:03:25,000 --> 00:03:28,000
+So the visual indicator here shows us essentially
+
+80
+00:03:28,000 --> 00:03:29,000
+what we're doing. We're taking these changes
+
+81
+00:03:29,000 --> 00:03:34,000
+and we are merging them into our master branch.
+
+82
+00:03:34,000 --> 00:03:37,000
+So when I'm done, I'll click on Complete Merge.
+
+83
+00:03:37,000 --> 00:03:39,000
+And in your pull request dashboard here
+
+84
+00:03:39,000 --> 00:03:41,000
+you have the ability, on this pull request,
+
+85
+00:03:41,000 --> 00:03:45,000
+to undo that pull request right away.
+
+86
+00:03:45,000 --> 00:03:47,000
+But for now, let's just close the circle here
+
+87
+00:03:47,000 --> 00:03:51,000
+by going back to Files and we'll make sure
+
+88
+00:03:51,000 --> 00:03:52,000
+that we are dealing with the master branch.
+
+89
+00:03:52,000 --> 00:03:56,000
+We are, we can see README, this README file.
+
+90
+00:03:56,000 --> 00:03:57,000
+And in the preview here,
+
+91
+00:03:57,000 --> 00:04:00,000
+here's that new section that we have just added,
+
+92
+00:04:00,000 --> 00:04:03,000
+by creating a branch, doing the commit,
+
+93
+00:04:03,000 --> 00:04:06,000
+and then completing things with a pull request.
+

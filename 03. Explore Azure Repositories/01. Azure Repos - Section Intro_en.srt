@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:02,000
+-: This section introduces us to the place
+
+2
+00:00:02,000 --> 00:00:06,000
+where our code is stored and managed, the Azure repo.
+
+3
+00:00:06,000 --> 00:00:08,000
+Here, we'll start
+
+4
+00:00:08,000 --> 00:00:10,000
+by defining the essential concepts needed when working
+
+5
+00:00:10,000 --> 00:00:12,000
+with a code repository.
+
+6
+00:00:12,000 --> 00:00:15,000
+We'll then create our very first Azure repo
+
+7
+00:00:15,000 --> 00:00:16,000
+and after that we'll connect
+
+8
+00:00:16,000 --> 00:00:19,000
+to an existing repo that exists in GitHub.
+
+9
+00:00:19,000 --> 00:00:21,000
+And don't worry if you're not an expert at writing code.
+
+10
+00:00:21,000 --> 00:00:24,000
+As you'll soon see, you don't necessarily need
+
+11
+00:00:24,000 --> 00:00:28,000
+to be able to write code to manage a code repo in DevOps.
+
+12
+00:00:28,000 --> 00:00:30,000
+It helps, but it's not necessary.
+
+13
+00:00:30,000 --> 00:00:34,000
+Because Azure DevOps works with so many different services,
+
+14
+00:00:34,000 --> 00:00:36,000
+it's more important to understand the concepts
+
+15
+00:00:36,000 --> 00:00:39,000
+than any one particular solution.
+
+16
+00:00:39,000 --> 00:00:41,000
+So let's dive right in.
+

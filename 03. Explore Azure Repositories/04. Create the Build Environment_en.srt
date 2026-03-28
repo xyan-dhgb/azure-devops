@@ -1,0 +1,368 @@
+1
+00:00:00,000 --> 00:00:02,000
+(air whooshing)
+
+2
+00:00:02,000 --> 00:00:04,000
+Instructor: So if your objective is to follow along
+
+3
+00:00:04,000 --> 00:00:07,000
+with each of the exercises in this course,
+
+4
+00:00:07,000 --> 00:00:09,000
+this is a very important lesson and in this lesson,
+
+5
+00:00:09,000 --> 00:00:11,000
+we are going to create the build environment,
+
+6
+00:00:11,000 --> 00:00:14,000
+and this will only take a couple of moments
+
+7
+00:00:14,000 --> 00:00:16,000
+of my time to kind of set it up,
+
+8
+00:00:16,000 --> 00:00:19,000
+but it will take several minutes of your time to develop
+
+9
+00:00:19,000 --> 00:00:21,000
+or create this build environment.
+
+10
+00:00:21,000 --> 00:00:25,000
+So essentially, this lesson just consists of a checklist,
+
+11
+00:00:25,000 --> 00:00:27,000
+as we build the build environment.
+
+12
+00:00:27,000 --> 00:00:31,000
+We want to first install Node.js.
+
+13
+00:00:31,000 --> 00:00:33,000
+We want to install Git.
+
+14
+00:00:33,000 --> 00:00:37,000
+We want to then install an IDE like Visual Studio,
+
+15
+00:00:37,000 --> 00:00:39,000
+and then we finally want to create our GitHub account.
+
+16
+00:00:39,000 --> 00:00:42,000
+Now, I say finally, as though this was a sequence,
+
+17
+00:00:42,000 --> 00:00:46,000
+but it doesn't have to happen in any particular order.
+
+18
+00:00:46,000 --> 00:00:49,000
+Now, in terms of the actual doing of these tasks,
+
+19
+00:00:49,000 --> 00:00:52,000
+you can just start with a Google search
+
+20
+00:00:52,000 --> 00:00:55,000
+or something like that on install Node.js, install Git.
+
+21
+00:00:55,000 --> 00:00:57,000
+So there's a reason why I left those words up here
+
+22
+00:00:57,000 --> 00:01:00,000
+on the slide, and then creating the GitHub account,
+
+23
+00:01:00,000 --> 00:01:01,000
+you'll just navigate to GitHub.
+
+24
+00:01:01,000 --> 00:01:04,000
+So as you can see, I've got Microsoft Edge open,
+
+25
+00:01:04,000 --> 00:01:06,000
+and I've got four tabs opened up,
+
+26
+00:01:06,000 --> 00:01:09,000
+and these represent the four tasks that we need
+
+27
+00:01:09,000 --> 00:01:11,000
+to do in order to set the table for some
+
+28
+00:01:11,000 --> 00:01:15,000
+of the other exercises as we build our Azure pipeline.
+
+29
+00:01:15,000 --> 00:01:18,000
+So first, we want to download Node.js
+
+30
+00:01:18,000 --> 00:01:21,000
+and again, just do a search for download Node.js,
+
+31
+00:01:21,000 --> 00:01:24,000
+and you should get to this page very quickly.
+
+32
+00:01:24,000 --> 00:01:27,000
+It is a page that will give you options
+
+33
+00:01:27,000 --> 00:01:28,000
+for different platforms.
+
+34
+00:01:28,000 --> 00:01:30,000
+So there's the Windows installer.
+
+35
+00:01:30,000 --> 00:01:31,000
+There's the Mac installer,
+
+36
+00:01:31,000 --> 00:01:34,000
+and then you can grab the Node.js source code,
+
+37
+00:01:34,000 --> 00:01:36,000
+if you'd like and install it that way.
+
+38
+00:01:36,000 --> 00:01:38,000
+Just to give you a few moments of context here,
+
+39
+00:01:38,000 --> 00:01:42,000
+the Node.js environment includes everything you need
+
+40
+00:01:42,000 --> 00:01:45,000
+to execute a program that was written in JavaScript,
+
+41
+00:01:45,000 --> 00:01:48,000
+and we will be working with a JavaScript program.
+
+42
+00:01:48,000 --> 00:01:50,000
+Now, again, if you wanna work
+
+43
+00:01:50,000 --> 00:01:52,000
+with something different, that's perfectly fine.
+
+44
+00:01:52,000 --> 00:01:54,000
+This is just something where
+
+45
+00:01:54,000 --> 00:01:57,000
+if you wanna follow along the exercises exactly
+
+46
+00:01:57,000 --> 00:01:59,000
+as I've got them here in this course, you can do just that,
+
+47
+00:01:59,000 --> 00:02:03,000
+but it should be relatively easy to kind of look left
+
+48
+00:02:03,000 --> 00:02:07,000
+and look right a little bit and use your own applications
+
+49
+00:02:07,000 --> 00:02:09,000
+and use your own languages,
+
+50
+00:02:09,000 --> 00:02:11,000
+whatever your preferred languages are.
+
+51
+00:02:11,000 --> 00:02:13,000
+In terms of installing Git,
+
+52
+00:02:13,000 --> 00:02:16,000
+that should be self-explanatory by now.
+
+53
+00:02:16,000 --> 00:02:19,000
+Spent another lesson explaining what Git is.
+
+54
+00:02:19,000 --> 00:02:21,000
+So this is where you might install,
+
+55
+00:02:21,000 --> 00:02:22,000
+and there are lots of different ways.
+
+56
+00:02:22,000 --> 00:02:25,000
+There's no right or wrong way to install Git.
+
+57
+00:02:25,000 --> 00:02:27,000
+So you're gonna get to a page like this,
+
+58
+00:02:27,000 --> 00:02:28,000
+and then you can install from Linux,
+
+59
+00:02:28,000 --> 00:02:31,000
+right from the command line.
+
+60
+00:02:31,000 --> 00:02:34,000
+You can do, from the terminal installation, on macOS.
+
+61
+00:02:34,000 --> 00:02:37,000
+So again, you can just read through the documentation here
+
+62
+00:02:37,000 --> 00:02:40,000
+and do an install of Git.
+
+63
+00:02:40,000 --> 00:02:43,000
+When it comes to making changes to the code,
+
+64
+00:02:43,000 --> 00:02:45,000
+we are going to want an IDE.
+
+65
+00:02:45,000 --> 00:02:48,000
+An IDE is an acronym that stands
+
+66
+00:02:48,000 --> 00:02:50,000
+for Integrated Development Environment.
+
+67
+00:02:50,000 --> 00:02:53,000
+In fact, there it is on the Visual Studio page.
+
+68
+00:02:53,000 --> 00:02:55,000
+Now, if you navigate to Downloads,
+
+69
+00:02:55,000 --> 00:02:58,000
+you'll see Visual Studio 2019.
+
+70
+00:02:58,000 --> 00:03:01,000
+What we want to work with.
+
+71
+00:03:01,000 --> 00:03:03,000
+Well, you can work with this if you want to.
+
+72
+00:03:03,000 --> 00:03:06,000
+You can work with any IDE that that you're comfortable with,
+
+73
+00:03:06,000 --> 00:03:08,000
+but the one that I'm gonna be using is this one,
+
+74
+00:03:08,000 --> 00:03:10,000
+the Visual Studio Code.
+
+75
+00:03:10,000 --> 00:03:13,000
+That is the open-source code editor
+
+76
+00:03:13,000 --> 00:03:14,000
+that's available from Microsoft.
+
+77
+00:03:14,000 --> 00:03:16,000
+So you don't necessarily need
+
+78
+00:03:16,000 --> 00:03:21,000
+the full-featured IDE of Visual Studio 2019,
+
+79
+00:03:22,000 --> 00:03:25,000
+but even if you choose one of these, these have free trials.
+
+80
+00:03:25,000 --> 00:03:28,000
+The difference is here that these are just free downloads.
+
+81
+00:03:28,000 --> 00:03:31,000
+So that brings us to GitHub, and when you join GitHub,
+
+82
+00:03:31,000 --> 00:03:34,000
+you can just go to github.com and get started there,
+
+83
+00:03:34,000 --> 00:03:37,000
+or if you go to github.com/join,
+
+84
+00:03:37,000 --> 00:03:40,000
+you'll be able to create a personal account,
+
+85
+00:03:40,000 --> 00:03:42,000
+and then as you'll see coming up,
+
+86
+00:03:42,000 --> 00:03:45,000
+we will connect to an existing repository,
+
+87
+00:03:45,000 --> 00:03:49,000
+make a copy of that repository, a fork of that repository,
+
+88
+00:03:49,000 --> 00:03:52,000
+and then work on that repository locally,
+
+89
+00:03:52,000 --> 00:03:56,000
+as we work with a very simple app within a web browser.
+
+90
+00:03:56,000 --> 00:03:59,000
+So there is your checklist for this lesson.
+
+91
+00:03:59,000 --> 00:04:00,000
+This will set the table
+
+92
+00:04:00,000 --> 00:04:02,000
+for our continued work with Azure DevOps.
+

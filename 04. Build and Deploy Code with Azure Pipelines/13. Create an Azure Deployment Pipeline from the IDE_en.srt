@@ -1,0 +1,660 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: You've seen earlier how you can take your code
+
+2
+00:00:04,000 --> 00:00:08,000
+and get it into a CI/CD pipeline, using Azure DevOps.
+
+3
+00:00:08,000 --> 00:00:11,000
+You've also seen how you can start that process
+
+4
+00:00:11,000 --> 00:00:14,000
+from within Azure itself.
+
+5
+00:00:14,000 --> 00:00:17,000
+And in this lesson, I want to briefly take you
+
+6
+00:00:17,000 --> 00:00:20,000
+on a guided tour of how you can do the same thing
+
+7
+00:00:20,000 --> 00:00:22,000
+from an integrated development environment.
+
+8
+00:00:22,000 --> 00:00:24,000
+In this case, I'm going to be using the one
+
+9
+00:00:24,000 --> 00:00:27,000
+that I've been using for some of the demonstrations,
+
+10
+00:00:27,000 --> 00:00:29,000
+which is Visual Studio Code.
+
+11
+00:00:29,000 --> 00:00:32,000
+And so I wanna give a hat tip to my wife,
+
+12
+00:00:32,000 --> 00:00:35,000
+who was looking over some of my work and said,
+
+13
+00:00:35,000 --> 00:00:37,000
+"Why don't you just do it from VS Code?"
+
+14
+00:00:37,000 --> 00:00:40,000
+And so this is a lesson
+
+15
+00:00:40,000 --> 00:00:43,000
+that is especially meant for those of you
+
+16
+00:00:43,000 --> 00:00:46,000
+who are working with code from within an IDE,
+
+17
+00:00:46,000 --> 00:00:48,000
+maybe exclusively within the IDE.
+
+18
+00:00:48,000 --> 00:00:49,000
+So in this case here,
+
+19
+00:00:49,000 --> 00:00:53,000
+I'm gonna first connect to a local repository.
+
+20
+00:00:53,000 --> 00:00:58,000
+In this case, it's flatris.local or flatris-local
+
+21
+00:00:58,000 --> 00:00:59,000
+is the folder that I've created here.
+
+22
+00:00:59,000 --> 00:01:04,000
+And all I've done is I have cloned this from the GitHub site
+
+23
+00:01:04,000 --> 00:01:06,000
+that contains the Flatris game
+
+24
+00:01:06,000 --> 00:01:08,000
+that I've used for several examples.
+
+25
+00:01:08,000 --> 00:01:10,000
+Now, you don't have to do this in any particular order,
+
+26
+00:01:10,000 --> 00:01:12,000
+but the other important part of this
+
+27
+00:01:12,000 --> 00:01:15,000
+if you are going to push your code directly to Azure
+
+28
+00:01:15,000 --> 00:01:17,000
+from within VS Code
+
+29
+00:01:17,000 --> 00:01:22,000
+is that you have this module or this extension installed.
+
+30
+00:01:22,000 --> 00:01:25,000
+And you can browse your extensions right from here.
+
+31
+00:01:25,000 --> 00:01:27,000
+And so you see the ones that are enabled.
+
+32
+00:01:27,000 --> 00:01:31,000
+So you can do a quick search for Azure extensions
+
+33
+00:01:31,000 --> 00:01:33,000
+and then the ones that are important here
+
+34
+00:01:33,000 --> 00:01:35,000
+are Azure Account
+
+35
+00:01:35,000 --> 00:01:38,000
+and the Azure App Service management extension.
+
+36
+00:01:38,000 --> 00:01:39,000
+So I'm gonna clear this.
+
+37
+00:01:39,000 --> 00:01:41,000
+And again, you can just browse through,
+
+38
+00:01:41,000 --> 00:01:42,000
+and then with a single click,
+
+39
+00:01:42,000 --> 00:01:45,000
+you can install different extensions
+
+40
+00:01:45,000 --> 00:01:47,000
+that are appropriate to your environment
+
+41
+00:01:47,000 --> 00:01:48,000
+and the app that you want to deploy
+
+42
+00:01:48,000 --> 00:01:50,000
+and where you want to deploy it.
+
+43
+00:01:50,000 --> 00:01:53,000
+So once that's done, you'll return here
+
+44
+00:01:53,000 --> 00:01:55,000
+and you'll be able to sign into Azure.
+
+45
+00:01:55,000 --> 00:01:57,000
+So it's a very simple process.
+
+46
+00:01:57,000 --> 00:01:58,000
+You'll know exactly what to click.
+
+47
+00:01:58,000 --> 00:02:01,000
+I've obviously have provided my user credentials
+
+48
+00:02:01,000 --> 00:02:03,000
+and I've connected to my Azure subscription.
+
+49
+00:02:03,000 --> 00:02:05,000
+So another prerequisite of course
+
+50
+00:02:05,000 --> 00:02:08,000
+is that you have that Azure subscription to connect to.
+
+51
+00:02:08,000 --> 00:02:10,000
+So I've got the two elements in place.
+
+52
+00:02:10,000 --> 00:02:13,000
+I've got the code here within VS Code
+
+53
+00:02:13,000 --> 00:02:16,000
+and I've got the connection to Azure.
+
+54
+00:02:16,000 --> 00:02:19,000
+And if I wanna verify that the code works,
+
+55
+00:02:19,000 --> 00:02:21,000
+I can open up a terminal window
+
+56
+00:02:21,000 --> 00:02:24,000
+and I'll do that by hitting the desktop shortcut
+
+57
+00:02:24,000 --> 00:02:26,000
+or the keyboard shortcut for the terminal window.
+
+58
+00:02:26,000 --> 00:02:31,000
+And then I'm going to run a command, npm start,
+
+59
+00:02:33,000 --> 00:02:35,000
+and go ahead and start the application.
+
+60
+00:02:36,000 --> 00:02:39,000
+And it tells me that it's running at local host
+
+61
+00:02:39,000 --> 00:02:40,000
+in port 3,000.
+
+62
+00:02:40,000 --> 00:02:42,000
+Now there's a couple of things that you have to do
+
+63
+00:02:42,000 --> 00:02:44,000
+and I'll leave them up on the screen.
+
+64
+00:02:44,000 --> 00:02:45,000
+But there's another command or two.
+
+65
+00:02:45,000 --> 00:02:47,000
+If you're doing this for the first time,
+
+66
+00:02:47,000 --> 00:02:50,000
+you have to install the application locally
+
+67
+00:02:50,000 --> 00:02:53,000
+and you have to build the application
+
+68
+00:02:53,000 --> 00:02:57,000
+and then you can run it with npm start.
+
+69
+00:02:57,000 --> 00:02:58,000
+So that lets me do this.
+
+70
+00:02:58,000 --> 00:03:02,000
+You see that I can go over here and control and click.
+
+71
+00:03:02,000 --> 00:03:04,000
+And then in a browser window, you should see this,
+
+72
+00:03:04,000 --> 00:03:07,000
+the connection to that local instance
+
+73
+00:03:07,000 --> 00:03:08,000
+of the game that you've just spun up
+
+74
+00:03:08,000 --> 00:03:10,000
+and it's connected on port 3,000.
+
+75
+00:03:10,000 --> 00:03:12,000
+You can go ahead and play a new game if you want to.
+
+76
+00:03:12,000 --> 00:03:13,000
+But I don't want to.
+
+77
+00:03:13,000 --> 00:03:16,000
+What I want to do instead is deploy this
+
+78
+00:03:16,000 --> 00:03:19,000
+into an instance in Azure.
+
+79
+00:03:19,000 --> 00:03:20,000
+So before I do this,
+
+80
+00:03:20,000 --> 00:03:23,000
+this is a little bit beyond the scope of this course,
+
+81
+00:03:23,000 --> 00:03:26,000
+but there's a file that I need to make a quick edit to,
+
+82
+00:03:26,000 --> 00:03:30,000
+and I didn't realize this as I was choosing this application
+
+83
+00:03:30,000 --> 00:03:33,000
+but the parameters that are needed to deploy it locally
+
+84
+00:03:33,000 --> 00:03:38,000
+and to an instance of an Azure web app service
+
+85
+00:03:38,000 --> 00:03:42,000
+requires a little bit different server configuration.
+
+86
+00:03:42,000 --> 00:03:44,000
+So I'm gonna click on this Next.js
+
+87
+00:03:44,000 --> 00:03:45,000
+and there is a variable here
+
+88
+00:03:45,000 --> 00:03:46,000
+that I'm going to need to change.
+
+89
+00:03:46,000 --> 00:03:49,000
+So again, if you're curious about this,
+
+90
+00:03:49,000 --> 00:03:53,000
+you can drop me an email and I will explain it to you
+
+91
+00:03:53,000 --> 00:03:56,000
+but I just don't want to go down a rabbit hole
+
+92
+00:03:56,000 --> 00:04:01,000
+of why this will not work when I push this out to Azure.
+
+93
+00:04:01,000 --> 00:04:04,000
+But what I'm gonna do is I'm gonna change this 3,000,
+
+94
+00:04:04,000 --> 00:04:05,000
+and I'm just gonna take this,
+
+95
+00:04:05,000 --> 00:04:08,000
+I had already copied this earlier,
+
+96
+00:04:08,000 --> 00:04:10,000
+but I'm just gonna paste in the variable
+
+97
+00:04:10,000 --> 00:04:15,000
+that is going to work when I send this up to an app service.
+
+98
+00:04:15,000 --> 00:04:19,000
+And I'll go ahead and save that last change
+
+99
+00:04:19,000 --> 00:04:20,000
+in that variable.
+
+100
+00:04:20,000 --> 00:04:23,000
+So you can stop the playback here if you need to
+
+101
+00:04:23,000 --> 00:04:25,000
+and just change that variable
+
+102
+00:04:25,000 --> 00:04:30,000
+from 3,000 to this right here, process, environment, port.
+
+103
+00:04:31,000 --> 00:04:33,000
+So now let's get to the fun part, which is this.
+
+104
+00:04:33,000 --> 00:04:36,000
+I'll go back over to the Azure extension here
+
+105
+00:04:36,000 --> 00:04:39,000
+and I can click on this button right here,
+
+106
+00:04:39,000 --> 00:04:41,000
+Deploy to a web app,
+
+107
+00:04:41,000 --> 00:04:45,000
+or I can deploy to a new app service.
+
+108
+00:04:45,000 --> 00:04:46,000
+From the command palette,
+
+109
+00:04:46,000 --> 00:04:49,000
+I can do a Control + Shift + P
+
+110
+00:04:49,000 --> 00:04:51,000
+to open up my command palette,
+
+111
+00:04:51,000 --> 00:04:56,000
+and you see here, if I just start typing in Azure or deploy,
+
+112
+00:04:56,000 --> 00:04:57,000
+I can type a couple of different things.
+
+113
+00:04:57,000 --> 00:05:00,000
+But here's the command palette
+
+114
+00:05:00,000 --> 00:05:01,000
+and you see that these are recently used.
+
+115
+00:05:01,000 --> 00:05:03,000
+So I can use this command palette,
+
+116
+00:05:03,000 --> 00:05:06,000
+Azure app service deploy to web app,
+
+117
+00:05:06,000 --> 00:05:08,000
+or create a new deployment slot
+
+118
+00:05:08,000 --> 00:05:11,000
+or a configured deployment source.
+
+119
+00:05:11,000 --> 00:05:13,000
+But I want to deploy to a web app.
+
+120
+00:05:13,000 --> 00:05:16,000
+And now without typing, without using the terminal here,
+
+121
+00:05:16,000 --> 00:05:18,000
+this is the folder, the folder I have open.
+
+122
+00:05:18,000 --> 00:05:21,000
+I want to zip and deploy that folder.
+
+123
+00:05:21,000 --> 00:05:23,000
+Now I'm gonna select the web app.
+
+124
+00:05:23,000 --> 00:05:24,000
+Now after you do that,
+
+125
+00:05:24,000 --> 00:05:26,000
+you'll be able to create a new web app here
+
+126
+00:05:26,000 --> 00:05:28,000
+by clicking on that.
+
+127
+00:05:28,000 --> 00:05:30,000
+Or you can use one that you've already created.
+
+128
+00:05:30,000 --> 00:05:33,000
+Now I've already created one in setting this up.
+
+129
+00:05:33,000 --> 00:05:35,000
+So I've actually got a few,
+
+130
+00:05:35,000 --> 00:05:38,000
+and I'm gonna deploy to this web app instance,
+
+131
+00:05:38,000 --> 00:05:40,000
+which is named after my wife,
+
+132
+00:05:40,000 --> 00:05:41,000
+who made the suggestion
+
+133
+00:05:41,000 --> 00:05:45,000
+that I should cover this procedure using an IDE.
+
+134
+00:05:45,000 --> 00:05:48,000
+So I'll just select that location
+
+135
+00:05:48,000 --> 00:05:50,000
+and then I get this little dialogue here.
+
+136
+00:05:50,000 --> 00:05:52,000
+Would you like to update your workspace configuration?
+
+137
+00:05:52,000 --> 00:05:56,000
+And I'm gonna answer Yes to this question.
+
+138
+00:05:56,000 --> 00:05:59,000
+And then I just get the confirmation here
+
+139
+00:05:59,000 --> 00:06:03,000
+to deploy to this web app instance.
+
+140
+00:06:03,000 --> 00:06:05,000
+And then you'll see this little status here.
+
+141
+00:06:05,000 --> 00:06:09,000
+If you want to go to output or the output window,
+
+142
+00:06:09,000 --> 00:06:11,000
+it will show you the commands that are running.
+
+143
+00:06:11,000 --> 00:06:14,000
+So here's the output that you will see
+
+144
+00:06:14,000 --> 00:06:16,000
+from the output window.
+
+145
+00:06:16,000 --> 00:06:18,000
+And depending on the application you're deploying,
+
+146
+00:06:18,000 --> 00:06:20,000
+it could take a couple of seconds
+
+147
+00:06:20,000 --> 00:06:22,000
+or it could take several minutes.
+
+148
+00:06:22,000 --> 00:06:24,000
+-: Two hours later.
+
+149
+00:06:24,000 --> 00:06:27,000
+-: So now, obviously not instantaneous,
+
+150
+00:06:27,000 --> 00:06:29,000
+but you get this or you should get this.
+
+151
+00:06:29,000 --> 00:06:30,000
+And there's a couple things you could do.
+
+152
+00:06:30,000 --> 00:06:34,000
+You could go out to Azure and browse to your app service.
+
+153
+00:06:34,000 --> 00:06:37,000
+You could click there in the case of VS Code
+
+154
+00:06:37,000 --> 00:06:40,000
+and you should be able to browse the website
+
+155
+00:06:40,000 --> 00:06:42,000
+and open up the link.
+
+156
+00:06:42,000 --> 00:06:43,000
+And when you're done, you get this.
+
+157
+00:06:43,000 --> 00:06:47,000
+You get the same game that you deployed locally
+
+158
+00:06:47,000 --> 00:06:52,000
+but now it is most definitely on an Azure deployment.
+
+159
+00:06:52,000 --> 00:06:52,000
+So that's it.
+
+160
+00:06:52,000 --> 00:06:56,000
+The button clicking takes all of about 8.3 seconds.
+
+161
+00:06:56,000 --> 00:06:58,000
+Once you have that connection
+
+162
+00:06:58,000 --> 00:07:02,000
+between your IDE and your deployment environment,
+
+163
+00:07:02,000 --> 00:07:05,000
+it usually only takes just a matter of moments
+
+164
+00:07:05,000 --> 00:07:10,000
+to get a code repository pushed up into that container
+
+165
+00:07:10,000 --> 00:07:14,000
+or that virtual machine or that web app instance.
+

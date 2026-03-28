@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:04,000
+: Chúng ta sẽ bắt đầu tìm hiểu về Azure DevOps bằng cách xem xét bảng (boards).
+
+2
+00:00:04,000 --> 00:00:07,000
+Bảng (boards) là nơi các nhóm sẽ xác định công việc
+
+3
+00:00:07,000 --> 00:00:08,000
+cần phải làm,
+
+4
+00:00:08,000 --> 00:00:10,000
+sử dụng các định nghĩa và khung làm việc
+
+5
+00:00:10,000 --> 00:00:13,000
+tích hợp với hầu hết các nhóm phát triển hiện đại.
+
+6
+00:00:13,000 --> 00:00:15,000
+Tất cả đều là những thứ khá đơn giản,
+
+7
+00:00:15,000 --> 00:00:17,000
+và nếu bạn quen thuộc với phần mềm quản lý công việc,
+
+8
+00:00:17,000 --> 00:00:20,000
+như Jira hay Ravetree, hoặc với các khung làm việc,
+
+9
+00:00:20,000 --> 00:00:21,000
+như Agile và Scrum,
+
+10
+00:00:21,000 --> 00:00:24,000
+bạn sẽ hiểu bảng (boards) khá nhanh chóng.
+
+11
+00:00:24,000 --> 00:00:26,000
+Và ngay cả khi bạn không quen thuộc, điều đó cũng không sao.
+
+12
+00:00:26,000 --> 00:00:29,000
+Tôi sẽ cung cấp ngữ cảnh cần thiết khi chúng ta tiếp tục.

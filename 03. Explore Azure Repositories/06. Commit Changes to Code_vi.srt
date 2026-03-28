@@ -1,0 +1,527 @@
+1
+00:00:02,000 --> 00:00:06,000
+: Trong bài học này, chúng ta sẽ lấy một ví dụ rất đơn giản
+
+2
+00:00:06,000 --> 00:00:10,000
+và chúng ta sẽ lấy một kho lưu trữ, tạo một nhánh
+
+3
+00:00:10,000 --> 00:00:12,000
+và sau đó thực hiện một thay đổi đối với mã của chúng ta
+
+4
+00:00:12,000 --> 00:00:15,000
+trong kho lưu trữ đó và sau đó cam kết mã đó.
+
+5
+00:00:15,000 --> 00:00:17,000
+Vì vậy, thứ mà chúng ta sẽ làm việc với,
+
+6
+00:00:17,000 --> 00:00:19,000
+kho lưu trữ mà chúng ta sẽ làm việc với
+
+7
+00:00:19,000 --> 00:00:24,000
+trong bài học này không phải là flatter, mà thay vào đó sẽ là
+
+8
+00:00:24,000 --> 00:00:28,000
+kho lưu trữ có thể là kho lưu trữ đầu tiên mà bạn đã tạo.
+
+9
+00:00:28,000 --> 00:00:31,000
+Vì vậy, trong trường hợp của tôi, đó là McGuffin và nó là thứ gì đó
+
+10
+00:00:31,000 --> 00:00:33,000
+mà chỉ có một tệp read me trong đó.
+
+11
+00:00:33,000 --> 00:00:36,000
+Vì vậy, nếu bạn chưa làm điều đó khi bạn nhấp vào repos lần đầu tiên
+
+12
+00:00:36,000 --> 00:00:40,000
+trong môi trường Azure DevOps của bạn, hãy thực hiện ngay bây giờ.
+
+13
+00:00:40,000 --> 00:00:44,000
+Hãy nhấp vào đây và tạo một kho lưu trữ mới
+
+14
+00:00:44,000 --> 00:00:45,000
+và sau đó tạo một kho lưu trữ mới
+
+15
+00:00:45,000 --> 00:00:48,000
+với một tệp read me và sau đó đặt tên cho nó.
+
+16
+00:00:48,000 --> 00:00:51,000
+Bạn có thể đặt tên cho nó là test hoặc demo hoặc tương tự.
+
+17
+00:00:51,000 --> 00:00:54,000
+Bây giờ bạn có thể cần tạm dừng phát lại trong khi bạn thiết lập
+
+18
+00:00:54,000 --> 00:00:57,000
+kho lưu trữ demo đó chỉ với tệp read me.
+
+19
+00:00:57,000 --> 00:00:59,000
+Nhưng khi bạn hoàn thành, hãy biết rằng
+
+20
+00:00:59,000 --> 00:01:01,000
+chúng ta sẽ xử lý
+
+21
+00:01:01,000 --> 00:01:06,000
+ba thuật ngữ DevOps hoặc get trong bài học này.
+
+22
+00:01:07,000 --> 00:01:09,000
+Và một trong những thuật ngữ đó là branch.
+
+23
+00:01:09,000 --> 00:01:12,000
+Vì vậy, một nhánh đại diện cho một tập hợp duy nhất
+
+24
+00:01:12,000 --> 00:01:15,000
+các thay đổi mã được đặt tên duy nhất.
+
+25
+00:01:15,000 --> 00:01:16,000
+Vì vậy, ngay lập tức
+
+26
+00:01:16,000 --> 00:01:20,000
+chúng ta sẽ phân nhánh mã đó trong kho lưu trữ readme của chúng ta.
+
+27
+00:01:20,000 --> 00:01:22,000
+Ý nghĩa của việc làm việc với một nhánh
+
+28
+00:01:22,000 --> 00:01:27,000
+là bạn không làm việc với mã chính của mình.
+
+29
+00:01:27,000 --> 00:01:31,000
+Vì vậy, điều này sẽ cho phép phát triển tiếp tục
+
+30
+00:01:31,000 --> 00:01:35,000
+với nhiều nhóm nhiều người tạo nhiều nhánh
+
+31
+00:01:35,000 --> 00:01:37,000
+từ một nhánh chính của mã.
+
+32
+00:01:37,000 --> 00:01:38,000
+Và nó sẽ không làm xáo trộn
+
+33
+00:01:38,000 --> 00:01:43,000
+với dòng mã chính được triển khai.
+
+34
+00:01:43,000 --> 00:01:45,000
+Và đó là ý nghĩa của một nhánh.
+
+35
+00:01:45,000 --> 00:01:48,000
+Và đó cũng là ý nghĩa của một nhánh chính.
+
+36
+00:01:48,000 --> 00:01:50,000
+Nhánh chính là mã có thể triển khai.
+
+37
+00:01:50,000 --> 00:01:52,000
+Vì vậy, nếu bạn đang thực hiện các thay đổi
+
+38
+00:01:52,000 --> 00:01:54,000
+nếu nhiều người đang thực hiện các thay đổi
+
+39
+00:01:54,000 --> 00:01:57,000
+đối với nhánh chính của mã, bạn nhanh chóng nhận được
+
+40
+00:01:57,000 --> 00:02:00,000
+vào tình huống mà những thay đổi đó sẽ lan tỏa,
+
+41
+00:02:00,000 --> 00:02:03,000
+ảnh hưởng đến người khác và nó có thể gây ra xung đột,
+
+42
+00:02:03,000 --> 00:02:06,000
+nó có thể làm hỏng mã của bạn.
+
+43
+00:02:06,000 --> 00:02:08,000
+Bây giờ, các thuật ngữ khác mà chúng ta đang xử lý
+
+44
+00:02:08,000 --> 00:02:11,000
+trong bài học này là khái niệm commit.
+
+45
+00:02:11,000 --> 00:02:13,000
+Đây chỉ là một lần lưu
+
+46
+00:02:13,000 --> 00:02:17,000
+các thay đổi của kho lưu trữ tại một thời điểm cụ thể.
+
+47
+00:02:17,000 --> 00:02:19,000
+Vì vậy, nó thực sự không khác biệt
+
+48
+00:02:19,000 --> 00:02:24,000
+về mặt khái niệm so với việc lưu một bảng tính Excel.
+
+49
+00:02:24,000 --> 00:02:27,000
+Vì vậy, bạn nhấn Ctrl S trên bàn phím, nó sẽ lưu
+
+50
+00:02:27,000 --> 00:02:29,000
+nó cam kết các thay đổi mà bạn đã thực hiện
+
+51
+00:02:29,000 --> 00:02:32,000
+trong bảng tính của bạn tại một thời điểm cụ thể.
+
+52
+00:02:32,000 --> 00:02:34,000
+Và sau đó, nếu bạn có kiểm soát phiên bản hoạt động
+
+53
+00:02:34,000 --> 00:02:37,000
+nếu bạn có bảng tính Excel đó được lưu
+
+54
+00:02:37,000 --> 00:02:40,000
+trong SharePoint chẳng hạn, bạn sẽ có thể hoàn nguyên
+
+55
+00:02:40,000 --> 00:02:44,000
+bảng tính đó về một ngày trước hoặc có thể một tuần trước.
+
+56
+00:02:44,000 --> 00:02:46,000
+Đó là ý nghĩa của một commit.
+
+57
+00:02:46,000 --> 00:02:51,000
+Nó đặt dấu thời gian cho một loạt các thay đổi trong mã của bạn.
+
+58
+00:02:51,000 --> 00:02:52,000
+Và cuối cùng, thuật ngữ khác
+
+59
+00:02:52,000 --> 00:02:55,000
+có liên quan đến bài học này là pull requests.
+
+60
+00:02:55,000 --> 00:02:59,000
+Và đây là quy trình được sử dụng để xem xét mã
+
+61
+00:02:59,000 --> 00:03:03,000
+trong một nhánh trước khi hợp nhất nó vào một nhánh khác.
+
+62
+00:03:03,000 --> 00:03:06,000
+Vì vậy, điều này thường được sử dụng trong ngữ cảnh, Này
+
+63
+00:03:06,000 --> 00:03:10,000
+Tôi đã làm một số thay đổi mã trong nhánh này.
+
+64
+00:03:10,000 --> 00:03:13,000
+Hãy hợp nhất các thay đổi này vào nhánh chính.
+
+65
+00:03:13,000 --> 00:03:17,000
+Và sau đó nhánh mã chính đó lại có thể triển khai được.
+
+66
+00:03:17,000 --> 00:03:20,000
+Bây giờ, hãy đưa từng khái niệm trong ba khái niệm này vào hoạt động
+
+67
+00:03:20,000 --> 00:03:25,000
+trong bản trình diễn rất đơn giản này trong Azure DevOps.
+
+68
+00:03:25,000 --> 00:03:26,000
+Vì vậy, bạn có kho lưu trữ này
+
+69
+00:03:26,000 --> 00:03:29,000
+và của tôi lại được gọi là McGuffin.
+
+70
+00:03:29,000 --> 00:03:30,000
+Và một trong những điều bạn có thể làm
+
+71
+00:03:30,000 --> 00:03:33,000
+với một tệp read me như bạn sẽ sớm thấy
+
+72
+00:03:33,000 --> 00:03:36,000
+là bạn có thể thực hiện các thay đổi đối với mã
+
+73
+00:03:36,000 --> 00:03:40,000
+trong tệp read me đó mà không cần rời khỏi trình duyệt web.
+
+74
+00:03:40,000 --> 00:03:42,000
+Bạn thậm chí không cần IDE
+
+75
+00:03:42,000 --> 00:03:44,000
+hoặc môi trường phát triển tích hợp
+
+76
+00:03:44,000 --> 00:03:46,000
+để làm điều đó.
+
+77
+00:03:46,000 --> 00:03:48,000
+Vì vậy, điều đầu tiên chúng ta sẽ làm là đảm bảo chúng ta đang
+
+78
+00:03:48,000 --> 00:03:50,000
+trong kho lưu trữ chính xác.
+
+79
+00:03:50,000 --> 00:03:53,000
+Và sau đó bạn thấy ở đây, bạn thấy master này.
+
+80
+00:03:53,000 --> 00:03:55,000
+Vì vậy, bây giờ tôi đang làm việc với nhánh master
+
+81
+00:03:55,000 --> 00:03:58,000
+của mã mà thường tôi không muốn làm
+
+82
+00:03:58,000 --> 00:04:00,000
+khi tôi thực hiện các thay đổi đối với tệp read me.
+
+83
+00:04:00,000 --> 00:04:02,000
+Trên thực tế, nếu bạn muốn xem lại nội dung
+
+84
+00:04:02,000 --> 00:04:05,000
+của tệp read me, bạn chỉ cần nhấp vào nó.
+
+85
+00:04:05,000 --> 00:04:08,000
+Và trong bản xem trước ở đây, bạn có thể thấy
+
+86
+00:04:08,000 --> 00:04:10,000
+rằng bạn có phần giới thiệu, bắt đầu,
+
+87
+00:04:10,000 --> 00:04:12,000
+xây dựng và kiểm thử, v.v.
+
+88
+00:04:12,000 --> 00:04:15,000
+Vì vậy, điều đầu tiên tôi sẽ làm là tôi sẽ nhấp
+
+89
+00:04:15,000 --> 00:04:19,000
+vào trình đơn thả xuống master và tôi sẽ tạo một nhánh mới.
+
+90
+00:04:19,000 --> 00:04:22,000
+Bây giờ bạn có thể đặt tên cho nhánh mới.
+
+91
+00:04:22,000 --> 00:04:26,000
+Trong hầu hết các trường hợp, khi bạn làm việc trong môi trường nhóm
+
+92
+00:04:26,000 --> 00:04:29,000
+bạn sẽ có một số quy ước đặt tên
+
+93
+00:04:29,000 --> 00:04:32,000
+cho phép mọi người nhanh chóng xác định
+
+94
+00:04:32,000 --> 00:04:34,000
+nhánh mã nào đang được làm việc
+
+95
+00:04:34,000 --> 00:04:37,000
+và ai đang thực hiện các thay đổi
+
+96
+00:04:37,000 --> 00:04:40,000
+hoặc nhóm nào đang thực hiện các thay đổi đối với một nhánh cụ thể.
+
+97
+00:04:40,000 --> 00:04:42,000
+Vì vậy, bây giờ như bạn có thể thấy, tôi đã đặt tên cho nó.
+
+98
+00:04:42,000 --> 00:04:46,000
+Bạn có thể sử dụng dấu gạch chéo để mô tả
+
+99
+00:04:46,000 --> 00:04:50,000
+và kiểu như liên kết một loại chỉnh sửa cụ thể
+
+100
+00:04:50,000 --> 00:04:52,000
+với một người dùng cụ thể trong một nhóm cụ thể, hoặc tương tự.
+
+101
+00:04:52,000 --> 00:04:53,000
+Tất nhiên, không có câu trả lời đúng
+
+102
+00:04:53,000 --> 00:04:56,000
+hay sai về hệ thống phân cấp đặt tên của bạn.
+
+103
+00:04:56,000 --> 00:04:58,000
+Bạn dựa trên một bản master.
+
+104
+00:04:58,000 --> 00:05:00,000
+Bạn có thể đôi khi tạo các nhánh
+
+105
+00:05:00,000 --> 00:05:03,000
+của các nhánh và sau đó ở đây trong mục công việc của bạn,
+
+106
+00:05:03,000 --> 00:05:06,000
+vì vậy liên kết, bạn sẽ có một tùy chọn ở đây.
+
+107
+00:05:06,000 --> 00:05:08,000
+Và tất nhiên nó phụ thuộc vào việc bạn đã cấu hình điều này
+
+108
+00:05:08,000 --> 00:05:12,000
+trong bảng điều khiển hay chưa, nhưng bạn có thể liên kết nó
+
+109
+00:05:13,000 --> 00:05:15,000
+vì vậy bạn đang sửa lỗi và bạn có thể liên kết nó
+
+110
+00:05:15,000 --> 00:05:18,000
+với một mục công việc, có thể là tạo một quy trình get
+
+111
+00:05:18,000 --> 00:05:21,000
+trong trường hợp này hoặc theo cách thực tế hơn.
+
+112
+00:05:21,000 --> 00:05:25,000
+Bạn sẽ liên kết nó với một yêu cầu tính năng cụ thể
+
+113
+00:05:25,000 --> 00:05:28,000
+một user story, một bản sửa lỗi, hoặc thứ gì đó tương tự.
+
+114
+00:05:28,000 --> 00:05:31,000
+Vì vậy, khi tôi hoàn thành và tôi sẽ không làm
+
+115
+00:05:31,000 --> 00:05:33,000
+điều đó ngay tại đây, tôi sẽ không liên kết nó với bất kỳ mục công việc nào.
+
+116
+00:05:33,000 --> 00:05:36,000
+Tất cả những gì tôi sẽ làm là tạo nhánh.
+
+117
+00:05:36,000 --> 00:05:39,000
+Vì vậy, bây giờ một khi điều đó hoàn tất, bạn có thể xác minh
+
+118
+00:05:39,000 --> 00:05:42,000
+rằng bạn hiện đang làm việc trong nhánh bằng cách lên đây.
+
+119
+00:05:42,000 --> 00:05:44,000
+Vì vậy, đây là nơi bạn sẽ điều hướng
+
+120
+00:05:44,000 --> 00:05:46,000
+giữa các nhánh khác nhau.
+
+121
+00:05:46,000 --> 00:05:51,000
+Vì vậy, có bản master mà bạn có thể đi và làm việc.
+
+122
+00:05:51,000 --> 00:05:54,000
+Và sau đó trong danh sách thả xuống ở đây, có các nhánh
+
+123
+00:05:54,000 --> 00:05:58,000
+mà tôi đã tạo được liên kết với tài khoản của mình.
+
+124
+00:05:58,000 --> 00:06:00,000
+Vì vậy, bây giờ chúng ta đang chỉnh sửa nhánh, chúng ta muốn
+
+125
+00:06:00,000 --> 00:06:03,000
+chỉnh sửa, tôi có thể nhấp vào tệp và chọn chỉnh sửa.
+
+126
+00:06:03,000 --> 00:06:07,000
+Và trong trường hợp này, tôi có thể thực hiện các chỉnh sửa
+
+127
+00:06:07,000 --> 00:06:10,000
+cho mã readme này mà không cần rời khỏi trình duyệt web.
+
+128
+00:06:10,000 --> 00:06:12,000
+Vì vậy, trong trường hợp này
+
+129
+00:06:12,000 --> 00:06:15,000
+tôi chỉ cần đặt con trỏ vào dòng ba, nhấn enter
+
+130
+00:06:15,000 --> 00:06:19,000
+và sau đó chỉnh sửa nhanh tệp này.
+
+131
+00:06:19,000 --> 00:06:22,000
+Vì vậy, bây giờ chúng ta đã thay đổi một đoạn mã rất đơn giản.
+
+132
+00:06:22,000 --> 00:06:24,000
+Chúng ta đã sẵn sàng để thực hiện pull request trong bài học tiếp theo.

@@ -1,0 +1,419 @@
+1
+00:00:02,000 --> 00:00:03,000
+: Được rồi, chào mừng trở lại.
+
+2
+00:00:03,000 --> 00:00:06,000
+Và trong bài học này, chúng ta sẽ bắt đầu ngay.
+
+3
+00:00:06,000 --> 00:00:08,000
+Chúng ta sẽ mở một trình duyệt web
+
+4
+00:00:08,000 --> 00:00:12,000
+và tạo tổ chức Azure của mình, thiết lập dự án đầu tiên.
+
+5
+00:00:12,000 --> 00:00:13,000
+Và khi làm điều đó,
+
+6
+00:00:13,000 --> 00:00:17,000
+chúng ta sẽ tạo môi trường lab mà chúng ta sẽ sử dụng
+
+7
+00:00:17,000 --> 00:00:18,000
+trong suốt khóa học này.
+
+8
+00:00:18,000 --> 00:00:19,000
+Hãy bắt đầu ngay.
+
+9
+00:00:19,000 --> 00:00:22,000
+Bây giờ chúng ta đã sẵn sàng thực hiện một nhiệm vụ rất kỹ thuật
+
+10
+00:00:22,000 --> 00:00:24,000
+là đăng ký tài khoản.
+
+11
+00:00:24,000 --> 00:00:27,000
+Vì vậy, tất cả những gì bạn phải làm để thực hiện việc này, như tôi đã đề cập,
+
+12
+00:00:27,000 --> 00:00:28,000
+chỉ là mở một trình duyệt web
+
+13
+00:00:28,000 --> 00:00:31,000
+và sau đó bạn sẽ truy cập trang web này.
+
+14
+00:00:31,000 --> 00:00:33,000
+Bây giờ, bạn có thể tìm kiếm nếu muốn với Azure DevOps,
+
+15
+00:00:33,000 --> 00:00:36,000
+nhưng nó là một trang web khá dễ nhớ.
+
+16
+00:00:36,000 --> 00:00:40,000
+Đó là dev.azure.com,
+
+17
+00:00:40,000 --> 00:00:42,000
+và tôi đang sử dụng cửa sổ ẩn danh ngay bây giờ
+
+18
+00:00:42,000 --> 00:00:45,000
+để trình duyệt không sử dụng thông tin xác thực bộ nhớ cache
+
+19
+00:00:45,000 --> 00:00:48,000
+cho môi trường DevOps đã được tạo trước đó.
+
+20
+00:00:48,000 --> 00:00:50,000
+Vì vậy, tôi chỉ cần truy cập ở đây.
+
+21
+00:00:50,000 --> 00:00:52,000
+Và sau đó bạn sẽ thấy một trang
+
+22
+00:00:52,000 --> 00:00:53,000
+trông giống như thế này.
+
+23
+00:00:53,000 --> 00:00:54,000
+Bây giờ, tất nhiên, điều này có thể thay đổi
+
+24
+00:00:54,000 --> 00:00:56,000
+vào thời điểm bạn xem bài này,
+
+25
+00:00:56,000 --> 00:00:57,000
+nhưng bạn có hai nút lớn ở đây.
+
+26
+00:00:57,000 --> 00:01:00,000
+Bắt đầu miễn phí hoặc bắt đầu miễn phí với GitHub.
+
+27
+00:01:00,000 --> 00:01:03,000
+Bây giờ, như tôi đã đề cập, chúng ta sẽ giải thích tất cả các thuật ngữ này
+
+28
+00:01:03,000 --> 00:01:07,000
+khi chúng ta tiếp tục để cung cấp cho bạn ngữ cảnh cần thiết.
+
+29
+00:01:07,000 --> 00:01:09,000
+Vì vậy, nếu bạn là nhà phát triển,
+
+30
+00:01:09,000 --> 00:01:11,000
+bạn có lẽ đã biết GitHub là gì,
+
+31
+00:01:11,000 --> 00:01:13,000
+bạn có thể đã có tài khoản GitHub
+
+32
+00:01:13,000 --> 00:01:15,000
+và bạn hoàn toàn có thể tạo tổ chức của mình
+
+33
+00:01:15,000 --> 00:01:16,000
+bằng tài khoản GitHub miễn phí
+
+34
+00:01:16,000 --> 00:01:18,000
+hoặc bắt đầu miễn phí với tài khoản GitHub.
+
+35
+00:01:18,000 --> 00:01:22,000
+Chúng ta sẽ, hoặc tôi sẽ demo điều này ngay đây
+
+36
+00:01:22,000 --> 00:01:24,000
+đó là nút bắt đầu miễn phí này.
+
+37
+00:01:24,000 --> 00:01:26,000
+Và tôi sẽ sử dụng tài khoản Microsoft
+
+38
+00:01:26,000 --> 00:01:28,000
+để tạo tổ chức DevOps của mình
+
+39
+00:01:28,000 --> 00:01:30,000
+và tạo môi trường lab của chúng ta.
+
+40
+00:01:30,000 --> 00:01:33,000
+Bây giờ, trước khi tôi nhấp vào đó, hãy lưu ý xuống đây
+
+41
+00:01:33,000 --> 00:01:35,000
+rằng nếu bạn đã có tài khoản Microsoft,
+
+42
+00:01:35,000 --> 00:01:39,000
+bạn có thể sử dụng nó để đăng nhập vào Azure DevOps và bắt đầu.
+
+43
+00:01:39,000 --> 00:01:42,000
+Vì vậy, một lần nữa, không có câu trả lời đúng hay sai
+
+44
+00:01:42,000 --> 00:01:44,000
+vì DevOps không phải là một thứ cụ thể,
+
+45
+00:01:44,000 --> 00:01:46,000
+nhưng nếu bạn chưa từng làm điều này trước đây,
+
+46
+00:01:46,000 --> 00:01:48,000
+đây là nơi bạn có lẽ muốn bắt đầu
+
+47
+00:01:48,000 --> 00:01:51,000
+và sau đó bạn sẽ đăng nhập.
+
+48
+00:01:51,000 --> 00:01:53,000
+Vì vậy, tôi sẽ tiến hành nhập thông tin đăng nhập tài khoản của mình
+
+49
+00:01:53,000 --> 00:01:57,000
+mà tôi muốn sử dụng với môi trường DevOps này.
+
+50
+00:01:57,000 --> 00:01:59,000
+Vì vậy, tôi sẽ sử dụng tài khoản Microsoft này
+
+51
+00:01:59,000 --> 00:02:00,000
+hmsbrian@likeabosslearning.com.
+
+52
+00:02:00,000 --> 00:02:02,000
+Tôi sẽ nhấp vào tiếp theo.
+
+53
+00:02:02,000 --> 00:02:05,000
+Sau khi tôi nhấp vào tiếp theo, tôi được hỏi có muốn ở lại đăng nhập không
+
+54
+00:02:05,000 --> 00:02:07,000
+và tôi sẽ nhấp vào có ở đây.
+
+55
+00:02:07,000 --> 00:02:09,000
+Và bây giờ bạn được yêu cầu bắt đầu.
+
+56
+00:02:10,000 --> 00:02:12,000
+Vì vậy, hãy chọn quốc gia/khu vực của bạn từ danh sách thả xuống.
+
+57
+00:02:12,000 --> 00:02:14,000
+Rõ ràng, tôi ở Hoa Kỳ, à,
+
+58
+00:02:14,000 --> 00:02:16,000
+có lẽ không rõ ràng, nó có thể ở bất kỳ đâu
+
+59
+00:02:16,000 --> 00:02:18,000
+nhưng quốc gia/khu vực của tôi là Hoa Kỳ.
+
+60
+00:02:18,000 --> 00:02:20,000
+Vì vậy, tôi sẽ nhấp vào tiếp tục
+
+61
+00:02:20,000 --> 00:02:24,000
+và nó sẽ đưa tôi đến tổ chức Azure DevOps.
+
+62
+00:02:24,000 --> 00:02:25,000
+Vì vậy, xin chúc mừng.
+
+63
+00:02:25,000 --> 00:02:29,000
+Chúng ta đã tạo tài khoản, tài khoản Microsoft
+
+64
+00:02:29,000 --> 00:02:33,000
+và sử dụng tài khoản đó để thiết lập môi trường Azure DevOps
+
+65
+00:02:33,000 --> 00:02:36,000
+hoặc bạn đã sử dụng tài khoản hiện có để làm điều tương tự.
+
+66
+00:02:36,000 --> 00:02:39,000
+Lưu ý rằng tổ chức mà bạn sẽ tạo
+
+67
+00:02:39,000 --> 00:02:42,000
+sẽ có một tên mặc định,
+
+68
+00:02:42,000 --> 00:02:44,000
+nhưng bạn chắc chắn có thể tạo các tổ chức mới
+
+69
+00:02:44,000 --> 00:02:47,000
+và điều đó rất điển hình để tạo nhiều tổ chức
+
+70
+00:02:47,000 --> 00:02:49,000
+để có thể phản ánh các dòng sản phẩm khác nhau
+
+71
+00:02:49,000 --> 00:02:52,000
+hoặc các phòng ban khác nhau trong một công ty lớn hơn.
+
+72
+00:02:52,000 --> 00:02:55,000
+Để làm điều đó, bạn chỉ cần nhấp vào tổ chức mới,
+
+73
+00:02:55,000 --> 00:02:58,000
+quyết định xem bạn có muốn nhận mẹo thông tin không,
+
+74
+00:02:58,000 --> 00:03:02,000
+và sau đó đặt tên cho tổ chức Azure DevOps tại đây,
+
+75
+00:03:02,000 --> 00:03:03,000
+tên được đề xuất,
+
+76
+00:03:03,000 --> 00:03:07,000
+nó sẽ tăng số tổ chức lên một
+
+77
+00:03:07,000 --> 00:03:09,000
+và tên của tổ chức thực sự không quá quan trọng.
+
+78
+00:03:09,000 --> 00:03:10,000
+Vì vậy, tôi sẽ dành một chút thời gian ở đây
+
+79
+00:03:10,000 --> 00:03:13,000
+và tôi sẽ tạo tên tổ chức
+
+80
+00:03:13,000 --> 00:03:16,000
+và chúng ta sẽ gọi nó là like a boss DevOps,
+
+81
+00:03:20,000 --> 00:03:22,000
+lưu trữ các dự án ở Trung tâm Hoa Kỳ.
+
+82
+00:03:22,000 --> 00:03:23,000
+Đây là lựa chọn trung tâm dữ liệu trong Azure
+
+83
+00:03:23,000 --> 00:03:26,000
+nơi các dự án DevOps của bạn sẽ được lưu trữ.
+
+84
+00:03:26,000 --> 00:03:28,000
+Vì vậy, tôi sẽ nhấp vào ok ở đó hoặc tiếp tục.
+
+85
+00:03:28,000 --> 00:03:31,000
+Và sau một chút, bạn có thể thấy
+
+86
+00:03:31,000 --> 00:03:32,000
+rằng bạn được đưa trở lại cùng một nơi
+
+87
+00:03:32,000 --> 00:03:34,000
+và bạn được nhắc tạo một dự án để bắt đầu
+
+88
+00:03:34,000 --> 00:03:36,000
+mà chúng ta sẽ làm trong bài học tiếp theo.
+
+89
+00:03:36,000 --> 00:03:39,000
+Nếu bạn muốn xóa một tổ chức,
+
+90
+00:03:39,000 --> 00:03:41,000
+tất cả những gì bạn phải làm là chọn nó,
+
+91
+00:03:41,000 --> 00:03:43,000
+đi đến cài đặt tổ chức.
+
+92
+00:03:43,000 --> 00:03:45,000
+Bạn có thể thay đổi tên, có thể là URL,
+
+93
+00:03:45,000 --> 00:03:48,000
+nhưng xuống trang này
+
+94
+00:03:48,000 --> 00:03:49,000
+bạn sẽ có thể xóa tổ chức.
+
+95
+00:03:49,000 --> 00:03:52,000
+Vì vậy, bạn phải xác nhận bằng cách gõ,
+
+96
+00:03:52,000 --> 00:03:55,000
+nhưng khi bạn hoàn thành, nhấp vào xóa
+
+97
+00:03:55,000 --> 00:03:57,000
+và bạn sẽ đã dọn dẹp một tổ chức.
+
+98
+00:03:57,000 --> 00:03:59,000
+Vì vậy, tôi sẽ làm điều đó, và tôi sẽ nhấp vào xóa
+
+99
+00:03:59,000 --> 00:04:03,000
+và bây giờ nó sẽ đưa tôi trở lại trang đăng nhập
+
+100
+00:04:03,000 --> 00:04:05,000
+Kết thúc.
+
+101
+00:04:05,000 --> 00:04:07,000
+và yêu cầu tôi đăng nhập lại.
+
+102
+00:04:07,000 --> 00:04:10,000
+Và giờ tôi đã quay lại môi trường thử nghiệm của mình.
+
+103
+00:04:10,000 --> 00:04:11,000
+Vậy là xong, chúng ta đã hoàn thành.
+
+104
+00:04:11,000 --> 00:04:14,000
+Chúng ta đã cấu hình xong môi trường lab,
+
+105
+00:04:14,000 --> 00:04:17,000
+chúng ta sẽ tiếp tục thảo luận trong bài học tiếp theo.

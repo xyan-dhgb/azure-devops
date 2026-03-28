@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:06,000
+So just a quick note here to expand on a couple of the things that we're talking about as we talk about
+
+2
+00:00:06,000 --> 00:00:08,000
+Azure DevOps boards.
+
+3
+00:00:08,000 --> 00:00:14,000
+When we're talking about boards and we're talking about tracking and planning work in an Azure DevOps
+
+4
+00:00:14,000 --> 00:00:22,000
+board, we're talking about that place where the discussion of DevOps intersects with the discussion
+
+5
+00:00:22,000 --> 00:00:27,000
+of project and product management, and more product management.
+
+6
+00:00:28,000 --> 00:00:33,000
+Since I first recorded this course, not only have I grown out the hair and the beard just a little
+
+7
+00:00:33,000 --> 00:00:39,000
+bit, but I've also become scrum certified and scrum is an agile framework.
+
+8
+00:00:39,000 --> 00:00:45,000
+And so I just want to take a moment and point out that when you're using these things for the first
+
+9
+00:00:45,000 --> 00:00:48,000
+time, it can become very confusing.
+
+10
+00:00:48,000 --> 00:00:57,000
+But to fully unpack what agile is, for example, takes an entire different an entire separate course.
+
+11
+00:00:57,000 --> 00:01:01,000
+So to define what an epic is, a feature, a task.
+
+12
+00:01:01,000 --> 00:01:05,000
+And then this one is especially interesting a user story.
+
+13
+00:01:05,000 --> 00:01:12,000
+You hear that all the time in the development world and the product management world and the project
+
+14
+00:01:12,000 --> 00:01:18,000
+management world, especially in IT departments or in tech organizations.
+
+15
+00:01:18,000 --> 00:01:22,000
+Asians, fully unpacking and defining each and every one of these items that just appears here.
+
+16
+00:01:22,000 --> 00:01:28,000
+Under the agile processes, the work item types would be a separate course.
+
+17
+00:01:28,000 --> 00:01:29,000
+And in fact it is.
+
+18
+00:01:29,000 --> 00:01:38,000
+So really the point of this brief lesson here is just to point this out and to mention that I've got
+
+19
+00:01:38,000 --> 00:01:44,000
+with my colleague Guy Larkin, an entire separate course that defines what agile is.
+
+20
+00:01:44,000 --> 00:01:48,000
+And agile really is a philosophy.
+
+21
+00:01:48,000 --> 00:01:50,000
+I wouldn't even call it a process.
+
+22
+00:01:50,000 --> 00:01:56,000
+Scrum is less of a process than a framework.
+
+23
+00:01:57,000 --> 00:02:02,000
+And so within the framework you might have what's known as a Kanban board.
+
+24
+00:02:02,000 --> 00:02:06,000
+Or you might have a scrum board, which looks like a Kanban board.
+
+25
+00:02:06,000 --> 00:02:12,000
+In any event, if you're new to this stuff, it's certainly not required, although really no training
+
+26
+00:02:12,000 --> 00:02:14,000
+is ever required.
+
+27
+00:02:14,000 --> 00:02:22,000
+But in order to be conversant in this very confusing vocabulary of agile scrum stories features, impediments,
+
+28
+00:02:22,000 --> 00:02:29,000
+backlogs, I highly recommend that you invest the three hours it will take you to get through that course,
+
+29
+00:02:29,000 --> 00:02:36,000
+and I'll leave a link to that course that you can easily use to sign up in the notes of this lesson.
+

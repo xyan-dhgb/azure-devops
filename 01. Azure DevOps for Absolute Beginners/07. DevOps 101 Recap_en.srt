@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,000
+-: In this section, we've defined what DevOps is
+
+2
+00:00:03,000 --> 00:00:05,000
+and why so many organizations are using
+
+3
+00:00:05,000 --> 00:00:07,000
+these set of practices to collaborate
+
+4
+00:00:07,000 --> 00:00:11,000
+and deploy code that their businesses depend on.
+
+5
+00:00:11,000 --> 00:00:13,000
+Of course, if you want to interact with this course strictly
+
+6
+00:00:13,000 --> 00:00:16,000
+as a lecture series, that's perfectly fine.
+
+7
+00:00:16,000 --> 00:00:19,000
+But if you wanna follow along with the demos that follow
+
+8
+00:00:19,000 --> 00:00:22,000
+as we look at Boards, Repos, Pipelines, and Test Plans,
+
+9
+00:00:22,000 --> 00:00:24,000
+be sure to take a moment
+
+10
+00:00:24,000 --> 00:00:26,000
+and set up your DevOps organization.
+
+11
+00:00:26,000 --> 00:00:28,000
+Either way, see you in the next section
+
+12
+00:00:28,000 --> 00:00:31,000
+as we explore Azure boards.
+

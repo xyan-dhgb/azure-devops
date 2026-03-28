@@ -1,0 +1,179 @@
+1
+00:00:02,000 --> 00:00:08,000
+Bây giờ, trước khi đi vào các thao tác nhấp chuột thực tế và bắt đầu tạo các pipeline của chúng ta trong Azure DevOps,
+
+2
+00:00:08,000 --> 00:00:12,000
+hãy trả lời câu hỏi cơ bản này: pipeline xây dựng là gì?
+
+3
+00:00:12,000 --> 00:00:18,000
+Và để cung cấp ngữ cảnh phù hợp cho câu trả lời đó, chúng ta thực sự cần bắt đầu với khái niệm này ngay tại đây
+
+4
+00:00:18,000 --> 00:00:19,000
+CI CD.
+
+5
+00:00:19,000 --> 00:00:25,000
+Vì vậy, đây là một thuật ngữ mà bạn có thể đã nghe khi cuộc trò chuyện chuyển sang DevOps.
+
+6
+00:00:25,000 --> 00:00:30,000
+Nhưng nó là viết tắt của tích hợp liên tục và triển khai liên tục.
+
+7
+00:00:30,000 --> 00:00:35,000
+Vì vậy, đây là một khái niệm hoặc thực sự là một mục tiêu mà DevOps hướng tới.
+
+8
+00:00:35,000 --> 00:00:39,000
+Và pipeline là sự biểu hiện của khái niệm đó.
+
+9
+00:00:39,000 --> 00:00:46,000
+Vì vậy, nói cách khác, pipeline là nơi thực tế nhất để thực hiện CI, CD, luôn xây dựng
+
+10
+00:00:46,000 --> 00:00:49,000
+mã, luôn triển khai mã cụ thể.
+
+11
+00:00:49,000 --> 00:00:50,000
+Đây là ý tôi muốn nói.
+
+12
+00:00:50,000 --> 00:00:58,000
+Nếu bạn xem định nghĩa pipeline của Microsoft trên trang DevOps, khi họ giải thích về
+
+13
+00:00:58,000 --> 00:01:03,000
+DevOps, bạn sẽ thấy rằng định nghĩa là đây là nơi bạn xây dựng, kiểm thử, triển khai
+
+14
+00:01:03,000 --> 00:01:09,000
+với CI, CD hoạt động với bất kỳ ngôn ngữ, nền tảng hoặc đám mây nào, và bạn có thể kết nối với GitHub hoặc bất kỳ
+
+15
+00:01:09,000 --> 00:01:13,000
+nhà cung cấp git nào khác và triển khai liên tục.
+
+16
+00:01:13,000 --> 00:01:18,000
+Vì vậy, thực sự, để hiểu đầy đủ ý của Microsoft ở đây, bạn cần hiểu CI, CD,
+
+17
+00:01:18,000 --> 00:01:20,000
+và bạn cũng cần hiểu GitHub và git.
+
+18
+00:01:20,000 --> 00:01:24,000
+Và tôi sẽ nói về GitHub và git trong một bài học riêng.
+
+19
+00:01:24,000 --> 00:01:31,000
+Nhưng điều quan trọng cần hiểu ngay bây giờ về pipeline Azure hoặc bất kỳ pipeline DevOps nào là
+
+20
+00:01:31,000 --> 00:01:36,000
+nó là việc thực thi quy trình tích hợp liên tục.
+
+21
+00:01:36,000 --> 00:01:40,000
+Đó là nơi quy trình CI diễn ra.
+
+22
+00:01:40,000 --> 00:01:46,000
+Pipeline mà chúng ta sẽ tạo cuối cùng là thứ sẽ chạy khi chúng ta gửi các thay đổi mã.
+
+23
+00:01:46,000 --> 00:01:55,000
+Khi chúng ta gửi mã, một loạt các tác vụ sẽ chạy, vì vậy các tác vụ đó có thể chạy tự động hoặc chúng có thể chạy
+
+24
+00:01:55,000 --> 00:01:56,000
+thủ công.
+
+25
+00:01:56,000 --> 00:02:04,000
+Hơn nữa, chúng sẽ chạy trên các kho lưu trữ mã nằm ở những nơi như GitHub, Bitbucket hoặc
+
+26
+00:02:04,000 --> 00:02:04,000
+Subversion.
+
+27
+00:02:04,000 --> 00:02:10,000
+Bây giờ, một trong những tác vụ đó sẽ là xây dựng hoặc triển khai mã.
+
+28
+00:02:10,000 --> 00:02:15,000
+Và thứ thực hiện điều đó trong pipeline là thứ được gọi là tác nhân xây dựng (build agent).
+
+29
+00:02:15,000 --> 00:02:21,000
+Tác nhân là phần mềm có thể cài đặt, chạy một lần một tác vụ xây dựng hoặc triển khai tại một thời điểm.
+
+30
+00:02:21,000 --> 00:02:26,000
+Vì vậy, trong thế giới Azure, chúng ta sử dụng tác nhân xây dựng được Microsoft lưu trữ.
+
+31
+00:02:26,000 --> 00:02:31,000
+Và lợi thế ở đó là việc bảo trì tác nhân đó được thuê ngoài cho Microsoft.
+
+32
+00:02:31,000 --> 00:02:35,000
+Vì vậy, nó là mã có thể cài đặt, nhưng chúng ta không cần phải cài đặt cục bộ.
+
+33
+00:02:35,000 --> 00:02:39,000
+Chúng ta có thể để Microsoft cấu hình và quản lý tác nhân xây dựng.
+
+34
+00:02:39,000 --> 00:02:44,000
+Cuối cùng, hãy biết rằng kết quả cuối cùng của một pipeline là thứ được gọi là tạo tác xây dựng (build artifact).
+
+35
+00:02:44,000 --> 00:02:51,000
+Vì vậy, thuật ngữ tạo tác trong ngữ cảnh này đề cập đến đơn vị được biên dịch nhỏ nhất mà chúng ta cần để kiểm thử hoặc triển khai
+
+36
+00:02:52,000 --> 00:02:53,000
+ứng dụng của chúng ta.
+
+37
+00:02:53,000 --> 00:03:00,000
+Vì vậy, đây là một vài ví dụ về tạo tác mà chúng ta có thể gặp khi chúng ta sử dụng pipeline DevOps.
+
+38
+00:03:00,000 --> 00:03:06,000
+Một trong số đó là ứng dụng Java hoặc dotnet được đóng gói vào tệp zip.
+
+39
+00:03:06,000 --> 00:03:14,000
+Một ví dụ khác có thể là một thư viện JavaScript hoặc C cộng cộng hoặc máy ảo, hoặc một image như
+
+40
+00:03:14,000 --> 00:03:17,000
+image Docker, nơi mã của chúng ta sẽ thực thi.
+
+41
+00:03:17,000 --> 00:03:23,000
+Bây giờ, nếu bạn không hoàn toàn quen thuộc với máy ảo hoặc image Docker, đừng lo lắng, chúng ta sẽ cung cấp
+
+42
+00:03:23,000 --> 00:03:26,000
+các thuật ngữ đó ngữ cảnh phù hợp khi chúng ta tiếp tục.
+
+43
+00:03:26,000 --> 00:03:32,000
+Mục đích của bài học này chỉ là cung cấp cho bạn tổng quan nhanh về một số thuật ngữ liên quan
+
+44
+00:03:32,000 --> 00:03:39,000
+đến pipeline Azure, đặc biệt là hiểu quy trình tích hợp liên tục và triển khai liên tục đó
+
+45
+00:03:39,000 --> 00:03:40,000
+quy trình.

@@ -1,0 +1,264 @@
+1
+00:00:00,000 --> 00:00:03,000
+-: Now, since I recorded the poll request lesson
+
+2
+00:00:03,000 --> 00:00:05,000
+there had been an update, a minor update or two
+
+3
+00:00:05,000 --> 00:00:06,000
+to the user interface.
+
+4
+00:00:06,000 --> 00:00:09,000
+So, if you were able to successfully follow along
+
+5
+00:00:09,000 --> 00:00:13,000
+with whatever you're seeing in your webpage in Azure DevOps,
+
+6
+00:00:13,000 --> 00:00:16,000
+then fine, you can probably skip this lesson.
+
+7
+00:00:16,000 --> 00:00:18,000
+If you found yourself getting a little bit hung up
+
+8
+00:00:18,000 --> 00:00:21,000
+on some of the button clicking,
+
+9
+00:00:21,000 --> 00:00:24,000
+then maybe this lesson is worth reviewing.
+
+10
+00:00:24,000 --> 00:00:25,000
+But it shouldn't take too long.
+
+11
+00:00:25,000 --> 00:00:28,000
+So, we're dealing again with the MacGuffin repo.
+
+12
+00:00:28,000 --> 00:00:32,000
+And first I wanna make sure that I use a new branch here.
+
+13
+00:00:32,000 --> 00:00:34,000
+So I'm gonna create a new branch
+
+14
+00:00:34,000 --> 00:00:39,000
+that I am gonna create for the changes to this master.
+
+15
+00:00:39,000 --> 00:00:41,000
+And again, it may not even be called Master
+
+16
+00:00:41,000 --> 00:00:44,000
+with the DevOps version you're using.
+
+17
+00:00:44,000 --> 00:00:46,000
+It probably is called Main by now.
+
+18
+00:00:46,000 --> 00:00:49,000
+So, I'll just quickly create a new name for this branch.
+
+19
+00:00:49,000 --> 00:00:52,000
+So, edits, or I'll just do new
+
+20
+00:00:54,000 --> 00:00:56,000
+UIBC
+
+21
+00:00:56,000 --> 00:00:58,000
+and it's based on Master, and that's fine.
+
+22
+00:00:58,000 --> 00:01:00,000
+I'll go ahead and click on Create.
+
+23
+00:01:00,000 --> 00:01:05,000
+And so now I'm in this branch and I am going to edit this
+
+24
+00:01:05,000 --> 00:01:07,000
+Read Me file. Don't worry about these two files.
+
+25
+00:01:07,000 --> 00:01:09,000
+These are things that you'll end up creating
+
+26
+00:01:09,000 --> 00:01:12,000
+later on as you follow through the exercises.
+
+27
+00:01:12,000 --> 00:01:14,000
+So, I'll just quickly add a new heading here
+
+28
+00:01:14,000 --> 00:01:16,000
+with a little extra text.
+
+29
+00:01:17,000 --> 00:01:19,000
+So, nothing fancy here, just a new heading
+
+30
+00:01:19,000 --> 00:01:22,000
+and some text covering the new PR tweak.
+
+31
+00:01:22,000 --> 00:01:23,000
+So, when I am ready
+
+32
+00:01:23,000 --> 00:01:26,000
+I can click on Commit to commit these changes
+
+33
+00:01:26,000 --> 00:01:29,000
+and then I can add a comment if I want to.
+
+34
+00:01:29,000 --> 00:01:32,000
+But I'm just gonna take the text that's there
+
+35
+00:01:32,000 --> 00:01:33,000
+and click on Commit.
+
+36
+00:01:33,000 --> 00:01:37,000
+And now, similar to before, you can create your poll request
+
+37
+00:01:37,000 --> 00:01:41,000
+without even leaving the files tab of the navigation page.
+
+38
+00:01:41,000 --> 00:01:43,000
+Or you can go to poll requests.
+
+39
+00:01:43,000 --> 00:01:45,000
+So you can start here
+
+40
+00:01:45,000 --> 00:01:48,000
+or you can create a poll request here.
+
+41
+00:01:48,000 --> 00:01:50,000
+And you'll see that the changes
+
+42
+00:01:50,000 --> 00:01:53,000
+in this branch, New UI_BC,
+
+43
+00:01:53,000 --> 00:01:56,000
+are being merged into the master branch.
+
+44
+00:01:56,000 --> 00:01:59,000
+And it's again, only called Master because
+
+45
+00:01:59,000 --> 00:02:02,000
+it was called Master when I originally created this repo.
+
+46
+00:02:02,000 --> 00:02:05,000
+So, now you can give that poll request a title
+
+47
+00:02:05,000 --> 00:02:09,000
+and a description, you can add require reviewers
+
+48
+00:02:09,000 --> 00:02:13,000
+and then add additional users that you want to
+
+49
+00:02:13,000 --> 00:02:15,000
+review your poll request.
+
+50
+00:02:15,000 --> 00:02:16,000
+I'm not gonna do that for now.
+
+51
+00:02:16,000 --> 00:02:20,000
+Tags and work items, pretty self explanatory.
+
+52
+00:02:20,000 --> 00:02:22,000
+Covered that in the previous lesson.
+
+53
+00:02:22,000 --> 00:02:24,000
+So, I'll go ahead and click on Create,
+
+54
+00:02:25,000 --> 00:02:27,000
+and here is where you'll find a little bit more
+
+55
+00:02:27,000 --> 00:02:30,000
+of a streamlined view of any merge conflicts
+
+56
+00:02:30,000 --> 00:02:34,000
+that might happen and any comments that have been added.
+
+57
+00:02:34,000 --> 00:02:36,000
+If you want to go over to files or updates,
+
+58
+00:02:36,000 --> 00:02:39,000
+you can look at the files side by side.
+
+59
+00:02:39,000 --> 00:02:42,000
+Similar to what we looked at in the original lesson.
+
+60
+00:02:42,000 --> 00:02:46,000
+In addition to this little update, I'll leave a link
+
+61
+00:02:46,000 --> 00:02:49,000
+to some additional resources that you can
+
+62
+00:02:49,000 --> 00:02:53,000
+refer to if you ever get stuck with creating a poll request.
+
+63
+00:02:53,000 --> 00:02:55,000
+But, if you understand the concepts,
+
+64
+00:02:55,000 --> 00:02:58,000
+then the button clicking of all of this
+
+65
+00:02:58,000 --> 00:03:00,000
+is really pretty self explanatory.
+
+66
+00:03:00,000 --> 00:03:01,000
+And really that's the whole idea.
+

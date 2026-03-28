@@ -1,0 +1,540 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: So we have discussed previously
+
+2
+00:00:04,000 --> 00:00:07,000
+that the term DevOps is a combination
+
+3
+00:00:07,000 --> 00:00:10,000
+of the word development and operations.
+
+4
+00:00:10,000 --> 00:00:14,000
+But what I wanna pass along in this lesson is that it is not
+
+5
+00:00:14,000 --> 00:00:19,000
+in any way just some buzzword that has caught fire in IT.
+
+6
+00:00:20,000 --> 00:00:24,000
+The practice of DevOps has very quantifiable,
+
+7
+00:00:24,000 --> 00:00:27,000
+technical, and business benefits.
+
+8
+00:00:27,000 --> 00:00:29,000
+And in fact, I will include a handout
+
+9
+00:00:29,000 --> 00:00:32,000
+with this lesson so you can do some further research
+
+10
+00:00:32,000 --> 00:00:34,000
+about that exact quantification,
+
+11
+00:00:34,000 --> 00:00:37,000
+how is DevOps actually helping.
+
+12
+00:00:37,000 --> 00:00:39,000
+Beyond that, as we've touched on previously,
+
+13
+00:00:39,000 --> 00:00:43,000
+it means a move from a centralized release structure
+
+14
+00:00:43,000 --> 00:00:47,000
+in terms of your code to an adaptive release process,
+
+15
+00:00:47,000 --> 00:00:51,000
+which in turn leads to shorter development cycles,
+
+16
+00:00:51,000 --> 00:00:55,000
+increased deployment frequency, and a faster time to market.
+
+17
+00:00:55,000 --> 00:00:58,000
+But here is the essential question of this lesson:
+
+18
+00:00:58,000 --> 00:01:01,000
+Why should you care about this?
+
+19
+00:01:01,000 --> 00:01:04,000
+Well, first, because, as I mentioned, it's been proven.
+
+20
+00:01:04,000 --> 00:01:07,000
+So there are several studies that have been conducted
+
+21
+00:01:07,000 --> 00:01:11,000
+going back many years that followed organizations
+
+22
+00:01:11,000 --> 00:01:14,000
+that transitions to DevOps practices,
+
+23
+00:01:14,000 --> 00:01:18,000
+and the results were deploying changes 10 times, 20 times,
+
+24
+00:01:18,000 --> 00:01:22,000
+30 times more frequently and with shorter lead times,
+
+25
+00:01:22,000 --> 00:01:25,000
+sometimes by a factor of 100 or more.
+
+26
+00:01:25,000 --> 00:01:27,000
+So do keep that in mind.
+
+27
+00:01:27,000 --> 00:01:28,000
+What you are learning
+
+28
+00:01:28,000 --> 00:01:31,000
+in this course is not just some buzzword
+
+29
+00:01:31,000 --> 00:01:36,000
+but it's a practice that has actual measurable value
+
+30
+00:01:36,000 --> 00:01:38,000
+to the businesses that adopt these practices.
+
+31
+00:01:38,000 --> 00:01:40,000
+The second reason why you should care
+
+32
+00:01:40,000 --> 00:01:42,000
+is because it just makes your life easier.
+
+33
+00:01:42,000 --> 00:01:44,000
+If you're in the trenches right now
+
+34
+00:01:44,000 --> 00:01:46,000
+in either development or operations
+
+35
+00:01:46,000 --> 00:01:49,000
+and you don't use DevOps, hopefully,
+
+36
+00:01:49,000 --> 00:01:52,000
+you can use this course to inform a discussion
+
+37
+00:01:52,000 --> 00:01:55,000
+to help lead a change in your organization.
+
+38
+00:01:55,000 --> 00:01:58,000
+And if you do, you already probably understand that tech
+
+39
+00:01:58,000 --> 00:02:01,000
+and especially deployment of code
+
+40
+00:02:01,000 --> 00:02:04,000
+that is the driving force of your business,
+
+41
+00:02:04,000 --> 00:02:06,000
+it's a very high pressure environment.
+
+42
+00:02:06,000 --> 00:02:08,000
+If the code is causing problems,
+
+43
+00:02:08,000 --> 00:02:10,000
+either externally or for your customers,
+
+44
+00:02:10,000 --> 00:02:13,000
+it can mean the collapse of the business.
+
+45
+00:02:13,000 --> 00:02:15,000
+That can lead to a lot of professional burnout,
+
+46
+00:02:15,000 --> 00:02:17,000
+that high stakes environment.
+
+47
+00:02:17,000 --> 00:02:19,000
+DevOps reduces unplanned work,
+
+48
+00:02:19,000 --> 00:02:23,000
+increases the relationships between workers,
+
+49
+00:02:23,000 --> 00:02:24,000
+that collaborative environment,
+
+50
+00:02:24,000 --> 00:02:26,000
+and as a result of these two things,
+
+51
+00:02:26,000 --> 00:02:28,000
+it reduces stress on the job.
+
+52
+00:02:28,000 --> 00:02:30,000
+But perhaps the most essential reason
+
+53
+00:02:30,000 --> 00:02:33,000
+that it should be of concern to you
+
+54
+00:02:33,000 --> 00:02:35,000
+is that this is an in-demand skill.
+
+55
+00:02:35,000 --> 00:02:37,000
+Other companies, they have seen
+
+56
+00:02:37,000 --> 00:02:39,000
+those measurable virtues of DevOps,
+
+57
+00:02:39,000 --> 00:02:42,000
+and therefore, it has become the standard
+
+58
+00:02:42,000 --> 00:02:44,000
+and it's a special used by bigger companies
+
+59
+00:02:44,000 --> 00:02:47,000
+that have to push software all the time.
+
+60
+00:02:47,000 --> 00:02:48,000
+What am I talking about here?
+
+61
+00:02:48,000 --> 00:02:50,000
+Who is using DevOps?
+
+62
+00:02:50,000 --> 00:02:51,000
+Let's look at just a few examples
+
+63
+00:02:51,000 --> 00:02:55,000
+of some companies that you may have heard of.
+
+64
+00:02:55,000 --> 00:02:57,000
+The first example, and perhaps the most famous example
+
+65
+00:02:57,000 --> 00:03:00,000
+in the DevOps world is Amazon.
+
+66
+00:03:00,000 --> 00:03:03,000
+Amazon uses its own DevOps tool.
+
+67
+00:03:03,000 --> 00:03:05,000
+If you've heard of AWS, that's another tool
+
+68
+00:03:05,000 --> 00:03:09,000
+or a set of tools that can be used with AWS,
+
+69
+00:03:09,000 --> 00:03:13,000
+Amazon Web Services, to implement a DevOps practices.
+
+70
+00:03:13,000 --> 00:03:16,000
+In any rate, Amazon wasn't always,
+
+71
+00:03:16,000 --> 00:03:18,000
+they didn't always have AWS.
+
+72
+00:03:18,000 --> 00:03:20,000
+They used to run on dedicated servers.
+
+73
+00:03:20,000 --> 00:03:23,000
+So as a result of this movement to DevOps
+
+74
+00:03:23,000 --> 00:03:26,000
+and something known as agile project management,
+
+75
+00:03:26,000 --> 00:03:29,000
+and we'll talk about that more as we continue on,
+
+76
+00:03:29,000 --> 00:03:33,000
+now it is said that they deploy new code
+
+77
+00:03:33,000 --> 00:03:35,000
+once every 12 seconds.
+
+78
+00:03:35,000 --> 00:03:37,000
+Another company that benefits greatly
+
+79
+00:03:37,000 --> 00:03:39,000
+from DevOps is Netflix.
+
+80
+00:03:39,000 --> 00:03:42,000
+So as you may know, they have evolved
+
+81
+00:03:42,000 --> 00:03:44,000
+from a company that ships DVDs
+
+82
+00:03:44,000 --> 00:03:46,000
+and put Blockbuster out of business
+
+83
+00:03:46,000 --> 00:03:49,000
+to streaming video over the web.
+
+84
+00:03:49,000 --> 00:03:51,000
+And once they made this movement
+
+85
+00:03:51,000 --> 00:03:56,000
+from shipping physical things to sending bits over the wire,
+
+86
+00:03:56,000 --> 00:03:59,000
+they, of course, had to build out a massive infrastructure
+
+87
+00:03:59,000 --> 00:04:02,000
+to keep everything running smoothly.
+
+88
+00:04:02,000 --> 00:04:04,000
+That infrastructure was prone to failure,
+
+89
+00:04:04,000 --> 00:04:07,000
+and if it failed, it meant lost revenue,
+
+90
+00:04:07,000 --> 00:04:09,000
+meant lost millions of dollars.
+
+91
+00:04:09,000 --> 00:04:11,000
+So one of the things that they've done with DevOps
+
+92
+00:04:11,000 --> 00:04:13,000
+is they've helped ensure
+
+93
+00:04:13,000 --> 00:04:16,000
+that their services are up and running all the time,
+
+94
+00:04:16,000 --> 00:04:19,000
+that your movie doesn't stop streaming midway through,
+
+95
+00:04:19,000 --> 00:04:23,000
+in that, if everybody wants to see the latest episode
+
+96
+00:04:23,000 --> 00:04:25,000
+of "Stranger Things" or "Mind Hunter,"
+
+97
+00:04:25,000 --> 00:04:28,000
+that all of that traffic isn't going to crash their servers.
+
+98
+00:04:28,000 --> 00:04:30,000
+Another famous example of a transition
+
+99
+00:04:30,000 --> 00:04:35,000
+from a non-DevOps world to DevOps practices is Nordstrom.
+
+100
+00:04:35,000 --> 00:04:39,000
+Prior to DevOps, Nordstrom use a very waterfall approach
+
+101
+00:04:39,000 --> 00:04:41,000
+for project management and deploying code.
+
+102
+00:04:41,000 --> 00:04:44,000
+And as a result, what they did,
+
+103
+00:04:44,000 --> 00:04:46,000
+what they ended up doing was they deployed,
+
+104
+00:04:46,000 --> 00:04:48,000
+for example, a mobile app.
+
+105
+00:04:48,000 --> 00:04:50,000
+It took them two years to deploy the mobile app.
+
+106
+00:04:50,000 --> 00:04:53,000
+By the time it finally landed on people's phones,
+
+107
+00:04:53,000 --> 00:04:54,000
+it was out of date
+
+108
+00:04:54,000 --> 00:04:57,000
+and they had to kind of start from scratch.
+
+109
+00:04:57,000 --> 00:04:59,000
+So that goes back to the problem that I identified
+
+110
+00:04:59,000 --> 00:05:02,000
+in the previous lesson about, it goes to production,
+
+111
+00:05:02,000 --> 00:05:06,000
+people report problems, and then you're back at square one.
+
+112
+00:05:06,000 --> 00:05:07,000
+So Nordstrom's mobile app team
+
+113
+00:05:07,000 --> 00:05:11,000
+really led the charge for their DevOps makeover,
+
+114
+00:05:11,000 --> 00:05:14,000
+and as a result, the number of bugs went down,
+
+115
+00:05:14,000 --> 00:05:17,000
+the number of releases went from about one or two per year
+
+116
+00:05:17,000 --> 00:05:21,000
+to one or two per month, and most importantly,
+
+117
+00:05:21,000 --> 00:05:25,000
+Nordstrom used those DevOps method
+
+118
+00:05:25,000 --> 00:05:28,000
+across all of their teams, applying that improved culture
+
+119
+00:05:28,000 --> 00:05:30,000
+throughout their entire organization.
+
+120
+00:05:30,000 --> 00:05:33,000
+So the bottom line in all of this is that if you come
+
+121
+00:05:33,000 --> 00:05:36,000
+from a development background and can write code,
+
+122
+00:05:36,000 --> 00:05:38,000
+it's a very valuable skill.
+
+123
+00:05:38,000 --> 00:05:41,000
+The way that code is going to get out into the world,
+
+124
+00:05:41,000 --> 00:05:43,000
+going forward, most likely,
+
+125
+00:05:44,000 --> 00:05:46,000
+is gonna follow DevOps practices.
+
+126
+00:05:46,000 --> 00:05:47,000
+If on the other hand you come
+
+127
+00:05:47,000 --> 00:05:49,000
+from more of an administration background
+
+128
+00:05:49,000 --> 00:05:52,000
+and have been doing on-premises deployments
+
+129
+00:05:52,000 --> 00:05:55,000
+with code from a development team,
+
+130
+00:05:55,000 --> 00:05:59,000
+you are really going to want to futureproof your skills
+
+131
+00:05:59,000 --> 00:06:03,000
+by learning the ways of DevOps.
+
+132
+00:06:03,000 --> 00:06:06,000
+And as mentioned, I have a handout that is associated
+
+133
+00:06:06,000 --> 00:06:08,000
+with this lesson where you can find links
+
+134
+00:06:08,000 --> 00:06:11,000
+and do lots of further reading about some of the companies
+
+135
+00:06:11,000 --> 00:06:14,000
+and case studies that I've touched on in this lesson.
+

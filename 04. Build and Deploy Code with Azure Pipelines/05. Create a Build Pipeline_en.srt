@@ -1,0 +1,548 @@
+1
+00:00:02,000 --> 00:00:03,000
+-: In this lesson, we're gonna look
+
+2
+00:00:03,000 --> 00:00:05,000
+at some of the button clicking
+
+3
+00:00:05,000 --> 00:00:07,000
+that's associated with creating a pipeline.
+
+4
+00:00:07,000 --> 00:00:11,000
+And I'm going to start with this very simple project,
+
+5
+00:00:11,000 --> 00:00:14,000
+the thing that just essentially has a read me file in it.
+
+6
+00:00:14,000 --> 00:00:17,000
+And I'm gonna use this and build a pipeline.
+
+7
+00:00:17,000 --> 00:00:20,000
+So I can navigate here to the pipelines,
+
+8
+00:00:20,000 --> 00:00:21,000
+and when I give it a click,
+
+9
+00:00:21,000 --> 00:00:24,000
+I wanna make sure and navigate to build.
+
+10
+00:00:24,000 --> 00:00:28,000
+So we'll see this the first time we use Azure pipelines,
+
+11
+00:00:28,000 --> 00:00:30,000
+no pipelines were were found,
+
+12
+00:00:30,000 --> 00:00:32,000
+and so we're gonna create a new one
+
+13
+00:00:32,000 --> 00:00:34,000
+by clicking on new pipeline.
+
+14
+00:00:34,000 --> 00:00:36,000
+So notice here that you're essentially just stepping
+
+15
+00:00:36,000 --> 00:00:38,000
+through a configuration wizard
+
+16
+00:00:38,000 --> 00:00:40,000
+when you create the build pipeline.
+
+17
+00:00:40,000 --> 00:00:43,000
+And the first thing you're asked is, where is your code?
+
+18
+00:00:43,000 --> 00:00:47,000
+So here we emphasize that the code can live anywhere.
+
+19
+00:00:47,000 --> 00:00:50,000
+There's no one right or wrong answer.
+
+20
+00:00:50,000 --> 00:00:52,000
+With Azure DevOps, it integrates
+
+21
+00:00:52,000 --> 00:00:54,000
+with a lot of existing tools.
+
+22
+00:00:54,000 --> 00:00:57,000
+So up to now, we've been dealing with code that lives
+
+23
+00:00:57,000 --> 00:01:01,000
+in Azure Repos Git, and we have taken that.
+
+24
+00:01:01,000 --> 00:01:03,000
+One of the starting places we used
+
+25
+00:01:03,000 --> 00:01:04,000
+was we created from scratch.
+
+26
+00:01:04,000 --> 00:01:07,000
+Another one is that we cloned code
+
+27
+00:01:07,000 --> 00:01:10,000
+that existed in a GitHub repo.
+
+28
+00:01:10,000 --> 00:01:12,000
+But notice that your code doesn't have to live here,
+
+29
+00:01:12,000 --> 00:01:16,000
+can live in Bitbucket, it can live in GitHub already.
+
+30
+00:01:16,000 --> 00:01:18,000
+So as I've mentioned before,
+
+31
+00:01:18,000 --> 00:01:23,000
+you don't have to necessarily implement a DevOps practice
+
+32
+00:01:23,000 --> 00:01:26,000
+or a DevOps framework by going through all of the steps
+
+33
+00:01:26,000 --> 00:01:29,000
+that we have gone through in this course.
+
+34
+00:01:29,000 --> 00:01:31,000
+You can start just by building a pipeline
+
+35
+00:01:31,000 --> 00:01:33,000
+out of existing code, and getting started
+
+36
+00:01:33,000 --> 00:01:36,000
+on your Azure DevOps journey that way.
+
+37
+00:01:36,000 --> 00:01:40,000
+In any event, there's a frequent reference to YAML here.
+
+38
+00:01:40,000 --> 00:01:42,000
+And even here, you see
+
+39
+00:01:42,000 --> 00:01:45,000
+the classic editor already pipeline without YAML.
+
+40
+00:01:45,000 --> 00:01:48,000
+So really, in order to fully understand what's going on,
+
+41
+00:01:48,000 --> 00:01:51,000
+you have to know a little bit about what a YAML file is.
+
+42
+00:01:51,000 --> 00:01:54,000
+And because this is a DevOps fundamentals course,
+
+43
+00:01:54,000 --> 00:01:56,000
+I'll go ahead and define it very briefly here.
+
+44
+00:01:56,000 --> 00:02:01,000
+A YAML file is a human readable data serialization standard
+
+45
+00:02:02,000 --> 00:02:04,000
+which is often used to write configuration file.
+
+46
+00:02:04,000 --> 00:02:06,000
+So why is that significant,
+
+47
+00:02:06,000 --> 00:02:11,000
+and what the hell is a data serialization standard?
+
+48
+00:02:11,000 --> 00:02:13,000
+If you do a search on what a YAML file is,
+
+49
+00:02:13,000 --> 00:02:16,000
+you're gonna see that language use all the time.
+
+50
+00:02:16,000 --> 00:02:18,000
+It's a data serialization format,
+
+51
+00:02:18,000 --> 00:02:22,000
+and it highlights a real problem with technical writing
+
+52
+00:02:22,000 --> 00:02:24,000
+and technical education is that there's a lot of assumptions
+
+53
+00:02:24,000 --> 00:02:27,000
+made in a lot of definitions.
+
+54
+00:02:27,000 --> 00:02:28,000
+So this definition
+
+55
+00:02:28,000 --> 00:02:30,000
+that you'll find all over the internet
+
+56
+00:02:30,000 --> 00:02:33,000
+assumes that you know what data serialization is.
+
+57
+00:02:33,000 --> 00:02:38,000
+Well, again, here is what serialization means.
+
+58
+00:02:38,000 --> 00:02:42,000
+It means that data structures or object states
+
+59
+00:02:42,000 --> 00:02:45,000
+are translated into a format that could be stored
+
+60
+00:02:45,000 --> 00:02:47,000
+and reconstructed later on.
+
+61
+00:02:47,000 --> 00:02:50,000
+So another term you'll hear associated with YAML
+
+62
+00:02:50,000 --> 00:02:53,000
+is that it's configuration as code.
+
+63
+00:02:53,000 --> 00:02:56,000
+In other words, the configuration of the server
+
+64
+00:02:56,000 --> 00:03:00,000
+or maybe the container that your code is deployed on
+
+65
+00:03:00,000 --> 00:03:03,000
+is going to be stored in a file.
+
+66
+00:03:03,000 --> 00:03:05,000
+So that's what's going on.
+
+67
+00:03:05,000 --> 00:03:09,000
+When you are connecting to one of these sources here,
+
+68
+00:03:09,000 --> 00:03:11,000
+you're going to be creating a YAML file,
+
+69
+00:03:11,000 --> 00:03:14,000
+as your DevOps is gonna be doing it for you,
+
+70
+00:03:14,000 --> 00:03:18,000
+and it's going to store your deployment environment
+
+71
+00:03:18,000 --> 00:03:21,000
+as a file, as code.
+
+72
+00:03:21,000 --> 00:03:23,000
+So with that background out of the way,
+
+73
+00:03:23,000 --> 00:03:26,000
+the thing that's appropriate in our case, or in my case,
+
+74
+00:03:26,000 --> 00:03:28,000
+the demo that I am walking everyone through
+
+75
+00:03:28,000 --> 00:03:32,000
+is that I'm gonna select a repository that lives
+
+76
+00:03:32,000 --> 00:03:34,000
+in Azure DevOps Git.
+
+77
+00:03:34,000 --> 00:03:36,000
+I'm gonna select that repository.
+
+78
+00:03:36,000 --> 00:03:39,000
+I'm going to configure now my pipeline.
+
+79
+00:03:39,000 --> 00:03:42,000
+Notice again, we're just stepping through this wizard here.
+
+80
+00:03:42,000 --> 00:03:45,000
+Now, after the DevOps engine analyzes your repository,
+
+81
+00:03:45,000 --> 00:03:50,000
+it will suggest a configuration for your pipeline.
+
+82
+00:03:50,000 --> 00:03:51,000
+So in this case here,
+
+83
+00:03:51,000 --> 00:03:53,000
+it's suggesting either a starter pipeline
+
+84
+00:03:53,000 --> 00:03:57,000
+or maybe select an existing YAML file.
+
+85
+00:03:57,000 --> 00:03:58,000
+Now, if I click on show more,
+
+86
+00:03:58,000 --> 00:04:01,000
+this is what I was mentioning earlier,
+
+87
+00:04:01,000 --> 00:04:03,000
+where there are thousands of permutations
+
+88
+00:04:03,000 --> 00:04:06,000
+for how to get your code deployed.
+
+89
+00:04:06,000 --> 00:04:10,000
+So each one of these could be a separate course,
+
+90
+00:04:10,000 --> 00:04:13,000
+and in most cases, will require some additional study
+
+91
+00:04:13,000 --> 00:04:16,000
+and research and understanding.
+
+92
+00:04:16,000 --> 00:04:19,000
+So for example, a very common deployment mechanism now
+
+93
+00:04:19,000 --> 00:04:22,000
+is to deploy your code on a Docker image.
+
+94
+00:04:22,000 --> 00:04:25,000
+And one of the reasons why that is popular
+
+95
+00:04:25,000 --> 00:04:28,000
+is because it is very scalable, it is flexible,
+
+96
+00:04:28,000 --> 00:04:31,000
+and it doesn't require any physical hardware
+
+97
+00:04:31,000 --> 00:04:33,000
+that you host and manage.
+
+98
+00:04:33,000 --> 00:04:35,000
+But again, a full discussion of Docker
+
+99
+00:04:35,000 --> 00:04:39,000
+or deploying to Maven or NodeJS with Angular,
+
+100
+00:04:39,000 --> 00:04:41,000
+all these are beyond the scope of this course.
+
+101
+00:04:41,000 --> 00:04:45,000
+So I'm just gonna select, in this case, a starter pipeline,
+
+102
+00:04:45,000 --> 00:04:48,000
+just to walk you through the process and to get here.
+
+103
+00:04:48,000 --> 00:04:52,000
+So this is the review of your pipeline YAML.
+
+104
+00:04:52,000 --> 00:04:54,000
+So without parsing the entire thing here,
+
+105
+00:04:54,000 --> 00:04:55,000
+the important part to point out
+
+106
+00:04:55,000 --> 00:04:59,000
+in this configuration as code file is, what is the trigger?
+
+107
+00:04:59,000 --> 00:05:01,000
+This trigger is master.
+
+108
+00:05:01,000 --> 00:05:04,000
+So when the master branch is updated
+
+109
+00:05:04,000 --> 00:05:06,000
+in this repo that we've been working with,
+
+110
+00:05:06,000 --> 00:05:09,000
+that's the trigger for this build agent.
+
+111
+00:05:09,000 --> 00:05:11,000
+And then the thing that's gonna be deployed to
+
+112
+00:05:11,000 --> 00:05:14,000
+is a virtual machine image
+
+113
+00:05:14,000 --> 00:05:17,000
+that uses the latest build of Ubuntu.
+
+114
+00:05:17,000 --> 00:05:21,000
+So when I am done, I can save and run.
+
+115
+00:05:21,000 --> 00:05:23,000
+And here is the commit message.
+
+116
+00:05:23,000 --> 00:05:27,000
+Saving will commit Azure pipeline's YAML to the repository.
+
+117
+00:05:27,000 --> 00:05:30,000
+This configuration is stored in the repo
+
+118
+00:05:30,000 --> 00:05:33,000
+the same as my other code.
+
+119
+00:05:33,000 --> 00:05:37,000
+That's, again, the significance of that definition,
+
+120
+00:05:37,000 --> 00:05:39,000
+configuration as code.
+
+121
+00:05:39,000 --> 00:05:42,000
+And what does this YAML file allow us to do?
+
+122
+00:05:42,000 --> 00:05:46,000
+It is allowing us to set up continuous integration.
+
+123
+00:05:46,000 --> 00:05:51,000
+So that's significance, that's the very bare bones method
+
+124
+00:05:52,000 --> 00:05:54,000
+of creating this build pipeline.
+
+125
+00:05:54,000 --> 00:05:58,000
+And when we are done, we can save and we can run.
+
+126
+00:05:58,000 --> 00:06:01,000
+And then finally, after this is run,
+
+127
+00:06:01,000 --> 00:06:04,000
+you will see a log that summarizes the build job
+
+128
+00:06:04,000 --> 00:06:06,000
+that has just been configured.
+
+129
+00:06:06,000 --> 00:06:07,000
+The job will have been prepared,
+
+130
+00:06:07,000 --> 00:06:09,000
+code will have been checked out,
+
+131
+00:06:09,000 --> 00:06:10,000
+a script will have been run.
+
+132
+00:06:10,000 --> 00:06:13,000
+You can drill into the details of any of these things.
+
+133
+00:06:13,000 --> 00:06:15,000
+These are all clickable items here.
+
+134
+00:06:15,000 --> 00:06:18,000
+When the job is done, the job is finalized,
+
+135
+00:06:18,000 --> 00:06:21,000
+and a report on the build status.
+
+136
+00:06:21,000 --> 00:06:23,000
+So with that, you have just created
+
+137
+00:06:23,000 --> 00:06:26,000
+your first build pipeline in Azure DevOps.
+

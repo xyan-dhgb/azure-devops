@@ -1,0 +1,659 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Bạn đã thấy trước đây cách bạn có thể lấy mã của mình
+
+2
+00:00:04,000 --> 00:00:08,000
+và đưa nó vào một pipeline CI/CD, sử dụng Azure DevOps.
+
+3
+00:00:08,000 --> 00:00:11,000
+Bạn cũng đã thấy cách bạn có thể bắt đầu quy trình đó
+
+4
+00:00:11,000 --> 00:00:14,000
+từ chính Azure.
+
+5
+00:00:14,000 --> 00:00:17,000
+Và trong bài học này, tôi muốn giới thiệu nhanh với bạn
+
+6
+00:00:17,000 --> 00:00:20,000
+một chuyến tham quan về cách bạn có thể làm điều tương tự
+
+7
+00:00:20,000 --> 00:00:22,000
+từ một môi trường phát triển tích hợp.
+
+8
+00:00:22,000 --> 00:00:24,000
+Trong trường hợp này, tôi sẽ sử dụng cái
+
+9
+00:00:24,000 --> 00:00:27,000
+mà tôi đã sử dụng cho một số bản trình diễn,
+
+10
+00:00:27,000 --> 00:00:29,000
+đó là Visual Studio Code.
+
+11
+00:00:29,000 --> 00:00:32,000
+Và vì vậy, tôi muốn gửi lời cảm ơn đến vợ tôi,
+
+12
+00:00:32,000 --> 00:00:35,000
+người đã xem qua một số công việc của tôi và nói,
+
+13
+00:00:35,000 --> 00:00:37,000
+"Tại sao bạn không làm điều đó từ VS Code?"
+
+14
+00:00:37,000 --> 00:00:40,000
+Và vì vậy đây là một bài học
+
+15
+00:00:40,000 --> 00:00:43,000
+đặc biệt dành cho những ai
+
+16
+00:00:43,000 --> 00:00:46,000
+đang làm việc với mã từ bên trong IDE,
+
+17
+00:00:46,000 --> 00:00:48,000
+có thể chỉ làm việc trong IDE.
+
+18
+00:00:48,000 --> 00:00:49,000
+Vì vậy, trong trường hợp này,
+
+19
+00:00:49,000 --> 00:00:53,000
+tôi sẽ kết nối trước với một kho lưu trữ cục bộ.
+
+20
+00:00:53,000 --> 00:00:58,000
+Trong trường hợp này, đó là flatris.local hoặc flatris-local
+
+21
+00:00:58,000 --> 00:00:59,000
+là thư mục mà tôi đã tạo ở đây.
+
+22
+00:00:59,000 --> 00:01:04,000
+Và tất cả những gì tôi đã làm là tôi đã sao chép nó từ trang GitHub
+
+23
+00:01:04,000 --> 00:01:06,000
+chứa trò chơi Flatris
+
+24
+00:01:06,000 --> 00:01:08,000
+mà tôi đã sử dụng cho nhiều ví dụ.
+
+25
+00:01:08,000 --> 00:01:10,000
+Bây giờ, bạn không nhất thiết phải làm theo thứ tự cụ thể nào,
+
+26
+00:01:10,000 --> 00:01:12,000
+nhưng phần quan trọng khác của việc này
+
+27
+00:01:12,000 --> 00:01:15,000
+nếu bạn định đẩy mã của mình trực tiếp lên Azure
+
+28
+00:01:15,000 --> 00:01:17,000
+từ bên trong VS Code
+
+29
+00:01:17,000 --> 00:01:22,000
+là bạn đã cài đặt mô-đun hoặc tiện ích mở rộng này.
+
+30
+00:01:22,000 --> 00:01:25,000
+Và bạn có thể duyệt các tiện ích mở rộng của mình ngay từ đây.
+
+31
+00:01:25,000 --> 00:01:27,000
+Và bạn thấy những cái nào được bật.
+
+32
+00:01:27,000 --> 00:01:31,000
+Vì vậy, bạn có thể tìm kiếm nhanh các tiện ích mở rộng Azure
+
+33
+00:01:31,000 --> 00:01:33,000
+và sau đó những cái quan trọng ở đây
+
+34
+00:01:33,000 --> 00:01:35,000
+là Azure Account
+
+35
+00:01:35,000 --> 00:01:38,000
+và tiện ích mở rộng quản lý Azure App Service.
+
+36
+00:01:38,000 --> 00:01:39,000
+Vì vậy, tôi sẽ xóa cái này.
+
+37
+00:01:39,000 --> 00:01:41,000
+Và một lần nữa, bạn chỉ cần duyệt qua,
+
+38
+00:01:41,000 --> 00:01:42,000
+và sau đó chỉ với một cú nhấp chuột,
+
+39
+00:01:42,000 --> 00:01:45,000
+bạn có thể cài đặt các tiện ích mở rộng khác nhau
+
+40
+00:01:45,000 --> 00:01:47,000
+phù hợp với môi trường của bạn
+
+41
+00:01:47,000 --> 00:01:48,000
+và ứng dụng bạn muốn triển khai
+
+42
+00:01:48,000 --> 00:01:50,000
+và nơi bạn muốn triển khai nó.
+
+43
+00:01:50,000 --> 00:01:53,000
+Vì vậy, sau khi hoàn tất, bạn sẽ quay lại đây
+
+44
+00:01:53,000 --> 00:01:55,000
+và bạn sẽ có thể đăng nhập vào Azure.
+
+45
+00:01:55,000 --> 00:01:57,000
+Vì vậy, đó là một quy trình rất đơn giản.
+
+46
+00:01:57,000 --> 00:01:58,000
+Bạn sẽ biết chính xác cần nhấp vào đâu.
+
+47
+00:01:58,000 --> 00:02:01,000
+Tôi rõ ràng đã cung cấp thông tin đăng nhập của mình
+
+48
+00:02:01,000 --> 00:02:03,000
+và tôi đã kết nối với đăng ký Azure của mình.
+
+49
+00:02:03,000 --> 00:02:05,000
+Vì vậy, một điều kiện tiên quyết khác tất nhiên
+
+50
+00:02:05,000 --> 00:02:08,000
+là bạn có đăng ký Azure đó để kết nối.
+
+51
+00:02:08,000 --> 00:02:10,000
+Vì vậy, tôi đã có hai yếu tố cần thiết.
+
+52
+00:02:10,000 --> 00:02:13,000
+Tôi có mã ở đây trong VS Code
+
+53
+00:02:13,000 --> 00:02:16,000
+và tôi đã kết nối với Azure.
+
+54
+00:02:16,000 --> 00:02:19,000
+Và nếu tôi muốn xác minh rằng mã hoạt động,
+
+55
+00:02:19,000 --> 00:02:21,000
+tôi có thể mở cửa sổ terminal
+
+56
+00:02:21,000 --> 00:02:24,000
+và tôi sẽ làm điều đó bằng cách nhấn vào lối tắt trên màn hình
+
+57
+00:02:24,000 --> 00:02:26,000
+hoặc phím tắt cho cửa sổ terminal.
+
+58
+00:02:26,000 --> 00:02:31,000
+Và sau đó tôi sẽ chạy một lệnh, npm start,
+
+59
+00:02:33,000 --> 00:02:35,000
+và tiến hành khởi động ứng dụng.
+
+60
+00:02:36,000 --> 00:02:39,000
+Và nó cho tôi biết rằng nó đang chạy trên localhost
+
+61
+00:02:39,000 --> 00:02:40,000
+ở cổng 3000.
+
+62
+00:02:40,000 --> 00:02:42,000
+Bây giờ có một vài điều bạn phải làm
+
+63
+00:02:42,000 --> 00:02:44,000
+và tôi sẽ để chúng trên màn hình.
+
+64
+00:02:44,000 --> 00:02:45,000
+Nhưng có một hoặc hai lệnh khác.
+
+65
+00:02:45,000 --> 00:02:47,000
+Nếu bạn đang làm điều này lần đầu tiên,
+
+66
+00:02:47,000 --> 00:02:50,000
+bạn phải cài đặt ứng dụng cục bộ
+
+67
+00:02:50,000 --> 00:02:53,000
+và bạn phải xây dựng ứng dụng
+
+68
+00:02:53,000 --> 00:02:57,000
+và sau đó bạn có thể chạy nó với npm start.
+
+69
+00:02:57,000 --> 00:02:58,000
+Vì vậy, điều đó cho phép tôi làm điều này.
+
+70
+00:02:58,000 --> 00:03:02,000
+Bạn thấy rằng tôi có thể đi tới đây và kiểm soát và nhấp chuột.
+
+71
+00:03:02,000 --> 00:03:04,000
+Và sau đó trong cửa sổ trình duyệt, bạn sẽ thấy điều này,
+
+72
+00:03:04,000 --> 00:03:07,000
+kết nối với phiên bản cục bộ đó
+
+73
+00:03:07,000 --> 00:03:08,000
+của trò chơi mà bạn vừa khởi động
+
+74
+00:03:08,000 --> 00:03:10,000
+và nó được kết nối trên cổng 3000.
+
+75
+00:03:10,000 --> 00:03:12,000
+Bạn có thể tiếp tục và chơi một trò chơi mới nếu bạn muốn.
+
+76
+00:03:12,000 --> 00:03:13,000
+Nhưng tôi không muốn.
+
+77
+00:03:13,000 --> 00:03:16,000
+Thay vào đó, tôi muốn triển khai cái này
+
+78
+00:03:16,000 --> 00:03:19,000
+vào một phiên bản trong Azure.
+
+79
+00:03:19,000 --> 00:03:20,000
+Vì vậy, trước khi tôi làm điều này,
+
+80
+00:03:20,000 --> 00:03:23,000
+điều này hơi vượt quá phạm vi của khóa học này,
+
+81
+00:03:23,000 --> 00:03:26,000
+nhưng có một tệp mà tôi cần chỉnh sửa nhanh,
+
+82
+00:03:26,000 --> 00:03:30,000
+và tôi đã không nhận ra điều này khi tôi chọn ứng dụng này
+
+83
+00:03:30,000 --> 00:03:33,000
+nhưng các tham số cần thiết để triển khai nó cục bộ
+
+84
+00:03:33,000 --> 00:03:38,000
+và cho một phiên bản dịch vụ ứng dụng web Azure
+
+85
+00:03:38,000 --> 00:03:42,000
+yêu cầu cấu hình máy chủ hơi khác một chút.
+
+86
+00:03:42,000 --> 00:03:44,000
+Vì vậy, tôi sẽ nhấp vào Next.js này
+
+87
+00:03:44,000 --> 00:03:45,000
+và có một biến ở đây
+
+88
+00:03:45,000 --> 00:03:46,000
+mà tôi sẽ cần thay đổi.
+
+89
+00:03:46,000 --> 00:03:49,000
+Vì vậy, một lần nữa, nếu bạn tò mò về điều này,
+
+90
+00:03:49,000 --> 00:03:53,000
+bạn có thể gửi email cho tôi và tôi sẽ giải thích cho bạn
+
+91
+00:03:53,000 --> 00:03:56,000
+nhưng tôi chỉ không muốn đi sâu vào vấn đề
+
+92
+00:03:56,000 --> 00:04:01,000
+tại sao điều này sẽ không hoạt động khi tôi đẩy nó lên Azure.
+
+93
+00:04:01,000 --> 00:04:04,000
+Nhưng những gì tôi sẽ làm là tôi sẽ thay đổi số 3000 này,
+
+94
+00:04:04,000 --> 00:04:05,000
+và tôi sẽ lấy cái này,
+
+95
+00:04:05,000 --> 00:04:08,000
+Tôi đã sao chép cái này trước đó,
+
+96
+00:04:08,000 --> 00:04:10,000
+nhưng tôi sẽ dán biến
+
+97
+00:04:10,000 --> 00:04:15,000
+sẽ hoạt động khi tôi gửi cái này lên một dịch vụ ứng dụng.
+
+98
+00:04:15,000 --> 00:04:19,000
+Và tôi sẽ lưu thay đổi cuối cùng đó
+
+99
+00:04:19,000 --> 00:04:20,000
+trong biến đó.
+
+100
+00:04:20,000 --> 00:04:23,000
+Vì vậy, bạn có thể dừng phát lại ở đây nếu cần
+
+101
+00:04:23,000 --> 00:04:25,000
+và chỉ cần thay đổi biến đó
+
+102
+00:04:25,000 --> 00:04:30,000
+từ 3.000 sang cái này, process, environment, port.
+
+103
+00:04:31,000 --> 00:04:33,000
+Bây giờ hãy đến phần thú vị, đó là cái này.
+
+104
+00:04:33,000 --> 00:04:36,000
+Tôi sẽ quay lại tiện ích mở rộng Azure ở đây
+
+105
+00:04:36,000 --> 00:04:39,000
+và tôi có thể nhấp vào nút này,
+
+106
+00:04:39,000 --> 00:04:41,000
+Deploy to a web app (Triển khai lên ứng dụng web),
+
+107
+00:04:41,000 --> 00:04:45,000
+hoặc tôi có thể triển khai lên một app service mới.
+
+108
+00:04:45,000 --> 00:04:46,000
+Từ command palette,
+
+109
+00:04:46,000 --> 00:04:49,000
+tôi có thể nhấn Control + Shift + P
+
+110
+00:04:49,000 --> 00:04:51,000
+để mở command palette của mình,
+
+111
+00:04:51,000 --> 00:04:56,000
+và bạn thấy ở đây, nếu tôi chỉ bắt đầu gõ Azure hoặc deploy,
+
+112
+00:04:56,000 --> 00:04:57,000
+tôi có thể gõ một vài thứ khác nhau.
+
+113
+00:04:57,000 --> 00:05:00,000
+Nhưng đây là command palette
+
+114
+00:05:00,000 --> 00:05:01,000
+và bạn thấy rằng những cái này đã được sử dụng gần đây.
+
+115
+00:05:01,000 --> 00:05:03,000
+Vì vậy tôi có thể sử dụng command palette này,
+
+116
+00:05:03,000 --> 00:05:06,000
+Azure app service deploy to web app (Azure app service triển khai lên ứng dụng web),
+
+117
+00:05:06,000 --> 00:05:08,000
+hoặc tạo một deployment slot mới
+
+118
+00:05:08,000 --> 00:05:11,000
+hoặc một configured deployment source (nguồn triển khai đã cấu hình).
+
+119
+00:05:11,000 --> 00:05:13,000
+Nhưng tôi muốn triển khai lên một ứng dụng web.
+
+120
+00:05:13,000 --> 00:05:16,000
+Và bây giờ mà không cần gõ, mà không cần sử dụng terminal ở đây,
+
+121
+00:05:16,000 --> 00:05:18,000
+đây là thư mục, thư mục tôi đã mở.
+
+122
+00:05:18,000 --> 00:05:21,000
+Tôi muốn nén và triển khai thư mục đó.
+
+123
+00:05:21,000 --> 00:05:23,000
+Bây giờ tôi sẽ chọn web app.
+
+124
+00:05:23,000 --> 00:05:24,000
+Bây giờ sau khi bạn làm điều đó,
+
+125
+00:05:24,000 --> 00:05:26,000
+bạn sẽ có thể tạo một web app mới ở đây
+
+126
+00:05:26,000 --> 00:05:28,000
+bằng cách nhấp vào đó.
+
+127
+00:05:28,000 --> 00:05:30,000
+Hoặc bạn có thể sử dụng một cái bạn đã tạo trước đó.
+
+128
+00:05:30,000 --> 00:05:33,000
+Bây giờ tôi đã tạo một cái khi thiết lập cái này.
+
+129
+00:05:33,000 --> 00:05:35,000
+Vì vậy tôi thực sự có một vài cái,
+
+130
+00:05:35,000 --> 00:05:38,000
+và tôi sẽ triển khai lên instance web app này,
+
+131
+00:05:38,000 --> 00:05:40,000
+được đặt tên theo vợ tôi,
+
+132
+00:05:40,000 --> 00:05:41,000
+người đã đưa ra gợi ý
+
+133
+00:05:41,000 --> 00:05:45,000
+rằng tôi nên trình bày quy trình này bằng IDE.
+
+134
+00:05:45,000 --> 00:05:48,000
+Vì vậy tôi sẽ chọn vị trí đó
+
+135
+00:05:48,000 --> 00:05:50,000
+và sau đó tôi nhận được hộp thoại nhỏ này.
+
+136
+00:05:50,000 --> 00:05:52,000
+Bạn có muốn cập nhật cấu hình workspace của mình không?
+
+137
+00:05:52,000 --> 00:05:56,000
+Và tôi sẽ trả lời Có cho câu hỏi này.
+
+138
+00:05:56,000 --> 00:05:59,000
+Và sau đó tôi nhận được xác nhận ở đây
+
+139
+00:05:59,000 --> 00:06:03,000
+để triển khai lên instance web app này.
+
+140
+00:06:03,000 --> 00:06:05,000
+Và sau đó bạn sẽ thấy trạng thái nhỏ này.
+
+141
+00:06:05,000 --> 00:06:09,000
+Nếu bạn muốn chuyển đến output hoặc cửa sổ output,
+
+142
+00:06:09,000 --> 00:06:11,000
+nó sẽ hiển thị cho bạn các lệnh đang chạy.
+
+143
+00:06:11,000 --> 00:06:14,000
+Đây là output bạn sẽ thấy
+
+144
+00:06:14,000 --> 00:06:16,000
+từ cửa sổ output.
+
+145
+00:06:16,000 --> 00:06:18,000
+Và tùy thuộc vào ứng dụng bạn đang triển khai,
+
+146
+00:06:18,000 --> 00:06:20,000
+nó có thể mất vài giây
+
+147
+00:06:20,000 --> 00:06:22,000
+hoặc có thể mất vài phút.
+
+148
+00:06:22,000 --> 00:06:24,000
+: Hai giờ sau.
+
+149
+00:06:24,000 --> 00:06:27,000
+: Vì vậy, rõ ràng là không tức thời,
+
+150
+00:06:27,000 --> 00:06:29,000
+nhưng bạn nhận được cái này hoặc bạn sẽ nhận được cái này.
+
+151
+00:06:29,000 --> 00:06:30,000
+Và có một vài điều bạn có thể làm.
+
+152
+00:06:30,000 --> 00:06:34,000
+Bạn có thể truy cập Azure và duyệt đến app service của mình.
+
+153
+00:06:34,000 --> 00:06:37,000
+Bạn có thể nhấp vào đó trong trường hợp của VS Code
+
+154
+00:06:37,000 --> 00:06:40,000
+và bạn sẽ có thể duyệt trang web
+
+155
+00:06:40,000 --> 00:06:42,000
+và mở liên kết.
+
+156
+00:06:42,000 --> 00:06:43,000
+Và khi bạn hoàn thành, bạn nhận được cái này.
+
+157
+00:06:43,000 --> 00:06:47,000
+Bạn nhận được cùng một trò chơi mà bạn đã triển khai cục bộ
+
+158
+00:06:47,000 --> 00:06:52,000
+nhưng bây giờ nó chắc chắn nằm trên một bản triển khai Azure.
+
+159
+00:06:52,000 --> 00:06:52,000
+Vậy đó.
+
+160
+00:06:52,000 --> 00:06:56,000
+Việc nhấp nút chỉ mất khoảng 8,3 giây.
+
+161
+00:06:56,000 --> 00:06:58,000
+Một khi bạn có kết nối đó
+
+162
+00:06:58,000 --> 00:07:02,000
+giữa IDE và môi trường triển khai của bạn,
+
+163
+00:07:02,000 --> 00:07:05,000
+thường chỉ mất một vài khoảnh khắc
+
+164
+00:07:05,000 --> 00:07:10,000
+để đưa kho mã nguồn lên container đó
+
+165
+00:07:10,000 --> 00:07:14,000
+hoặc máy ảo đó hoặc instance web app đó.

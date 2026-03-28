@@ -1,0 +1,335 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Trong phần này của DevOps Fundamentals
+
+2
+00:00:04,000 --> 00:00:07,000
+chúng ta sẽ xem xét Azure Repos.
+
+3
+00:00:07,000 --> 00:00:08,000
+Vậy hãy bắt đầu
+
+4
+00:00:08,000 --> 00:00:11,000
+với sự liên kết từ khóa nhanh
+
+5
+00:00:11,000 --> 00:00:13,000
+mà tôi muốn bạn có về
+
+6
+00:00:13,000 --> 00:00:14,000
+một kho lưu trữ Azure.
+
+7
+00:00:14,000 --> 00:00:17,000
+Và đó là, đó là một nơi để lưu trữ mã
+
+8
+00:00:17,000 --> 00:00:19,000
+để mọi người và các nhóm
+
+9
+00:00:19,000 --> 00:00:22,000
+có thể cộng tác trên mã đó.
+
+10
+00:00:22,000 --> 00:00:24,000
+Vì vậy, nếu bạn xem trang web của Microsoft
+
+11
+00:00:24,000 --> 00:00:26,000
+quảng cáo Azure DevOps,
+
+12
+00:00:26,000 --> 00:00:29,000
+bạn sẽ thấy rằng các kho lưu trữ được định nghĩa
+
+13
+00:00:29,000 --> 00:00:31,000
+là một nơi để có được kho lưu trữ Git riêng
+
+14
+00:00:31,000 --> 00:00:34,000
+không giới hạn trên nền tảng đám mây và cộng tác
+
+15
+00:00:34,000 --> 00:00:36,000
+để xây dựng mã tốt hơn với các yêu cầu kéo
+
+16
+00:00:36,000 --> 00:00:38,000
+và quản lý tệp nâng cao.
+
+17
+00:00:38,000 --> 00:00:40,000
+Vì vậy, hãy phân tích kỹ điều này một chút
+
+18
+00:00:40,000 --> 00:00:41,000
+bởi vì đó là một chút
+
+19
+00:00:41,000 --> 00:00:43,000
+của một định nghĩa mơ hồ,
+
+20
+00:00:43,000 --> 00:00:45,000
+nhưng bạn chỉ có thể định nghĩa nhiều
+
+21
+00:00:45,000 --> 00:00:48,000
+trong ba dòng ở đây trên một phần ba trang.
+
+22
+00:00:48,000 --> 00:00:50,000
+Vì vậy, điều tôi muốn bạn hiểu là
+
+23
+00:00:50,000 --> 00:00:54,000
+một kho lưu trữ Azure cung cấp kiểm soát phiên bản cho mã của bạn.
+
+24
+00:00:54,000 --> 00:00:57,000
+Một bộ công cụ bạn có thể sử dụng để quản lý mã của mình.
+
+25
+00:00:57,000 --> 00:00:59,000
+Điều quan trọng về điều này là
+
+26
+00:00:59,000 --> 00:01:01,000
+các hệ thống kiểm soát phiên bản là
+
+27
+00:01:01,000 --> 00:01:03,000
+chúng là các phần mềm giúp bạn
+
+28
+00:01:03,000 --> 00:01:07,000
+theo dõi các thay đổi bạn thực hiện đối với mã theo thời gian.
+
+29
+00:01:07,000 --> 00:01:08,000
+Vì vậy, khi bạn thực hiện các chỉnh sửa,
+
+30
+00:01:08,000 --> 00:01:10,000
+bạn yêu cầu hệ thống kiểm soát phiên bản
+
+31
+00:01:10,000 --> 00:01:12,000
+chụp nhanh các tệp của bạn
+
+32
+00:01:12,000 --> 00:01:15,000
+và sau đó điều này được lưu trữ vĩnh viễn
+
+33
+00:01:15,000 --> 00:01:17,000
+để bạn có thể truy xuất nó
+
+34
+00:01:17,000 --> 00:01:18,000
+sau này khi bạn cần.
+
+35
+00:01:18,000 --> 00:01:20,000
+Vì vậy, bạn sử dụng một hệ thống kiểm soát phiên bản
+
+36
+00:01:20,000 --> 00:01:21,000
+để lưu công việc của bạn
+
+37
+00:01:21,000 --> 00:01:24,000
+và phối hợp các thay đổi mã
+
+38
+00:01:24,000 --> 00:01:25,000
+trên nhóm của bạn.
+
+39
+00:01:25,000 --> 00:01:27,000
+Vì vậy, về mặt khái niệm, điều này rất giống với
+
+40
+00:01:27,000 --> 00:01:30,000
+việc lấy một bảng tính Excel
+
+41
+00:01:30,000 --> 00:01:32,000
+và lưu trữ nó trong một cái gì đó như SharePoint.
+
+42
+00:01:32,000 --> 00:01:35,000
+Và sau đó nhiều người có thể truy cập nó
+
+43
+00:01:35,000 --> 00:01:37,000
+và sau đó họ có thể thực hiện các thay đổi.
+
+44
+00:01:37,000 --> 00:01:38,000
+Nhưng bạn có thể hoàn tác các thay đổi đó.
+
+45
+00:01:38,000 --> 00:01:41,000
+Vì vậy, nếu bạn làm việc với một cái gì đó như vậy
+
+46
+00:01:41,000 --> 00:01:42,000
+bạn có lẽ đã có một sự hiểu biết khá tốt
+
+47
+00:01:42,000 --> 00:01:45,000
+về kho lưu trữ là gì.
+
+48
+00:01:45,000 --> 00:01:48,000
+Và ngay cả khi bạn là một nhà phát triển đơn lẻ
+
+49
+00:01:48,000 --> 00:01:50,000
+kiểm soát phiên bản rất có lợi.
+
+50
+00:01:50,000 --> 00:01:51,000
+Nó giúp bạn giữ ngăn nắp.
+
+51
+00:01:51,000 --> 00:01:54,000
+Nó giữ một lịch sử phát triển của bạn
+
+52
+00:01:54,000 --> 00:01:55,000
+để bạn có thể xem lại những thay đổi đó
+
+53
+00:01:55,000 --> 00:01:59,000
+và một lần nữa, hoàn tác về bất kỳ phiên bản mã nào
+
+54
+00:01:59,000 --> 00:02:01,000
+mà bạn đã xây dựng trước đó.
+
+55
+00:02:01,000 --> 00:02:03,000
+Vì vậy, Azure cung cấp hai loại khác nhau
+
+56
+00:02:03,000 --> 00:02:06,000
+của công cụ kiểm soát phiên bản.
+
+57
+00:02:06,000 --> 00:02:08,000
+Nó cung cấp Git trong các kho lưu trữ của nó
+
+58
+00:02:08,000 --> 00:02:11,000
+và nó cung cấp một cái gọi là TFVC
+
+59
+00:02:11,000 --> 00:02:14,000
+viết tắt của Team Foundation Version Control
+
+60
+00:02:14,000 --> 00:02:16,000
+như bạn có thể thấy trên màn hình.
+
+61
+00:02:16,000 --> 00:02:18,000
+Đây là một kiểm soát phiên bản tập trung.
+
+62
+00:02:18,000 --> 00:02:21,000
+Git là phân tán.
+
+63
+00:02:21,000 --> 00:02:24,000
+Vì vậy, trong hai loại hệ thống kiểm soát phiên bản,
+
+64
+00:02:24,000 --> 00:02:27,000
+cái bạn có lẽ nên quen thuộc nhất là Git.
+
+65
+00:02:27,000 --> 00:02:30,000
+Đây là hệ thống kiểm soát phiên bản được sử dụng phổ biến nhất hiện nay.
+
+66
+00:02:30,000 --> 00:02:33,000
+Nó nhanh chóng trở thành tiêu chuẩn.
+
+67
+00:02:33,000 --> 00:02:36,000
+Nó cung cấp một hệ thống kiểm soát phiên bản phân tán
+
+68
+00:02:36,000 --> 00:02:39,000
+như tôi vừa đề cập, vì vậy bạn có một bản sao cục bộ
+
+69
+00:02:39,000 --> 00:02:43,000
+mã của bạn chứa lịch sử kiểm soát phiên bản đầy đủ.
+
+70
+00:02:43,000 --> 00:02:45,000
+Đó là một kho lưu trữ kiểm soát phiên bản hoàn chỉnh.
+
+71
+00:02:45,000 --> 00:02:49,000
+Vì vậy, với một bản sao cục bộ của kho lưu trữ,
+
+72
+00:02:49,000 --> 00:02:51,000
+việc này giúp bạn dễ dàng làm việc ngoại tuyến
+
+73
+00:02:51,000 --> 00:02:53,000
+hoặc thậm chí từ xa.
+
+74
+00:02:53,000 --> 00:02:54,000
+Với bản sao cục bộ này,
+
+75
+00:02:54,000 --> 00:02:57,000
+bạn có thể cam kết công việc của mình cục bộ trên máy tính của mình
+
+76
+00:02:57,000 --> 00:02:59,000
+và sau đó đồng bộ hóa bản sao của bạn
+
+77
+00:02:59,000 --> 00:03:00,000
+của kho lưu trữ
+
+78
+00:03:00,000 --> 00:03:03,000
+với bản sao nằm trên máy chủ.
+
+79
+00:03:03,000 --> 00:03:06,000
+Đó là phần giới thiệu của bạn về Azure Repos.
+
+80
+00:03:06,000 --> 00:03:09,000
+Và như chúng ta đã nói khá nhiều
+
+81
+00:03:09,000 --> 00:03:12,000
+về Git trong bài học giới thiệu này,
+
+82
+00:03:12,000 --> 00:03:14,000
+tôi muốn đi xa hơn một chút
+
+83
+00:03:14,000 --> 00:03:16,000
+và nói về Git
+
+84
+00:03:16,000 --> 00:03:20,000
+và mối quan hệ của nó với GitHub trong bài học tiếp theo.

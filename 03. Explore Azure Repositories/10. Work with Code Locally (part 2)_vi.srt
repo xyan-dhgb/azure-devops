@@ -1,0 +1,359 @@
+1
+00:00:02,000 --> 00:00:05,000
+: Giờ bạn sẽ nhận thấy trong VS Code
+
+2
+00:00:05,000 --> 00:00:10,000
+rằng kho lưu trữ trò chơi này cũng có một tệp readme.
+
+3
+00:00:10,000 --> 00:00:12,000
+Vì vậy, bạn có thể nhấp vào đây
+
+4
+00:00:12,000 --> 00:00:14,000
+hoặc bạn có thể sao chép cùng một thứ này.
+
+5
+00:00:14,000 --> 00:00:17,000
+Bạn có thể sử dụng kho lưu trữ tệp đơn
+
+6
+00:00:17,000 --> 00:00:19,000
+mà chúng ta đã xử lý trước đó.
+
+7
+00:00:19,000 --> 00:00:20,000
+Tất nhiên, không có câu trả lời đúng hay sai
+
+8
+00:00:20,000 --> 00:00:24,000
+khi bạn khám phá những khả năng với Azure DevOps.
+
+9
+00:00:24,000 --> 00:00:27,000
+Nhưng tôi sẽ nhấp vào tệp readme ở đây,
+
+10
+00:00:27,000 --> 00:00:29,000
+mở nó trong trình chỉnh sửa,
+
+11
+00:00:29,000 --> 00:00:31,000
+và tất cả những gì tôi phải làm là, với Trình khám phá tệp,
+
+12
+00:00:31,000 --> 00:00:33,000
+nhấp vào nó và tôi sẽ có thể truy cập
+
+13
+00:00:33,000 --> 00:00:36,000
+vào phía bên phải của VS Code và thực hiện chỉnh sửa.
+
+14
+00:00:36,000 --> 00:00:38,000
+Vì vậy, tôi sẽ thực hiện một thay đổi rất đơn giản ở đây.
+
+15
+00:00:38,000 --> 00:00:42,000
+Và đây là một bản chỉnh sửa thử nghiệm của tệp readme Flatris bởi tôi.
+
+16
+00:00:42,000 --> 00:00:45,000
+Và sau đó tôi sẽ chỉ cần nhấn Control + S
+
+17
+00:00:45,000 --> 00:00:47,000
+và tôi sẽ lưu.
+
+18
+00:00:47,000 --> 00:00:48,000
+Bây giờ tôi đã lưu,
+
+19
+00:00:48,000 --> 00:00:50,000
+tôi có chỉ báo nhỏ này ở đây.
+
+20
+00:00:50,000 --> 00:00:53,000
+Sau đó, điều này cho tôi biết đây là nguồn kiểm soát của tôi
+
+21
+00:00:53,000 --> 00:00:56,000
+và nó cho tôi biết rằng tôi có một thay đổi đang chờ xử lý
+
+22
+00:00:56,000 --> 00:00:59,000
+mà tôi đã thực hiện đối với các tệp trong nhánh này.
+
+23
+00:00:59,000 --> 00:01:00,000
+Vì vậy, để cam kết các thay đổi,
+
+24
+00:01:00,000 --> 00:01:04,000
+tôi sẽ nhấp vào nguồn kiểm soát.
+
+25
+00:01:04,000 --> 00:01:05,000
+Tôi sẽ thêm một thông báo.
+
+26
+00:01:05,000 --> 00:01:08,000
+Tất nhiên, khi bạn làm việc với các kho lưu trữ lớn hơn,
+
+27
+00:01:08,000 --> 00:01:10,000
+các thay đổi lớn hơn trong mã của bạn,
+
+28
+00:01:10,000 --> 00:01:12,000
+bạn có thể có nhiều thay đổi được liệt kê ở đây.
+
+29
+00:01:12,000 --> 00:01:16,000
+Nhưng ở đây chỉ là một thay đổi,
+
+30
+00:01:16,000 --> 00:01:19,000
+vì vậy bây giờ tôi chỉ đơn giản gõ thay đổi vào readme.
+
+31
+00:01:19,000 --> 00:01:21,000
+Bây giờ tôi đã thêm một bình luận vào thay đổi của mình,
+
+32
+00:01:21,000 --> 00:01:22,000
+tôi đã sẵn sàng để cam kết.
+
+33
+00:01:22,000 --> 00:01:26,000
+Vì vậy, tôi sẽ nhấp vào Commit và cam kết thay đổi.
+
+34
+00:01:26,000 --> 00:01:31,000
+Bây giờ khi việc đó đã xong, tôi đã sẵn sàng để hợp nhất các thay đổi này
+
+35
+00:01:31,000 --> 00:01:35,000
+vào Azure và đồng bộ hóa các thay đổi đó lên đám mây.
+
+36
+00:01:35,000 --> 00:01:36,000
+Và tôi có thể làm điều đó bằng cách nhấp
+
+37
+00:01:36,000 --> 00:01:40,000
+vào nút nhỏ ở đó, Publish Changes.
+
+38
+00:01:40,000 --> 00:01:42,000
+Vì vậy, bây giờ tôi nhấp vào đó,
+
+39
+00:01:42,000 --> 00:01:44,000
+các thay đổi đang được đồng bộ hóa,
+
+40
+00:01:44,000 --> 00:01:47,000
+và sau đó bạn có thể nhận được điều này ở phía bên phải
+
+41
+00:01:47,000 --> 00:01:50,000
+và đó chỉ là thứ yêu cầu chạy git fetch,
+
+42
+00:01:50,000 --> 00:01:52,000
+điều này sẽ tự động hóa quy trình
+
+43
+00:01:52,000 --> 00:01:55,000
+đồng bộ hóa bất kỳ thay đổi nào bạn đang thực hiện
+
+44
+00:01:55,000 --> 00:01:56,000
+đối với một nhánh cụ thể.
+
+45
+00:01:56,000 --> 00:01:58,000
+Vì vậy, tôi sẽ nhấp vào Ask Me Later.
+
+46
+00:01:58,000 --> 00:02:00,000
+Và đó là thứ nằm ngoài phạm vi
+
+47
+00:02:00,000 --> 00:02:02,000
+của bài học này ở đây.
+
+48
+00:02:02,000 --> 00:02:04,000
+Những gì chúng ta muốn kiểm tra
+
+49
+00:02:04,000 --> 00:02:06,000
+là hiệu quả của thay đổi chúng ta vừa thực hiện
+
+50
+00:02:06,000 --> 00:02:09,000
+đối với kho lưu trữ chúng ta có trong Azure DevOps.
+
+51
+00:02:09,000 --> 00:02:11,000
+Và để làm điều đó, tôi sẽ điều hướng
+
+52
+00:02:11,000 --> 00:02:14,000
+trở lại trình duyệt web của mình
+
+53
+00:02:14,000 --> 00:02:15,000
+và tôi sẽ đảm bảo
+
+54
+00:02:15,000 --> 00:02:18,000
+rằng tôi có kho lưu trữ đang quan tâm ở đây,
+
+55
+00:02:18,000 --> 00:02:21,000
+trò chơi Flatris này mà chúng ta đang làm việc.
+
+56
+00:02:21,000 --> 00:02:23,000
+Và tôi sẽ làm mới trang.
+
+57
+00:02:23,000 --> 00:02:26,000
+Và khi tôi làm mới trang,
+
+58
+00:02:26,000 --> 00:02:28,000
+Azure sẽ thấy
+
+59
+00:02:28,000 --> 00:02:31,000
+rằng một thay đổi mới đã được thực hiện đối với một trong các tệp ở đây.
+
+60
+00:02:31,000 --> 00:02:35,000
+Trên thực tế, nó nói, bạn đã cập nhật nhánh này ở đây
+
+61
+00:02:35,000 --> 00:02:38,000
+và tôi có muốn tạo một pull request không?
+
+62
+00:02:38,000 --> 00:02:40,000
+Trên thực tế, tôi muốn.
+
+63
+00:02:40,000 --> 00:02:42,000
+Và tôi sẽ tạo pull request
+
+64
+00:02:42,000 --> 00:02:45,000
+và đó sẽ là một thay đổi đối với readme trong trò chơi.
+
+65
+00:02:47,000 --> 00:02:49,000
+Vì vậy, tôi sẽ thêm nó vào tiêu đề ở đây,
+
+66
+00:02:49,000 --> 00:02:52,000
+Thay đổi readme trong trò chơi.
+
+67
+00:02:52,000 --> 00:02:54,000
+Và tôi đang tạo pull request này
+
+68
+00:02:54,000 --> 00:02:57,000
+để hợp nhất các thay đổi này vào nhánh đó.
+
+69
+00:02:57,000 --> 00:02:59,000
+Vì vậy, tôi sẽ nhấp vào Create.
+
+70
+00:02:59,000 --> 00:03:00,000
+Và bây giờ hãy nói
+
+71
+00:03:00,000 --> 00:03:03,000
+rằng điều này không cần ai xem xét ngoại trừ tôi.
+
+72
+00:03:03,000 --> 00:03:04,000
+Và trong trường hợp này, thì không
+
+73
+00:03:04,000 --> 00:03:06,000
+vì tôi là người đã thực hiện thay đổi.
+
+74
+00:03:06,000 --> 00:03:08,000
+Tôi đã sẵn sàng để hoàn tất việc hợp nhất.
+
+75
+00:03:08,000 --> 00:03:12,000
+Vì vậy, tôi sẽ hoàn thành pull request, hoàn thành việc hợp nhất.
+
+76
+00:03:12,000 --> 00:03:15,000
+Và bây giờ để xác minh công việc chúng ta vừa thực hiện,
+
+77
+00:03:15,000 --> 00:03:18,000
+hãy quay lại phần tệp trong kho lưu trữ,
+
+78
+00:03:18,000 --> 00:03:20,000
+hãy tìm tệp readme đó,
+
+79
+00:03:20,000 --> 00:03:24,000
+và hãy xem, đúng vậy, liệu những thay đổi đó đã được thực hiện chưa.
+
+80
+00:03:24,000 --> 00:03:26,000
+Vì vậy, hãy xem nội dung của tệp readme.
+
+81
+00:03:26,000 --> 00:03:28,000
+Và như bạn có thể thấy,
+
+82
+00:03:28,000 --> 00:03:31,000
+đây là một bản chỉnh sửa thử nghiệm của tệp readme Flatris.
+
+83
+00:03:31,000 --> 00:03:33,000
+Vì vậy, tôi vừa đẩy một thay đổi
+
+84
+00:03:33,000 --> 00:03:38,000
+mã vào kho lưu trữ Azure DevOps này.
+
+85
+00:03:38,000 --> 00:03:41,000
+Và khi làm như vậy, chúng ta đã thực hiện một bước quan trọng
+
+86
+00:03:41,000 --> 00:03:45,000
+về cách các kho lưu trữ của chúng ta sẽ được cập nhật
+
+87
+00:03:45,000 --> 00:03:46,000
+trong môi trường thực tế
+
+88
+00:03:46,000 --> 00:03:49,000
+sử dụng IDE mà các nhà phát triển của bạn đang sử dụng
+
+89
+00:03:49,000 --> 00:03:51,000
+và sau đó xuất bản các thay đổi đó
+
+90
+00:03:51,000 --> 00:03:53,000
+lên các kho lưu trữ DevOps của bạn.

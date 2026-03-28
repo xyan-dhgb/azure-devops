@@ -1,0 +1,823 @@
+1
+00:00:00,000 --> 00:00:03,000
+: Được rồi, sau khi bạn tạo xong pipeline build,
+
+2
+00:00:03,000 --> 00:00:07,000
+bước hợp lý tiếp theo sẽ là tạo pipeline release của bạn.
+
+3
+00:00:07,000 --> 00:00:11,000
+Khi chúng ta làm điều đó, chúng ta sẽ tạo pipeline CI/CD
+
+4
+00:00:11,000 --> 00:00:14,000
+mà chúng ta sẽ sử dụng không chỉ để khởi tạo một bản build
+
+5
+00:00:14,000 --> 00:00:17,000
+khi mã được cập nhật, đó là tích hợp liên tục,
+
+6
+00:00:17,000 --> 00:00:19,000
+mà còn cả phần triển khai liên tục.
+
+7
+00:00:19,000 --> 00:00:22,000
+Bây giờ, để báo trước cho bạn về những gì sắp tới
+
+8
+00:00:22,000 --> 00:00:24,000
+trong bài học này, chúng ta sẽ
+
+9
+00:00:24,000 --> 00:00:27,000
+xem tổng quan về việc tạo pipeline release này.
+
+10
+00:00:27,000 --> 00:00:31,000
+Có một điểm đặc biệt của kho lưu trữ (repo) này
+
+11
+00:00:31,000 --> 00:00:34,000
+đòi hỏi một số bước bổ sung
+
+12
+00:00:34,000 --> 00:00:36,000
+và chúng ta sẽ làm rõ điều đó trong bài học tiếp theo.
+
+13
+00:00:36,000 --> 00:00:39,000
+Nhưng trước mắt, tôi chỉ muốn nhắc lại, tôi muốn cung cấp cho bạn
+
+14
+00:00:39,000 --> 00:00:42,000
+các bước chung để bạn hiểu về mặt khái niệm
+
+15
+00:00:42,000 --> 00:00:45,000
+điều gì xảy ra khi bạn xây dựng một pipeline release.
+
+16
+00:00:45,000 --> 00:00:47,000
+Vì vậy, nếu bạn đã thực hiện chính xác
+
+17
+00:00:47,000 --> 00:00:50,000
+theo các bước mà tôi đã trình bày
+
+18
+00:00:50,000 --> 00:00:51,000
+trong phần khóa học này
+
+19
+00:00:51,000 --> 00:00:54,000
+bây giờ bạn có hai pipeline ở đây, hai pipeline build.
+
+20
+00:00:54,000 --> 00:00:57,000
+Và trước đây bạn có thể phát hành chúng
+
+21
+00:00:57,000 --> 00:01:00,000
+bằng cách nhấp vào dấu ba chấm ở đây hoặc dấu ba chấm ở đó
+
+22
+00:01:00,000 --> 00:01:03,000
+nhưng bây giờ bạn phải thực sự đi xuống phần releases.
+
+23
+00:01:03,000 --> 00:01:05,000
+Và một trong những lý do
+
+24
+00:01:05,000 --> 00:01:08,000
+tại sao lại như vậy là bạn thực sự có thể thiết lập,
+
+25
+00:01:08,000 --> 00:01:10,000
+trong nhiều trường hợp bạn có thể thiết lập pipeline release của mình
+
+26
+00:01:10,000 --> 00:01:13,000
+cũng đóng vai trò là pipeline build của bạn.
+
+27
+00:01:13,000 --> 00:01:17,000
+Nó sẽ phụ thuộc vào thông tin, dữ liệu
+
+28
+00:01:17,000 --> 00:01:20,000
+có trong tệp YAML được tạo
+
+29
+00:01:20,000 --> 00:01:23,000
+khi bạn tạo pipeline release của mình.
+
+30
+00:01:23,000 --> 00:01:25,000
+Trong mọi trường hợp, chúng ta hãy đi xuống phần releases.
+
+31
+00:01:25,000 --> 00:01:26,000
+Hãy tạo một pipeline mới.
+
+32
+00:01:26,000 --> 00:01:29,000
+Bạn không nên thấy gì vào lúc này
+
+33
+00:01:29,000 --> 00:01:30,000
+nếu bạn đã làm theo chính xác.
+
+34
+00:01:31,000 --> 00:01:34,000
+Và bây giờ nó đưa bạn đến giao diện dựa trên trình hướng dẫn này
+
+35
+00:01:34,000 --> 00:01:37,000
+hiển thị các artifact đang được triển khai
+
+36
+00:01:37,000 --> 00:01:41,000
+và các giai đoạn đang được triển khai
+
+37
+00:01:41,000 --> 00:01:43,000
+hoặc các giai đoạn là một phần của pipeline release.
+
+38
+00:01:43,000 --> 00:01:45,000
+Và điều thực sự được yêu cầu
+
+39
+00:01:45,000 --> 00:01:48,000
+trên trang web này, điều bạn phải trả lời
+
+40
+00:01:48,000 --> 00:01:52,000
+khi bạn xây dựng pipeline release là ba câu hỏi.
+
+41
+00:01:52,000 --> 00:01:54,000
+Cái gì, ở đâu và như thế nào.
+
+42
+00:01:54,000 --> 00:01:56,000
+Vì vậy, đây là phần "cái gì", các artifact
+
+43
+00:01:56,000 --> 00:01:59,000
+và đây là phần "ở đâu" và "như thế nào", các giai đoạn.
+
+44
+00:01:59,000 --> 00:02:02,000
+Vì vậy, nó cung cấp cho bạn một mẫu để bắt đầu.
+
+45
+00:02:02,000 --> 00:02:05,000
+Bây giờ, như bạn có thể thấy, có rất nhiều
+
+46
+00:02:05,000 --> 00:02:08,000
+để lựa chọn hoặc bạn có thể bắt đầu với một job trống
+
+47
+00:02:08,000 --> 00:02:11,000
+và cấu hình nó mà không sử dụng một trong các mẫu này.
+
+48
+00:02:11,000 --> 00:02:13,000
+Ưu điểm của việc sử dụng mẫu
+
+49
+00:02:13,000 --> 00:02:14,000
+là nó giúp điền sẵn nhiều
+
+50
+00:02:14,000 --> 00:02:17,000
+câu trả lời cho các câu hỏi
+
+51
+00:02:17,000 --> 00:02:19,000
+cần thiết khi bạn xây dựng pipeline release này.
+
+52
+00:02:19,000 --> 00:02:21,000
+Vì vậy, một lần nữa, hãy để tôi chỉ cho bạn
+
+53
+00:02:21,000 --> 00:02:23,000
+một ví dụ về những gì có thể trông như thế này.
+
+54
+00:02:23,000 --> 00:02:26,000
+Bây giờ, một kịch bản rất phổ biến nếu bạn đang sử dụng Azure DevOps
+
+55
+00:02:26,000 --> 00:02:30,000
+là xuất bản ứng dụng của bạn lên dịch vụ Azure web app.
+
+56
+00:02:30,000 --> 00:02:32,000
+Và đó là những gì tôi sẽ chọn ở đây.
+
+57
+00:02:32,000 --> 00:02:34,000
+Tất nhiên, có rất nhiều lựa chọn khác ở đây
+
+58
+00:02:34,000 --> 00:02:37,000
+nhưng tôi sẽ nhấp vào apply để áp dụng mẫu đó.
+
+59
+00:02:37,000 --> 00:02:39,000
+Và sau đó, nó đưa bạn đến một màn hình
+
+60
+00:02:39,000 --> 00:02:41,000
+yêu cầu bạn cấu hình các giai đoạn.
+
+61
+00:02:41,000 --> 00:02:44,000
+Vì vậy, chúng ta sẽ gọi đây là giai đoạn deploy.
+
+62
+00:02:44,000 --> 00:02:47,000
+Bây giờ, bạn chắc chắn không nhất thiết phải đổi tên giai đoạn của mình.
+
+63
+00:02:47,000 --> 00:02:50,000
+Hầu hết các pipeline release mà tôi thiết lập
+
+64
+00:02:50,000 --> 00:02:53,000
+tôi chỉ giữ nguyên là stage one, stage two nếu cần.
+
+65
+00:02:53,000 --> 00:02:55,000
+Nhưng chúng ta sẽ gọi đây là giai đoạn deploy.
+
+66
+00:02:55,000 --> 00:02:58,000
+Việc đổi tên giai đoạn có thể có lợi hơn
+
+67
+00:02:58,000 --> 00:03:01,000
+khi bạn có một loại phức tạp hơn
+
+68
+00:03:01,000 --> 00:03:03,000
+của pipeline release mà bạn đang cấu hình
+
+69
+00:03:03,000 --> 00:03:08,000
+và sau đó bạn có thể đặt tên cho chúng
+
+70
+00:03:08,000 --> 00:03:10,000
+chỉ ra rõ hơn những gì đang xảy ra ở một giai đoạn.
+
+71
+00:03:10,000 --> 00:03:12,000
+Thêm vào đó, các giai đoạn có thể có chủ sở hữu giai đoạn.
+
+72
+00:03:12,000 --> 00:03:14,000
+Vì vậy, bạn có thể liên kết, bạn biết đấy
+
+73
+00:03:14,000 --> 00:03:15,000
+bạn có thể hỏi một người cụ thể
+
+74
+00:03:15,000 --> 00:03:18,000
+Suy nghĩ của bạn về giai đoạn này là gì?
+
+75
+00:03:18,000 --> 00:03:21,000
+Vì vậy, dù sao đi nữa, đây không thực sự là một bước quan trọng ở đây.
+
+76
+00:03:21,000 --> 00:03:23,000
+Và khi bạn hoàn thành, bạn có thể đóng nó lại.
+
+77
+00:03:23,000 --> 00:03:25,000
+Phần quan trọng là job và task.
+
+78
+00:03:25,000 --> 00:03:28,000
+Và đây là mẫu.
+
+79
+00:03:28,000 --> 00:03:30,000
+Và mẫu bây giờ nói rằng
+
+80
+00:03:30,000 --> 00:03:33,000
+bạn muốn kết nối với subscription Azure nào?
+
+81
+00:03:33,000 --> 00:03:36,000
+Và sau đó loại web app là gì?
+
+82
+00:03:36,000 --> 00:03:38,000
+Và cuối cùng, tên dịch vụ ứng dụng là gì?
+
+83
+00:03:38,000 --> 00:03:41,000
+Bạn thấy rằng cả hai đều là bắt buộc.
+
+84
+00:03:41,000 --> 00:03:43,000
+Vì vậy, bây giờ nó chỉ còn là vấn đề
+
+85
+00:03:43,000 --> 00:03:46,000
+nếu bạn đã cấu hình kết nối với Azure
+
+86
+00:03:46,000 --> 00:03:49,000
+của việc chỉ định subscription và tên dịch vụ ứng dụng.
+
+87
+00:03:49,000 --> 00:03:50,000
+Vì vậy, tôi sẽ làm điều đó ngay bây giờ.
+
+88
+00:03:50,000 --> 00:03:52,000
+Tôi sẽ nhấp vào menu thả xuống này.
+
+89
+00:03:52,000 --> 00:03:54,000
+Và bạn có một vài,
+
+90
+00:03:54,000 --> 00:03:56,000
+hoặc ít nhất tôi có một vài kết nối dịch vụ.
+
+91
+00:03:56,000 --> 00:03:59,000
+Và tôi sẽ nói về điều này trong chương tiếp theo.
+
+92
+00:03:59,000 --> 00:04:01,000
+Vì vậy, tài khoản của tôi được liên kết
+
+93
+00:04:02,000 --> 00:04:05,000
+với subscription này, vì vậy tôi cũng có một kết nối dịch vụ
+
+94
+00:04:05,000 --> 00:04:07,000
+với tên đó được liên kết với nó
+
+95
+00:04:07,000 --> 00:04:11,000
+nhưng tôi cũng đã tạo một cái riêng gọi là Test BC SVC.
+
+96
+00:04:11,000 --> 00:04:13,000
+Bây giờ loại ứng dụng, tôi có thể nhấp
+
+97
+00:04:13,000 --> 00:04:17,000
+vào menu thả xuống này và chọn một web app trên Linux.
+
+98
+00:04:17,000 --> 00:04:20,000
+Và tên dịch vụ ứng dụng mà tôi đã cấu hình
+
+99
+00:04:20,000 --> 00:04:22,000
+là cái này.
+
+100
+00:04:22,000 --> 00:04:26,000
+Vì vậy, tất cả những điều đó đã được tạo ở phía Azure.
+
+101
+00:04:26,000 --> 00:04:28,000
+Và vì vậy trước khi đi xa hơn
+
+102
+00:04:28,000 --> 00:04:30,000
+tôi muốn dành một chút thời gian để nói
+
+103
+00:04:30,000 --> 00:04:34,000
+về cấu hình đang diễn ra trong Microsoft Azure.
+
+104
+00:04:34,000 --> 00:04:37,000
+Vì vậy, bây giờ ở tab khác mà tôi đã mở
+
+105
+00:04:37,000 --> 00:04:41,000
+Tôi đã kết nối với portal.azure.com và đăng nhập.
+
+106
+00:04:41,000 --> 00:04:43,000
+Vì vậy, đây là nơi tôi sẽ
+
+107
+00:04:43,000 --> 00:04:48,000
+xuất bản kho mã lưu trữ lên một Azure web app.
+
+108
+00:04:49,000 --> 00:04:51,000
+Vì vậy, tôi sẽ tạo một tài nguyên
+
+109
+00:04:51,000 --> 00:04:54,000
+và tôi sẽ tạo một web app.
+
+110
+00:04:54,000 --> 00:04:56,000
+Và điều đó đưa tôi đến trang này ngay đây.
+
+111
+00:04:56,000 --> 00:04:58,000
+Vì vậy, tất cả những gì tôi sẽ làm là chọn đăng ký này
+
+112
+00:04:58,000 --> 00:05:00,000
+mà tôi có, nhóm tài nguyên
+
+113
+00:05:00,000 --> 00:05:04,000
+nơi web app sẽ tồn tại, tên web app,
+
+114
+00:05:04,000 --> 00:05:06,000
+vì vậy tôi chỉ đặt cho nó một cái tên như
+
+115
+00:05:06,000 --> 00:05:08,000
+Vì vậy, tôi sẽ nhập Test App Bc.
+
+116
+00:05:08,000 --> 00:05:10,000
+Vì vậy, bây giờ web app sẽ được xuất bản
+
+117
+00:05:10,000 --> 00:05:13,000
+tới TestAppBc.azurewebsite.net.
+
+118
+00:05:13,000 --> 00:05:16,000
+Đó là URL mà web app này sẽ tồn tại.
+
+119
+00:05:16,000 --> 00:05:17,000
+Ngăn xếp thời gian chạy.
+
+120
+00:05:17,000 --> 00:05:20,000
+Nó sẽ phụ thuộc, Bạn sẽ phải, bạn biết đấy
+
+121
+00:05:20,000 --> 00:05:22,000
+không có câu trả lời đúng hay sai ở đây.
+
+122
+00:05:22,000 --> 00:05:23,000
+Tôi sẽ chọn cái này bây giờ
+
+123
+00:05:23,000 --> 00:05:26,000
+chúng ta sẽ đi sâu vào chi tiết cho kho lưu trữ này sau.
+
+124
+00:05:26,000 --> 00:05:29,000
+Nhưng đây là cách bạn khởi tạo web app
+
+125
+00:05:29,000 --> 00:05:33,000
+trong Azure để lưu trữ ứng dụng của bạn.
+
+126
+00:05:33,000 --> 00:05:36,000
+Bây giờ, bạn không nhất thiết phải lưu trữ ứng dụng web của mình
+
+127
+00:05:36,000 --> 00:05:37,000
+trong Microsoft Azure.
+
+128
+00:05:37,000 --> 00:05:41,000
+Bạn có thể xuất bản nó lên Amazon Web Services, bạn có thể xuất bản
+
+129
+00:05:41,000 --> 00:05:44,000
+nó lên một máy chủ trong trung tâm dữ liệu của bạn.
+
+130
+00:05:44,000 --> 00:05:46,000
+Một lần nữa, không có
+
+131
+00:05:47,000 --> 00:05:49,000
+câu trả lời đúng hay sai, nhưng đó là lý do
+
+132
+00:05:49,000 --> 00:05:52,000
+tại sao một số trình đơn thả xuống này được điền với những thứ
+
+133
+00:05:52,000 --> 00:05:56,000
+như đăng ký Azure mà tôi có kết nối
+
+134
+00:05:56,000 --> 00:05:58,000
+tới Like A Boss Sandbox
+
+135
+00:05:58,000 --> 00:06:00,000
+và cái này đã được tạo
+
+136
+00:06:00,000 --> 00:06:03,000
+làm một kết nối dịch vụ chuyên dụng.
+
+137
+00:06:03,000 --> 00:06:06,000
+Vì vậy, tôi sẽ nhấp vào các trình đơn thả xuống một lần nữa
+
+138
+00:06:06,000 --> 00:06:08,000
+và kết nối với tên dịch vụ web app đó.
+
+139
+00:06:08,000 --> 00:06:11,000
+Và sau đó nếu bạn cần, bạn có thể nhập lệnh khởi động.
+
+140
+00:06:11,000 --> 00:06:12,000
+Cho dù bạn có cần hay không sẽ phụ thuộc
+
+141
+00:06:12,000 --> 00:06:15,000
+vào kho lưu trữ bạn đang triển khai.
+
+142
+00:06:15,000 --> 00:06:18,000
+Vì vậy, một khi bạn đã cấu hình giai đoạn theo cách
+
+143
+00:06:18,000 --> 00:06:21,000
+bạn cần, và nhân tiện, đối với giai đoạn này
+
+144
+00:06:21,000 --> 00:06:25,000
+đây là giai đoạn, đây là bản thân tác vụ.
+
+145
+00:06:25,000 --> 00:06:28,000
+Vì vậy, tôi có thể, nếu tôi cần cấu hình các tham số bổ sung
+
+146
+00:06:28,000 --> 00:06:31,000
+có khả năng tôi có thể nhấp vào đó và sau đó điền
+
+147
+00:06:31,000 --> 00:06:35,000
+bạn biết đấy, nếu tôi cần triển khai một gói hoặc thư mục cụ thể.
+
+148
+00:06:35,000 --> 00:06:37,000
+Nhưng trong trường hợp này, tôi không cần làm bất kỳ điều gì trong số đó.
+
+149
+00:06:37,000 --> 00:06:41,000
+Vì vậy, tôi có thể lưu và lưu cấu hình này
+
+150
+00:06:41,000 --> 00:06:44,000
+vào thư mục và sau đó nhấp vào OK
+
+151
+00:06:44,000 --> 00:06:45,000
+Tôi hầu như luôn chọn thư mục gốc
+
+152
+00:06:45,000 --> 00:06:47,000
+được cung cấp cho tôi.
+
+153
+00:06:47,000 --> 00:06:49,000
+Bây giờ, tôi có thể tạo bản phát hành ngay lập tức
+
+154
+00:06:49,000 --> 00:06:52,000
+nếu tôi đã cấu hình phần còn lại đúng cách
+
+155
+00:06:52,000 --> 00:06:54,000
+mà tôi chưa làm được.
+
+156
+00:06:54,000 --> 00:06:56,000
+Vì vậy, chỉ cần kiểm tra lại công việc của chúng ta ngay bây giờ
+
+157
+00:06:56,000 --> 00:06:58,000
+đây là các tác vụ trong giai đoạn triển khai.
+
+158
+00:06:58,000 --> 00:07:00,000
+Tôi có thể quay lại quy trình của mình
+
+159
+00:07:00,000 --> 00:07:03,000
+và tôi đã trả lời câu hỏi về nơi chốn và cách thức.
+
+160
+00:07:03,000 --> 00:07:06,000
+Những gì tôi chưa trả lời là cái gì?
+
+161
+00:07:06,000 --> 00:07:07,000
+Chúng ta sẽ triển khai cái gì?
+
+162
+00:07:07,000 --> 00:07:10,000
+Vì vậy, tôi sẽ thêm một tạo tác ở đây.
+
+163
+00:07:10,000 --> 00:07:13,000
+Và đối với tạo tác, tôi có nhiều lựa chọn từ đây.
+
+164
+00:07:13,000 --> 00:07:15,000
+Đây là tạo tác xây dựng
+
+165
+00:07:15,000 --> 00:07:19,000
+hoặc nguồn xây dựng mà tôi có thể chọn từ dự án của mình.
+
+166
+00:07:19,000 --> 00:07:21,000
+Vì vậy, tôi có thể chọn nhiều dự án khác nhau
+
+167
+00:07:21,000 --> 00:07:24,000
+nếu tôi có nhiều dự án trong đăng ký của mình ở đây
+
+168
+00:07:24,000 --> 00:07:27,000
+và tôi có một vài dự án nhưng đây là dự án
+
+169
+00:07:27,000 --> 00:07:30,000
+mà chúng ta đang xử lý trong khóa học này.
+
+170
+00:07:30,000 --> 00:07:33,000
+Và sau đó trong dự án, tôi có trình đơn thả xuống này, và bây giờ
+
+171
+00:07:33,000 --> 00:07:38,000
+tôi chỉ chọn quy trình xây dựng mà tôi muốn triển khai.
+
+172
+00:07:38,000 --> 00:07:40,000
+Và tôi muốn triển khai cái mới nhất
+
+173
+00:07:40,000 --> 00:07:42,000
+và thông thường không cần thay đổi nguồn A
+
+174
+00:07:42,000 --> 00:07:45,000
+vì vậy tôi có thể nhấp vào thêm khi tôi sẵn sàng
+
+175
+00:07:45,000 --> 00:07:50,000
+để nói đây là thứ tôi sẽ triển khai.
+
+176
+00:07:50,000 --> 00:07:52,000
+Bây giờ, hãy nhớ rằng DevOps rất mô-đun
+
+177
+00:07:52,000 --> 00:07:56,000
+vì vậy nó không nhất thiết phải nằm trong một quy trình xây dựng.
+
+178
+00:07:56,000 --> 00:07:58,000
+Thứ bạn đang triển khai có thể nằm
+
+179
+00:07:58,000 --> 00:08:00,000
+Bạn có thể bắt đầu chỉ với mã của mình.
+
+180
+00:08:00,000 --> 00:08:04,000
+Vì vậy, đây là dự án và tôi sẽ chọn McGuffin
+
+181
+00:08:04,000 --> 00:08:09,000
+và sau đó kho lưu trữ là cái đó.
+
+182
+00:08:10,000 --> 00:08:12,000
+Và sau đó tôi sẽ có một số thứ khác để chọn ở đây.
+
+183
+00:08:12,000 --> 00:08:15,000
+Nhánh mặc định, tôi sẽ triển khai nhánh master
+
+184
+00:08:15,000 --> 00:08:19,000
+và tôi sẽ triển khai phiên bản mới nhất từ nhánh mặc định đó.
+
+185
+00:08:19,000 --> 00:08:21,000
+Và một lần nữa, tôi sẽ để nguyên bí danh nguồn
+
+186
+00:08:21,000 --> 00:08:23,000
+và nhấp vào thêm khi tôi sẵn sàng.
+
+187
+00:08:23,000 --> 00:08:24,000
+Bạn cũng có thể chọn GitHub.
+
+188
+00:08:24,000 --> 00:08:27,000
+Và trên thực tế có năm loại tạo tác khác
+
+189
+00:08:27,000 --> 00:08:30,000
+trong trường hợp tạo tác của bạn được tạo
+
+190
+00:08:30,000 --> 00:08:32,000
+trong Docker Hub hoặc Jenkins hoặc tương tự.
+
+191
+00:08:32,000 --> 00:08:37,000
+Vì vậy, tôi sẽ quay lại xây dựng và tôi sẽ chọn lại quy trình
+
+192
+00:08:38,000 --> 00:08:43,000
+của Flatter, và khi tôi sẵn sàng, tôi có thể nhấp vào thêm.
+
+193
+00:08:43,000 --> 00:08:45,000
+Vì vậy, bây giờ tôi đã trả lời hai
+
+194
+00:08:45,000 --> 00:08:47,000
+hoặc thực tế là ba câu hỏi quan trọng
+
+195
+00:08:47,000 --> 00:08:50,000
+của quy trình phát hành.
+
+196
+00:08:50,000 --> 00:08:52,000
+Sau khi bạn đã lưu quy trình của mình
+
+197
+00:08:52,000 --> 00:08:54,000
+bạn có thể tiếp tục và nhấp vào Tạo Bản phát hành.
+
+198
+00:08:54,000 --> 00:08:56,000
+Bạn sẽ nhận được một xác nhận nhỏ cuối cùng
+
+199
+00:08:56,000 --> 00:08:59,000
+nhưng đây là sự hoàn thành
+
+200
+00:08:59,000 --> 00:09:02,000
+của quy trình này để tạo một quy trình phát hành mới.
+
+201
+00:09:02,000 --> 00:09:06,000
+Nếu bạn nhấp vào Create, quá trình sẽ bắt đầu.
+
+202
+00:09:06,000 --> 00:09:09,000
+Và tôi đã thực hiện một bản phát hành rồi
+
+203
+00:09:09,000 --> 00:09:12,000
+nhưng bạn có thể xem trạng thái
+
+204
+00:09:12,000 --> 00:09:15,000
+của bản phát hành bằng cách nhấp vào siêu liên kết ngay đó.
+
+205
+00:09:15,000 --> 00:09:18,000
+Một lần nữa, quy trình phát hành cụ thể này sẽ không hoạt động
+
+206
+00:09:18,000 --> 00:09:21,000
+nhưng chúng ta sẽ khắc phục điều đó trong bài học tiếp theo.

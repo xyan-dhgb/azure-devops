@@ -1,0 +1,599 @@
+1
+00:00:00,000 --> 00:00:02,000
+(tiếng vung roi)
+
+2
+00:00:02,000 --> 00:00:04,000
+: Bây giờ chúng ta đã dành thời gian xem xét
+
+3
+00:00:04,000 --> 00:00:06,000
+gần như tất cả các node
+
+4
+00:00:06,000 --> 00:00:10,000
+dưới bảng điều khiển của Azure DevOps boards.
+
+5
+00:00:10,000 --> 00:00:13,000
+Cái duy nhất chúng ta chưa xem xét cho đến nay là các truy vấn
+
+6
+00:00:13,000 --> 00:00:15,000
+và tôi sẽ chỉ ra các truy vấn
+
+7
+00:00:15,000 --> 00:00:19,000
+nhưng tôi sẽ sử dụng nó để bắt đầu một cuộc thảo luận lớn hơn.
+
+8
+00:00:19,000 --> 00:00:23,000
+Bạn có thể hiểu rất nhanh những gì cần làm
+
+9
+00:00:23,000 --> 00:00:25,000
+với trang truy vấn nếu bạn đã sử dụng
+
+10
+00:00:25,000 --> 00:00:27,000
+gần như bất kỳ phần mềm nào khác
+
+11
+00:00:27,000 --> 00:00:30,000
+để quản lý dự án hoặc khai thác dữ liệu đơn giản
+
+12
+00:00:30,000 --> 00:00:31,000
+hoặc hàng nghìn thứ khác.
+
+13
+00:00:31,000 --> 00:00:35,000
+Vì vậy, một lần nữa, điều này không quá phức tạp
+
+14
+00:00:35,000 --> 00:00:37,000
+nhưng bạn có thể sử dụng truy vấn để làm điều gì đó như
+
+15
+00:00:37,000 --> 00:00:42,000
+chạy một truy vấn mới, trong đó loại mục công việc được truy vấn bằng
+
+16
+00:00:42,000 --> 00:00:45,000
+bất kỳ, hãy cứ gọi là được gán cho,
+
+17
+00:00:45,000 --> 00:00:48,000
+và nó sẽ bằng
+
+18
+00:00:48,000 --> 00:00:50,000
+và sau đó tìm kiếm người dùng trong các nhóm.
+
+19
+00:00:50,000 --> 00:00:53,000
+Rõ ràng bạn có rất nhiều lựa chọn ở đây
+
+20
+00:00:53,000 --> 00:00:55,000
+nhưng tôi sẽ chỉ thu hẹp nó xuống một người dùng.
+
+21
+00:00:55,000 --> 00:01:00,000
+Tôi sẽ chạy truy vấn và sau đó đây là các kết quả tôi nhận được.
+
+22
+00:01:00,000 --> 00:01:03,000
+Bây giờ hãy lưu ý tôi vẫn đang ở trang trình chỉnh sửa ở đây,
+
+23
+00:01:03,000 --> 00:01:05,000
+nhưng tôi có thể chuyển sang tab kết quả
+
+24
+00:01:05,000 --> 00:01:07,000
+và sau đó bắt đầu điều tra
+
+25
+00:01:07,000 --> 00:01:09,000
+từng mục công việc chi tiết hơn một chút.
+
+26
+00:01:09,000 --> 00:01:10,000
+Tất cả những gì tôi phải làm là chọn một cái,
+
+27
+00:01:10,000 --> 00:01:12,000
+bạn nhận được chi tiết ở đây
+
+28
+00:01:12,000 --> 00:01:14,000
+và điều hay ở đây là
+
+29
+00:01:14,000 --> 00:01:16,000
+bạn có thể lưu truy vấn này
+
+30
+00:01:16,000 --> 00:01:18,000
+để nó có thể cập nhật động
+
+31
+00:01:18,000 --> 00:01:21,000
+nếu bạn đang cố gắng tìm kiếm các câu chuyện chưa hoàn thành
+
+32
+00:01:21,000 --> 00:01:25,000
+hoặc các câu chuyện có số điểm người dùng lớn được gán
+
+33
+00:01:25,000 --> 00:01:28,000
+cho chúng mà bị chậm trễ, bất cứ điều gì,
+
+34
+00:01:28,000 --> 00:01:33,000
+có 1.001 cách sử dụng cho truy vấn như bạn có thể đoán.
+
+35
+00:01:33,000 --> 00:01:35,000
+Nhưng bạn có thể xuất nó ra CSV,
+
+36
+00:01:35,000 --> 00:01:38,000
+bạn có thể lưu và sau đó gửi truy vấn qua email nếu bạn muốn.
+
+37
+00:01:38,000 --> 00:01:41,000
+Vì vậy, nếu bạn làm điều gì đó như xuất ra CSV,
+
+38
+00:01:41,000 --> 00:01:44,000
+một lần nữa là một công cụ quản lý dự án tốt theo ý của bạn
+
+39
+00:01:44,000 --> 00:01:48,000
+nếu bạn đang sử dụng bảng điều khiển cho công việc phát triển của mình.
+
+40
+00:01:48,000 --> 00:01:50,000
+Vì vậy, tôi sẽ không đưa bạn qua toàn bộ quy trình.
+
+41
+00:01:50,000 --> 00:01:51,000
+Bạn có thể đoán những gì sẽ xảy ra
+
+42
+00:01:51,000 --> 00:01:52,000
+nếu tôi lưu cái này
+
+43
+00:01:52,000 --> 00:01:56,000
+Tôi sẽ lưu một bảng tính hai hàng
+
+44
+00:01:56,000 --> 00:01:58,000
+chứa từng mục ở đây,
+
+45
+00:01:58,000 --> 00:02:00,000
+các mục công việc này, câu chuyện người dùng của tính năng.
+
+46
+00:02:00,000 --> 00:02:03,000
+Bạn hiểu ý tưởng và bạn chắc chắn có thể sao chép điều này
+
+47
+00:02:03,000 --> 00:02:05,000
+của riêng bạn rất nhanh chóng.
+
+48
+00:02:05,000 --> 00:02:06,000
+Như tôi đã đề cập,
+
+49
+00:02:06,000 --> 00:02:08,000
+tôi sẽ sử dụng điều này để bắt đầu
+
+50
+00:02:08,000 --> 00:02:11,000
+một cuộc thảo luận chung về việc lựa chọn
+
+51
+00:02:11,000 --> 00:02:14,000
+công cụ bảng điều khiển tốt nhất cho công việc,
+
+52
+00:02:14,000 --> 00:02:15,000
+dù đó là truy vấn,
+
+53
+00:02:15,000 --> 00:02:18,000
+dù đó là mục công việc, sprint, v.v.
+
+54
+00:02:18,000 --> 00:02:20,000
+Vì vậy, nó trả lời câu hỏi máy tính cũ kỹ đó
+
+55
+00:02:20,000 --> 00:02:21,000
+của "tùy thuộc".
+
+56
+00:02:21,000 --> 00:02:23,000
+Công cụ tốt nhất cho công việc là gì?
+
+57
+00:02:23,000 --> 00:02:26,000
+Nó phụ thuộc vào những gì bạn đang cố gắng thực hiện.
+
+58
+00:02:26,000 --> 00:02:28,000
+Vì vậy, khi nói đến truy vấn
+
+59
+00:02:28,000 --> 00:02:31,000
+điều bạn cần nhớ về truy vấn
+
+60
+00:02:31,000 --> 00:02:34,000
+là nó là một công cụ tốt để chạy các báo cáo đơn giản.
+
+61
+00:02:34,000 --> 00:02:37,000
+Chắc chắn bạn có thể xuất danh sách các mục,
+
+62
+00:02:37,000 --> 00:02:38,000
+đưa chúng vào bảng tính,
+
+63
+00:02:38,000 --> 00:02:40,000
+lập biểu đồ chúng nếu bạn cần.
+
+64
+00:02:40,000 --> 00:02:43,000
+Bạn cũng có thể cập nhật hàng loạt và gán
+
+65
+00:02:43,000 --> 00:02:45,000
+hoặc gán lại các mục.
+
+66
+00:02:45,000 --> 00:02:48,000
+Vì vậy, đặc biệt nếu bạn ở vai trò scrum master
+
+67
+00:02:48,000 --> 00:02:49,000
+cho một nhóm phát triển
+
+68
+00:02:49,000 --> 00:02:52,000
+bạn có thể sử dụng truy vấn để tìm các mục
+
+69
+00:02:52,000 --> 00:02:53,000
+và sau đó gán lại chúng
+
+70
+00:02:53,000 --> 00:02:57,000
+để công việc vẫn đi đúng hướng cho cuối giai đoạn.
+
+71
+00:02:57,000 --> 00:02:58,000
+Bạn cũng có thể, như bạn vừa thấy,
+
+72
+00:02:58,000 --> 00:03:02,000
+gửi email danh sách các mục công việc còn lại phải làm
+
+73
+00:03:02,000 --> 00:03:04,000
+hoặc chỉ những mục đáp ứng một tiêu chí nhất định,
+
+74
+00:03:04,000 --> 00:03:06,000
+bất cứ điều gì bạn xác định.
+
+75
+00:03:06,000 --> 00:03:08,000
+Về một số trường hợp sử dụng phổ biến
+
+76
+00:03:08,000 --> 00:03:09,000
+cho các mục công việc,
+
+77
+00:03:09,000 --> 00:03:11,000
+đây là thứ thường
+
+78
+00:03:11,000 --> 00:03:13,000
+sẽ được sử dụng để điều tra công việc của chính bạn.
+
+79
+00:03:13,000 --> 00:03:16,000
+Những mục công việc nào đã được gán
+
+80
+00:03:16,000 --> 00:03:19,000
+cho bạn hoặc những mục nào bạn đang theo dõi.
+
+81
+00:03:19,000 --> 00:03:21,000
+Bạn có thể theo dõi các mục công việc
+
+82
+00:03:21,000 --> 00:03:23,000
+hoặc có thể bạn đã được đề cập.
+
+83
+00:03:23,000 --> 00:03:25,000
+Vì vậy, có lẽ có những điều cần bạn chú ý
+
+84
+00:03:25,000 --> 00:03:28,000
+mà người khác có câu hỏi,
+
+85
+00:03:28,000 --> 00:03:29,000
+đề cập bạn là một trở ngại
+
+86
+00:03:29,000 --> 00:03:31,000
+và bạn có thể sử dụng các mục công việc
+
+87
+00:03:31,000 --> 00:03:34,000
+để xem các mục công việc gần đây đã được xem,
+
+88
+00:03:34,000 --> 00:03:36,000
+cập nhật, tạo hoặc hoàn thành
+
+89
+00:03:36,000 --> 00:03:38,000
+mà được đính kèm vào một dự án.
+
+90
+00:03:38,000 --> 00:03:41,000
+Một số trường hợp sử dụng tốt nhất cho bảng điều khiển là gì?
+
+91
+00:03:41,000 --> 00:03:42,000
+Như bạn đã thấy
+
+92
+00:03:42,000 --> 00:03:45,000
+và có lẽ bạn đã sử dụng trong tổ chức của mình,
+
+93
+00:03:45,000 --> 00:03:47,000
+đó là một nơi tuyệt vời để triển khai Kanban.
+
+94
+00:03:47,000 --> 00:03:50,000
+Vì vậy, dù bạn đang sử dụng quy trình agile
+
+95
+00:03:50,000 --> 00:03:51,000
+hay quy trình công việc cơ bản,
+
+96
+00:03:51,000 --> 00:03:54,000
+bạn có thể xem các công việc đang tiến hành.
+
+97
+00:03:54,000 --> 00:03:56,000
+Đó là một phần lớn của Kanban,
+
+98
+00:03:56,000 --> 00:03:58,000
+nó cho phép bạn trực quan hóa
+
+99
+00:03:58,000 --> 00:03:59,000
+đây là tất cả công việc đang di chuyển
+
+100
+00:03:59,000 --> 00:04:01,000
+thông qua pipeline ngay bây giờ.
+
+101
+00:04:01,000 --> 00:04:04,000
+Đó là một cách tuyệt vời để sử dụng bảng.
+
+102
+00:04:04,000 --> 00:04:07,000
+Vì vậy, nó cho phép bạn xem luồng công việc
+
+103
+00:04:07,000 --> 00:04:08,000
+thông qua nhóm phát triển của bạn
+
+104
+00:04:08,000 --> 00:04:13,000
+và cho phép bạn nhanh chóng thêm các mục vào danh sách công việc sản phẩm.
+
+105
+00:04:13,000 --> 00:04:15,000
+Bạn đã thấy trước đó trong ví dụ đầu tiên
+
+106
+00:04:15,000 --> 00:04:18,000
+trong phần này, tôi chỉ cần nhấp vào mới,
+
+107
+00:04:18,000 --> 00:04:20,000
+bắt đầu gõ và ngay khi nhấn enter,
+
+108
+00:04:20,000 --> 00:04:23,000
+tôi đã thêm một câu chuyện người dùng vào danh sách công việc của mình.
+
+109
+00:04:23,000 --> 00:04:24,000
+Và cuối cùng,
+
+110
+00:04:24,000 --> 00:04:27,000
+bảng là một cách tuyệt vời để nhanh chóng cập nhật trạng thái
+
+111
+00:04:27,000 --> 00:04:29,000
+của các mục trong danh sách công việc của bạn,
+
+112
+00:04:29,000 --> 00:04:31,000
+di chuyển chúng từ đang làm sang đã xong
+
+113
+00:04:31,000 --> 00:04:35,000
+hoặc di chuyển chúng từ việc cần làm sang đang làm.
+
+114
+00:04:35,000 --> 00:04:36,000
+Khi nói đến danh sách công việc
+
+115
+00:04:36,000 --> 00:04:38,000
+đây là một nơi tuyệt vời để lập kế hoạch cho một sprint.
+
+116
+00:04:38,000 --> 00:04:41,000
+Vì vậy, đây có thể là một công cụ mà các scrum master của bạn
+
+117
+00:04:41,000 --> 00:04:45,000
+hoặc chủ sở hữu sản phẩm sẽ dành phần lớn thời gian của họ
+
+118
+00:04:45,000 --> 00:04:48,000
+để họ có thể sử dụng nó để chăm sóc danh sách công việc.
+
+119
+00:04:48,000 --> 00:04:50,000
+Vì vậy, bạn sử dụng nó để phát triển kế hoạch dự án của mình,
+
+120
+00:04:50,000 --> 00:04:54,000
+di chuyển các mục trong danh sách công việc theo một danh sách ưu tiên nào đó
+
+121
+00:04:54,000 --> 00:04:57,000
+và sau đó bạn cũng có thể thực hiện một số lọc
+
+122
+00:04:57,000 --> 00:05:00,000
+và gắn thẻ các hạng mục công việc sẽ
+
+123
+00:05:00,000 --> 00:05:02,000
+được thực hiện trong một sprint nhất định.
+
+124
+00:05:02,000 --> 00:05:03,000
+Và cuối cùng,
+
+125
+00:05:03,000 --> 00:05:05,000
+về các sprint,
+
+126
+00:05:05,000 --> 00:05:07,000
+đó là một nơi tuyệt vời để bạn vào
+
+127
+00:05:07,000 --> 00:05:09,000
+và triển khai một khuôn khổ scrum.
+
+128
+00:05:09,000 --> 00:05:11,000
+Bạn có thể xác định sprint là gì,
+
+129
+00:05:11,000 --> 00:05:13,000
+bạn có thể đặt tên cho sprint,
+
+130
+00:05:13,000 --> 00:05:15,000
+giới hạn thời gian cho các sprint đó,
+
+131
+00:05:15,000 --> 00:05:18,000
+sau đó bạn có thể thêm các tác vụ vào các mục trong danh sách công việc.
+
+132
+00:05:18,000 --> 00:05:22,000
+Bạn cũng có thể cấu hình và theo dõi năng lực của nhóm
+
+133
+00:05:22,000 --> 00:05:25,000
+là một phần quan trọng trong việc lập kế hoạch sprint.
+
+134
+00:05:25,000 --> 00:05:27,000
+Và đối với các scrum master của bạn ở đó
+
+135
+00:05:27,000 --> 00:05:31,000
+bạn cũng có thể theo dõi biểu đồ giảm dần của nhóm mình.
+
+136
+00:05:31,000 --> 00:05:34,000
+Vì vậy, suy nghĩ cuối cùng của tôi cho phần này
+
+137
+00:05:34,000 --> 00:05:39,000
+là hãy ghi nhớ rằng Azure DevOps là một công cụ khổng lồ
+
+138
+00:05:39,000 --> 00:05:41,000
+và DevOps là một chủ đề khổng lồ
+
+139
+00:05:41,000 --> 00:05:43,000
+đến nỗi chắc chắn không khả thi
+
+140
+00:05:43,000 --> 00:05:46,000
+hoặc thực tế để cung cấp cho bạn một số loại
+
+141
+00:05:46,000 --> 00:05:49,000
+dữ liệu tổng hợp, nơi chúng tôi chỉ đề cập đến từng nút
+
+142
+00:05:49,000 --> 00:05:53,000
+trên mỗi bảng và mỗi màn hình
+
+143
+00:05:53,000 --> 00:05:56,000
+và hộp thoại mà bạn có thể tương tác.
+
+144
+00:05:56,000 --> 00:05:58,000
+Bạn sẽ không sử dụng
+
+145
+00:05:58,000 --> 00:06:02,000
+90 đến có thể 98%
+
+146
+00:06:02,000 --> 00:06:04,000
+tất cả các khả năng của Azure DevOps.
+
+147
+00:06:04,000 --> 00:06:06,000
+Ý tưởng ở đây là xây dựng
+
+148
+00:06:06,000 --> 00:06:08,000
+kiến thức nền tảng đó
+
+149
+00:06:08,000 --> 00:06:11,000
+và sau đó học các kỹ năng cụ thể
+
+150
+00:06:11,000 --> 00:06:14,000
+phù hợp nhất với môi trường phát triển của bạn.

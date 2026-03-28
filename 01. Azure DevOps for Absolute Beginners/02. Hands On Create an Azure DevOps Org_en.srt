@@ -1,0 +1,420 @@
+1
+00:00:02,000 --> 00:00:03,000
+-: All right, welcome back.
+
+2
+00:00:03,000 --> 00:00:06,000
+And in this lesson we are going to dive right in.
+
+3
+00:00:06,000 --> 00:00:08,000
+We're gonna open up a web browser
+
+4
+00:00:08,000 --> 00:00:12,000
+and create our Azure organization, set up our first project.
+
+5
+00:00:12,000 --> 00:00:13,000
+And in doing that,
+
+6
+00:00:13,000 --> 00:00:17,000
+we will create the lab environment that we're gonna use
+
+7
+00:00:17,000 --> 00:00:18,000
+throughout this course.
+
+8
+00:00:18,000 --> 00:00:19,000
+Let's dive right in.
+
+9
+00:00:19,000 --> 00:00:22,000
+Now we are ready to take on the very technical task
+
+10
+00:00:22,000 --> 00:00:24,000
+of signing up for an account.
+
+11
+00:00:24,000 --> 00:00:27,000
+So all you have to do to do this, as I mentioned,
+
+12
+00:00:27,000 --> 00:00:28,000
+is just open up a web browser
+
+13
+00:00:28,000 --> 00:00:31,000
+and then you're gonna navigate to this website.
+
+14
+00:00:31,000 --> 00:00:33,000
+Now, you could do a search if you want to for Azure DevOps,
+
+15
+00:00:33,000 --> 00:00:36,000
+but it's a pretty easy website to memorize.
+
+16
+00:00:36,000 --> 00:00:40,000
+Its dev.azure.com,
+
+17
+00:00:40,000 --> 00:00:42,000
+and I am using an in private window right now
+
+18
+00:00:42,000 --> 00:00:45,000
+so that the browser does not use cash credentials
+
+19
+00:00:45,000 --> 00:00:48,000
+for previously created DevOps environment.
+
+20
+00:00:48,000 --> 00:00:50,000
+So I'm just gonna navigate here.
+
+21
+00:00:50,000 --> 00:00:52,000
+And then you should see a page
+
+22
+00:00:52,000 --> 00:00:53,000
+that looks something like this.
+
+23
+00:00:53,000 --> 00:00:54,000
+Now, of course, this could change
+
+24
+00:00:54,000 --> 00:00:56,000
+by the time you are watching this,
+
+25
+00:00:56,000 --> 00:00:57,000
+but you have two big buttons here.
+
+26
+00:00:57,000 --> 00:01:00,000
+Start for free or start for free with GitHub.
+
+27
+00:01:00,000 --> 00:01:03,000
+Now, as I mentioned, we will explain all of these terms
+
+28
+00:01:03,000 --> 00:01:07,000
+as we continue on to give you the necessary context.
+
+29
+00:01:07,000 --> 00:01:09,000
+So if you're a developer,
+
+30
+00:01:09,000 --> 00:01:11,000
+you probably already know what GitHub is,
+
+31
+00:01:11,000 --> 00:01:13,000
+you may already have a GitHub account
+
+32
+00:01:13,000 --> 00:01:15,000
+and you can absolutely create your organization
+
+33
+00:01:15,000 --> 00:01:16,000
+with a free GitHub account
+
+34
+00:01:16,000 --> 00:01:18,000
+or start free with a GitHub account.
+
+35
+00:01:18,000 --> 00:01:22,000
+We are going to, or I'm gonna demo this right here
+
+36
+00:01:22,000 --> 00:01:24,000
+which is this button start for free.
+
+37
+00:01:24,000 --> 00:01:26,000
+And I'm gonna use a Microsoft account
+
+38
+00:01:26,000 --> 00:01:28,000
+to create my DevOps organization
+
+39
+00:01:28,000 --> 00:01:30,000
+and create our lab environment.
+
+40
+00:01:30,000 --> 00:01:33,000
+Now, before I make that click, just notice down here
+
+41
+00:01:33,000 --> 00:01:35,000
+that if you already have a Microsoft account,
+
+42
+00:01:35,000 --> 00:01:39,000
+you can use it to sign in to Azure DevOps and get started.
+
+43
+00:01:39,000 --> 00:01:42,000
+So again, there are no right or wrong answers
+
+44
+00:01:42,000 --> 00:01:44,000
+because DevOps isn't one particular thing,
+
+45
+00:01:44,000 --> 00:01:46,000
+but if you've never done this before,
+
+46
+00:01:46,000 --> 00:01:48,000
+here's where you probably want to start
+
+47
+00:01:48,000 --> 00:01:51,000
+and then you will simply sign in.
+
+48
+00:01:51,000 --> 00:01:53,000
+So I'll go ahead and enter my account credentials
+
+49
+00:01:53,000 --> 00:01:57,000
+that I want to use with this DevOps environment.
+
+50
+00:01:57,000 --> 00:01:59,000
+So I'll use this Microsoft account
+
+51
+00:01:59,000 --> 00:02:00,000
+hmsbrian@likeabosslearning.com.
+
+52
+00:02:00,000 --> 00:02:02,000
+I'll click on next.
+
+53
+00:02:02,000 --> 00:02:05,000
+After I click on next, I'm asked if I wanna stay signed in
+
+54
+00:02:05,000 --> 00:02:07,000
+and I'll click on yes here.
+
+55
+00:02:07,000 --> 00:02:09,000
+And now you're asked to get started.
+
+56
+00:02:10,000 --> 00:02:12,000
+So choose your country region from the dropdown.
+
+57
+00:02:12,000 --> 00:02:14,000
+Obviously, I am in the United States, well,
+
+58
+00:02:14,000 --> 00:02:16,000
+maybe not obviously that could be anywhere
+
+59
+00:02:16,000 --> 00:02:18,000
+but my country region is the United States.
+
+60
+00:02:18,000 --> 00:02:20,000
+So I'll click on continue
+
+61
+00:02:20,000 --> 00:02:24,000
+and it'll take me to the Azure DevOps organization.
+
+62
+00:02:24,000 --> 00:02:25,000
+So congratulations.
+
+63
+00:02:25,000 --> 00:02:29,000
+We have either created an account, a Microsoft account
+
+64
+00:02:29,000 --> 00:02:33,000
+and used that account to set up a Azure DevOps environment
+
+65
+00:02:33,000 --> 00:02:36,000
+or you have used an existing account to do the same thing.
+
+66
+00:02:36,000 --> 00:02:39,000
+Notice that the organization that you will have created
+
+67
+00:02:39,000 --> 00:02:42,000
+is given a default name,
+
+68
+00:02:42,000 --> 00:02:44,000
+but you can certainly create new organizations
+
+69
+00:02:44,000 --> 00:02:47,000
+and that's very typical to create multiple organizations
+
+70
+00:02:47,000 --> 00:02:49,000
+to maybe reflect different product lines
+
+71
+00:02:49,000 --> 00:02:52,000
+or different departments within a larger company.
+
+72
+00:02:52,000 --> 00:02:55,000
+So to do that, you just click on new organization,
+
+73
+00:02:55,000 --> 00:02:58,000
+decide whether you'd like information tips,
+
+74
+00:02:58,000 --> 00:03:02,000
+and then name the Azure DevOps organization here,
+
+75
+00:03:02,000 --> 00:03:03,000
+the suggested name,
+
+76
+00:03:03,000 --> 00:03:07,000
+it's going to increment the organization by one number
+
+77
+00:03:07,000 --> 00:03:09,000
+and it really doesn't matter too much
+
+78
+00:03:09,000 --> 00:03:10,000
+what the name of an organization is.
+
+79
+00:03:10,000 --> 00:03:13,000
+So I will just take a moment here
+
+80
+00:03:13,000 --> 00:03:16,000
+and I will create an organization name
+
+81
+00:03:20,000 --> 00:03:22,000
+and we'll call it like a boss DevOps,
+
+82
+00:03:22,000 --> 00:03:23,000
+host the projects in Central US.
+
+83
+00:03:23,000 --> 00:03:26,000
+This is choosing the data center in Azure
+
+84
+00:03:26,000 --> 00:03:28,000
+where your DevOps projects will be hosted.
+
+85
+00:03:28,000 --> 00:03:31,000
+So I'll click on okay there or continue.
+
+86
+00:03:31,000 --> 00:03:32,000
+And after a moment, you can see
+
+87
+00:03:32,000 --> 00:03:34,000
+that you're taken back to the same place
+
+88
+00:03:34,000 --> 00:03:36,000
+and you're prompted to create a project to get started
+
+89
+00:03:36,000 --> 00:03:39,000
+which we will do in a subsequent lesson.
+
+90
+00:03:39,000 --> 00:03:41,000
+If you want to delete an organization,
+
+91
+00:03:41,000 --> 00:03:43,000
+all you have to do is select it,
+
+92
+00:03:43,000 --> 00:03:45,000
+go to organization settings.
+
+93
+00:03:45,000 --> 00:03:48,000
+You can change the name, possibly the URL,
+
+94
+00:03:48,000 --> 00:03:49,000
+but down this page
+
+95
+00:03:49,000 --> 00:03:52,000
+you'll be able to delete the organization.
+
+96
+00:03:52,000 --> 00:03:55,000
+So you have to confirm by typing,
+
+97
+00:03:55,000 --> 00:03:57,000
+but when you're done, click on delete
+
+98
+00:03:57,000 --> 00:03:59,000
+and you will have cleaned up an organization.
+
+99
+00:03:59,000 --> 00:04:03,000
+So I'll go ahead and do just that, and I'll click on delete
+
+100
+00:04:03,000 --> 00:04:05,000
+and now it's gonna kick me back out to the login page
+
+101
+00:04:05,000 --> 00:04:07,000
+and ask me to log in again.
+
+102
+00:04:07,000 --> 00:04:10,000
+And so now I'm back here to my test environment.
+
+103
+00:04:10,000 --> 00:04:11,000
+So that's it, we're done.
+
+104
+00:04:11,000 --> 00:04:14,000
+We've got our lab environment configured,
+
+105
+00:04:14,000 --> 00:04:17,000
+we'll continue the discussion in the next lesson.
+

@@ -1,0 +1,407 @@
+1
+00:00:02,000 --> 00:00:05,000
+: Azure Boards hỗ trợ liên kết dự án của bạn với GitHub
+
+2
+00:00:05,000 --> 00:00:09,000
+cho phép bạn liên kết một commit GitHub
+
+3
+00:00:09,000 --> 00:00:13,000
+và pull request với một work item của Azure.
+
+4
+00:00:13,000 --> 00:00:15,000
+Vậy điều này có nghĩa là bạn có thể sử dụng GitHub
+
+5
+00:00:15,000 --> 00:00:17,000
+cho việc phát triển phần mềm của mình,
+
+6
+00:00:17,000 --> 00:00:19,000
+cụ thể là quản lý
+
+7
+00:00:19,000 --> 00:00:23,000
+mã nguồn của bạn trong khi bạn sử dụng Azure Boards để lập kế hoạch
+
+8
+00:00:23,000 --> 00:00:26,000
+và theo dõi toàn bộ dự án.
+
+9
+00:00:26,000 --> 00:00:29,000
+Nếu bạn đã sử dụng GitHub, thì thật tuyệt vời,
+
+10
+00:00:29,000 --> 00:00:31,000
+và bạn hoàn toàn hiểu được tầm quan trọng
+
+11
+00:00:31,000 --> 00:00:33,000
+của những gì tôi đang nói ở đây.
+
+12
+00:00:33,000 --> 00:00:36,000
+Nếu bạn chưa quen với GitHub và các kho lưu trữ (repos) và một số
+
+13
+00:00:36,000 --> 00:00:38,000
+khái niệm đó,
+
+14
+00:00:38,000 --> 00:00:40,000
+thì tôi khuyên bạn nên xem các phần
+
+15
+00:00:40,000 --> 00:00:44,000
+về Azure repos và sau đó quay lại đây
+
+16
+00:00:44,000 --> 00:00:45,000
+nếu và khi bạn quyết định rằng
+
+17
+00:00:45,000 --> 00:00:47,000
+đó là quy trình làm việc bạn muốn thực hiện,
+
+18
+00:00:47,000 --> 00:00:51,000
+liên kết GitHub và Azure boards của bạn.
+
+19
+00:00:51,000 --> 00:00:52,000
+Vì vậy, về mặt bấm nút,
+
+20
+00:00:52,000 --> 00:00:54,000
+nó rất đơn giản.
+
+21
+00:00:54,000 --> 00:00:56,000
+Tôi có dự án EPICS giàu tính năng ở đây
+
+22
+00:00:56,000 --> 00:00:59,000
+và tôi chỉ cần vào cài đặt dự án.
+
+23
+00:00:59,000 --> 00:01:02,000
+Vì vậy, trong bất kỳ cài đặt dự án nào bạn đang làm việc
+
+24
+00:01:02,000 --> 00:01:03,000
+trong phần Boards,
+
+25
+00:01:03,000 --> 00:01:06,000
+hãy vào GitHub Connections.
+
+26
+00:01:06,000 --> 00:01:07,000
+Khi bạn thiết lập,
+
+27
+00:01:07,000 --> 00:01:09,000
+bạn sẽ kết nối tài khoản GitHub của mình,
+
+28
+00:01:09,000 --> 00:01:12,000
+và từ đó bạn có một vài tùy chọn.
+
+29
+00:01:12,000 --> 00:01:15,000
+Nhưng cách đơn giản nhất là bạn sẽ
+
+30
+00:01:15,000 --> 00:01:18,000
+sử dụng tên người dùng và mật khẩu
+
+31
+00:01:18,000 --> 00:01:21,000
+và sau đó bạn sẽ ủy quyền cho Azure Boards.
+
+32
+00:01:21,000 --> 00:01:24,000
+Tôi sẽ nhập thông tin này, hãy xác nhận.
+
+33
+00:01:25,000 --> 00:01:25,000
+Và cuối cùng,
+
+34
+00:01:25,000 --> 00:01:28,000
+bạn chỉ cần thêm kho lưu trữ GitHub của mình.
+
+35
+00:01:28,000 --> 00:01:29,000
+Vì vậy, bất kỳ kho lưu trữ nào,
+
+36
+00:01:29,000 --> 00:01:30,000
+bạn thấy bốn
+
+37
+00:01:30,000 --> 00:01:33,000
+mà tôi đã lưu trữ trong tài khoản GitHub của mình.
+
+38
+00:01:33,000 --> 00:01:37,000
+Vì vậy, tùy thuộc vào những gì tôi muốn kết nối,
+
+39
+00:01:37,000 --> 00:01:38,000
+tất cả những gì tôi phải làm là chọn
+
+40
+00:01:38,000 --> 00:01:43,000
+hoặc bỏ chọn các kho lưu trữ GitHub phù hợp
+
+41
+00:01:43,000 --> 00:01:45,000
+mà tôi muốn theo dõi với Azure boards của mình.
+
+42
+00:01:45,000 --> 00:01:47,000
+Tôi sẽ chọn cái này, Hello world,
+
+43
+00:01:47,000 --> 00:01:50,000
+cái đầu tiên chúng ta đã tạo trong môi trường demo này.
+
+44
+00:01:50,000 --> 00:01:53,000
+Và sau đó trang cuối cùng sẽ tóm tắt các lựa chọn của bạn
+
+45
+00:01:53,000 --> 00:01:56,000
+và sau đó bạn sẽ phê duyệt, cài đặt và ủy quyền.
+
+46
+00:01:56,000 --> 00:01:58,000
+Bây giờ để cho bạn thấy điều này có thể trông như thế nào
+
+47
+00:01:58,000 --> 00:01:59,000
+sau khi chúng ta có liên kết
+
+48
+00:01:59,000 --> 00:02:03,000
+giữa Azure Boards và kho lưu trữ GitHub của bạn,
+
+49
+00:02:03,000 --> 00:02:05,000
+tôi có thể quay lại các work item của mình tại đây trên bảng của chúng tôi
+
+50
+00:02:05,000 --> 00:02:07,000
+và hãy lấy user story này,
+
+51
+00:02:07,000 --> 00:02:09,000
+thêm giỏ hàng mua sắm di động.
+
+52
+00:02:09,000 --> 00:02:10,000
+Tôi sẽ đi xem chi tiết.
+
+53
+00:02:10,000 --> 00:02:12,000
+Và tôi đã làm điều này rồi.
+
+54
+00:02:12,000 --> 00:02:16,000
+Tôi đã thực hiện một thay đổi đối với kho lưu trữ trên GitHub
+
+55
+00:02:16,000 --> 00:02:20,000
+và sau đó tôi đã thêm một liên kết vào work item.
+
+56
+00:02:20,000 --> 00:02:21,000
+Vì vậy, work item này,
+
+57
+00:02:21,000 --> 00:02:22,000
+thêm Giỏ hàng mua sắm di động,
+
+58
+00:02:22,000 --> 00:02:25,000
+trong khu vực phát triển ở đây,
+
+59
+00:02:25,000 --> 00:02:27,000
+bạn sẽ có thể thêm một liên kết.
+
+60
+00:02:27,000 --> 00:02:28,000
+Và sau đó khi bạn nhấp vào đó,
+
+61
+00:02:28,000 --> 00:02:31,000
+bạn có thể chọn loại liên kết.
+
+62
+00:02:31,000 --> 00:02:32,000
+Và lần đầu tiên bạn truy cập,
+
+63
+00:02:32,000 --> 00:02:34,000
+bạn có thể thấy một số siêu liên kết khác nhau ở đây.
+
+64
+00:02:34,000 --> 00:02:37,000
+Một lần nữa, nó rất, rất dễ hiểu
+
+65
+00:02:37,000 --> 00:02:41,000
+nhưng bạn có thể thay đổi loại liên kết nếu bạn làm sai.
+
+66
+00:02:41,000 --> 00:02:44,000
+Hầu như không thể làm sai nếu bạn sử dụng siêu liên kết
+
+67
+00:02:44,000 --> 00:02:46,000
+nhưng bạn đang liên kết nó với một commit GitHub
+
+68
+00:02:46,000 --> 00:02:48,000
+hoặc một pull request GitHub sẽ có một URL.
+
+69
+00:02:49,000 --> 00:02:51,000
+Và sau đó bạn nhập URL vào đó.
+
+70
+00:02:51,000 --> 00:02:54,000
+Bạn có thể sao chép và dán nó từ kho lưu trữ GitHub của mình.
+
+71
+00:02:54,000 --> 00:02:55,000
+Nhưng khi bạn hoàn tất,
+
+72
+00:02:55,000 --> 00:02:57,000
+bạn sẽ có thứ gì đó giống như thế này
+
+73
+00:02:57,000 --> 00:03:01,000
+nơi bạn sẽ có thể nhấp vào siêu liên kết
+
+74
+00:03:01,000 --> 00:03:05,000
+và siêu liên kết sẽ mở kho lưu trữ GitHub của bạn.
+
+75
+00:03:05,000 --> 00:03:06,000
+Và không chỉ vậy,
+
+76
+00:03:06,000 --> 00:03:09,000
+nó mở commit trong trường hợp này mà nó được liên kết.
+
+77
+00:03:09,000 --> 00:03:13,000
+Vì vậy, đây là một bản cập nhật nhanh về tệp Read Me
+
+78
+00:03:13,000 --> 00:03:15,000
+trong kho lưu trữ này,
+
+79
+00:03:15,000 --> 00:03:17,000
+chúng tôi đã mô tả dự án ban đầu
+
+80
+00:03:17,000 --> 00:03:19,000
+và sau đó đó là commit.
+
+81
+00:03:19,000 --> 00:03:21,000
+Bây giờ nếu tất cả những điều này hơi mơ hồ,
+
+82
+00:03:21,000 --> 00:03:22,000
+nó sẽ trở nên rõ ràng hơn
+
+83
+00:03:22,000 --> 00:03:26,000
+khi bạn khám phá phần về repos.
+
+84
+00:03:26,000 --> 00:03:28,000
+Nếu bạn đã lưu trữ mã trên GitHub,
+
+85
+00:03:28,000 --> 00:03:31,000
+điều này có lẽ đã hoàn toàn hợp lý.
+
+86
+00:03:31,000 --> 00:03:32,000
+Và để nhấn mạnh điểm này,
+
+87
+00:03:32,000 --> 00:03:35,000
+chúng ta sẽ quay lại các work item tại đây,
+
+88
+00:03:35,000 --> 00:03:37,000
+và chúng ta sẽ thử điều này
+
+89
+00:03:37,000 --> 00:03:40,000
+trên một work item khác hoặc một EPIC hoặc một tính năng ở đây.
+
+90
+00:03:40,000 --> 00:03:42,000
+Mở nó ra.
+
+91
+00:03:42,000 --> 00:03:44,000
+Và sau đó ở phía bên phải,
+
+92
+00:03:44,000 --> 00:03:48,000
+bạn sẽ có thể liên kết một commit GitHub hoặc pull request
+
+93
+00:03:48,000 --> 00:03:51,000
+với work item bạn đã mở.
+
+94
+00:03:51,000 --> 00:03:53,000
+Đối với các trường hợp sử dụng cụ thể hơn,
+
+95
+00:03:53,000 --> 00:03:56,000
+chẳng hạn như thực hiện các commit GitHub của bạn
+
+96
+00:03:56,000 --> 00:04:00,000
+và pull request từ một môi trường phát triển tích hợp (IDE),
+
+97
+00:04:00,000 --> 00:04:03,000
+hãy xem tài liệu của Azure DevOps.
+
+98
+00:04:03,000 --> 00:04:05,000
+Tôi sẽ để lại một liên kết trên màn hình
+
+99
+00:04:05,000 --> 00:04:08,000
+để bạn có thể tra cứu các loại trường hợp sử dụng cụ thể đó
+
+100
+00:04:08,000 --> 00:04:10,000
+và bạn luôn có thể nhắn tin cho tôi
+
+101
+00:04:10,000 --> 00:04:12,000
+bằng địa chỉ email mà tôi sẽ để lại cho bạn
+
+102
+00:04:12,000 --> 00:04:15,000
+khi kết thúc khóa học.

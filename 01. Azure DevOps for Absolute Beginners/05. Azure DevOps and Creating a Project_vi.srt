@@ -1,0 +1,451 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Vào thời điểm hiện tại của khóa học,
+
+2
+00:00:04,000 --> 00:00:08,000
+chúng ta đã có hiểu biết khá tốt về DevOps là gì
+
+3
+00:00:08,000 --> 00:00:10,000
+và những dịch vụ mà nó cung cấp.
+
+4
+00:00:10,000 --> 00:00:12,000
+Bây giờ, chúng ta hãy chuyển sự chú ý của mình
+
+5
+00:00:12,000 --> 00:00:16,000
+sang Azure trong môi trường Microsoft và xem xét cụ thể
+
+6
+00:00:16,000 --> 00:00:19,000
+một số dịch vụ mà chúng ta sẽ làm việc cùng
+
+7
+00:00:19,000 --> 00:00:20,000
+trong phần còn lại của khóa học.
+
+8
+00:00:20,000 --> 00:00:22,000
+Đây là tổng quan về chúng,
+
+9
+00:00:22,000 --> 00:00:27,000
+Azure Boards, pipelines, repos, test plans, artifacts,
+
+10
+00:00:28,000 --> 00:00:31,000
+và sau đó chúng ta sẽ nói nhiều hơn về extensions khi tiếp tục.
+
+11
+00:00:31,000 --> 00:00:33,000
+Bây giờ, từ danh sách các dịch vụ mà bạn sẽ thấy
+
+12
+00:00:33,000 --> 00:00:36,000
+trong giây lát khi chúng ta tạo dự án đầu tiên,
+
+13
+00:00:36,000 --> 00:00:39,000
+tôi muốn thu hút sự chú ý của bạn đến bốn dịch vụ này
+
+14
+00:00:39,000 --> 00:00:42,000
+và có một sự hiểu biết nhanh chóng
+
+15
+00:00:42,000 --> 00:00:44,000
+về những gì sắp diễn ra trong khóa học.
+
+16
+00:00:44,000 --> 00:00:48,000
+Chúng ta sẽ sử dụng Azure Boards để theo dõi công việc
+
+17
+00:00:48,000 --> 00:00:50,000
+và cũng để lên kế hoạch cho công việc mà chúng ta sẽ thực hiện.
+
+18
+00:00:50,000 --> 00:00:53,000
+Chúng ta sẽ sử dụng Azure pipelines
+
+19
+00:00:53,000 --> 00:00:55,000
+để xây dựng và triển khai mã của mình.
+
+20
+00:00:55,000 --> 00:01:00,000
+Chúng ta sẽ sử dụng repos để cung cấp kiểm soát nguồn cho mã của mình,
+
+21
+00:01:00,000 --> 00:01:03,000
+và sau đó chúng ta sẽ sử dụng test plans để kiểm tra mã của mình,
+
+22
+00:01:03,000 --> 00:01:06,000
+để kiểm tra các ứng dụng mà chúng ta sẽ triển khai.
+
+23
+00:01:06,000 --> 00:01:09,000
+Bây giờ, trước khi chúng ta bắt đầu và tạo dự án đầu tiên
+
+24
+00:01:09,000 --> 00:01:12,000
+mà chúng ta sẽ sử dụng trong phần còn lại của khóa học,
+
+25
+00:01:12,000 --> 00:01:15,000
+tôi muốn dành một chút thời gian để đề cập đến các tích hợp
+
+26
+00:01:15,000 --> 00:01:19,000
+và extensions mà Azure DevOps bao gồm.
+
+27
+00:01:19,000 --> 00:01:22,000
+Như chúng ta đã biết, DevOps không phải là một thứ duy nhất,
+
+28
+00:01:22,000 --> 00:01:26,000
+nó không phải là một bộ công cụ duy nhất, và nó đã tồn tại trước Azure DevOps.
+
+29
+00:01:26,000 --> 00:01:28,000
+Trên thực tế, ở cuối slide này,
+
+30
+00:01:28,000 --> 00:01:29,000
+bạn có thể thấy một đề cập đến điều đó.
+
+31
+00:01:29,000 --> 00:01:31,000
+Nhưng chúng ta hãy bắt đầu từ trên cùng.
+
+32
+00:01:31,000 --> 00:01:33,000
+Và ở đây tôi đã liệt kê một số trong số hàng trăm,
+
+33
+00:01:33,000 --> 00:01:36,000
+nếu không muốn nói là hàng nghìn bây giờ,
+
+34
+00:01:36,000 --> 00:01:39,000
+các công cụ và sản phẩm có thể được tích hợp
+
+35
+00:01:39,000 --> 00:01:42,000
+với một bản triển khai Microsoft Azure DevOps.
+
+36
+00:01:42,000 --> 00:01:47,000
+Vì vậy, chúng bao gồm các công cụ như Slack, Trello, Campfire, GitHub.
+
+37
+00:01:47,000 --> 00:01:49,000
+Vì vậy, nếu bạn đang sử dụng bất kỳ công cụ nào trong số đó, và tất nhiên,
+
+38
+00:01:49,000 --> 00:01:52,000
+chúng ta đã thấy rằng bạn có thể đăng ký DevOps
+
+39
+00:01:52,000 --> 00:01:53,000
+với một tài khoản GitHub,
+
+40
+00:01:53,000 --> 00:01:57,000
+những thứ đó sẽ hoạt động với Microsoft Azure DevOps.
+
+41
+00:01:57,000 --> 00:02:00,000
+Bạn thậm chí có thể triển khai tại chỗ,
+
+42
+00:02:00,000 --> 00:02:01,000
+bạn có thể triển khai mã của mình tại chỗ,
+
+43
+00:02:01,000 --> 00:02:03,000
+và đó thực sự là sự khác biệt
+
+44
+00:02:03,000 --> 00:02:06,000
+giữa máy chủ và dịch vụ.
+
+45
+00:02:06,000 --> 00:02:09,000
+Nhưng trong khóa học này, chúng ta sẽ tập trung vào các dịch vụ.
+
+46
+00:02:09,000 --> 00:02:11,000
+Điều cuối cùng đáng đề cập nhanh chóng
+
+47
+00:02:11,000 --> 00:02:16,000
+là đây không phải là một sáng tạo hoàn toàn mới của Microsoft.
+
+48
+00:02:16,000 --> 00:02:20,000
+Trước khoảng mùa thu năm 2018,
+
+49
+00:02:20,000 --> 00:02:24,000
+nó được gọi là Visual Studio Team Services.
+
+50
+00:02:24,000 --> 00:02:26,000
+Vì vậy, nếu bạn thấy bất kỳ đề cập nào đến điều đó,
+
+51
+00:02:26,000 --> 00:02:29,000
+đó chỉ là một đề cập đến phiên bản trước đó
+
+52
+00:02:29,000 --> 00:02:33,000
+của Azure DevOps Services từ Microsoft.
+
+53
+00:02:33,000 --> 00:02:35,000
+Bây giờ, với điều đó, chúng ta hãy hoàn thành việc chuẩn bị
+
+54
+00:02:35,000 --> 00:02:37,000
+cho các phần còn lại của khóa học,
+
+55
+00:02:37,000 --> 00:02:39,000
+và chúng ta sẽ làm điều đó bằng cách tạo một dự án.
+
+56
+00:02:39,000 --> 00:02:43,000
+Và đây là lần đầu tiên bạn sẽ thấy các bảng
+
+57
+00:02:43,000 --> 00:02:46,000
+và các pipeline và các kho lưu trữ đó được tạo ra.
+
+58
+00:02:46,000 --> 00:02:48,000
+Như bạn có thể thấy, tôi đã mở lại Microsoft Edge
+
+59
+00:02:48,000 --> 00:02:50,000
+và tôi đã đăng nhập vào Azure DevOps
+
+60
+00:02:50,000 --> 00:02:55,000
+và tôi đang ở trang chủ của bản triển khai Azure DevOps của mình.
+
+61
+00:02:55,000 --> 00:02:57,000
+Vì vậy, tôi có tổ chức ở đây như Azure DevOps,
+
+62
+00:02:57,000 --> 00:03:01,000
+và tôi sẽ tạo một dự án để bắt đầu.
+
+63
+00:03:01,000 --> 00:03:02,000
+Vì vậy, điều này rất đơn giản.
+
+64
+00:03:02,000 --> 00:03:05,000
+Bạn chỉ cần đặt tên cho dự án, mô tả,
+
+65
+00:03:05,000 --> 00:03:08,000
+và sau đó bạn quyết định khả năng hiển thị của mình sẽ như thế nào.
+
+66
+00:03:08,000 --> 00:03:11,000
+Bạn có hai lựa chọn ở đây, công khai hoặc riêng tư.
+
+67
+00:03:11,000 --> 00:03:12,000
+Có một số tùy chọn nâng cao
+
+68
+00:03:12,000 --> 00:03:15,000
+mà chúng ta sẽ thảo luận khi tiếp tục.
+
+69
+00:03:15,000 --> 00:03:18,000
+Vì vậy, công khai, bất kỳ ai trên internet đều có thể xem dự án,
+
+70
+00:03:18,000 --> 00:03:21,000
+và sau đó, riêng tư chỉ những người bạn cấp quyền truy cập
+
+71
+00:03:21,000 --> 00:03:24,000
+mới có thể xem dự án này.
+
+72
+00:03:24,000 --> 00:03:27,000
+Bây giờ, trước khi chúng ta nhấp vào riêng tư và đặt tên cho dự án,
+
+73
+00:03:27,000 --> 00:03:30,000
+chỉ muốn đề cập đến từ viết tắt này, TFVC.
+
+74
+00:03:30,000 --> 00:03:33,000
+Nó đề cập đến Team Foundations Version Control.
+
+75
+00:03:33,000 --> 00:03:35,000
+Nó không phải là một từ viết tắt quan trọng.
+
+76
+00:03:35,000 --> 00:03:38,000
+Bạn có thể quen thuộc với nó, nhưng nó không quan trọng
+
+77
+00:03:38,000 --> 00:03:42,000
+ở giai đoạn học Azure DevOps này của chúng ta.
+
+78
+00:03:42,000 --> 00:03:43,000
+Lưu ý rằng nó không được hỗ trợ
+
+79
+00:03:43,000 --> 00:03:46,000
+với một dự án hiển thị công khai.
+
+80
+00:03:46,000 --> 00:03:49,000
+Và nếu bạn tạo một dự án hiển thị riêng tư,
+
+81
+00:03:49,000 --> 00:03:51,000
+bạn có thể chọn từ kiểm soát phiên bản,
+
+82
+00:03:51,000 --> 00:03:54,000
+Git hoặc Team Foundation Version Control.
+
+83
+00:03:54,000 --> 00:03:57,000
+Điều khác cần đề cập ở đây là quy trình công việc,
+
+84
+00:03:57,000 --> 00:04:02,000
+và danh sách thả xuống này cho chúng ta thấy Agile basic, CMMI và Scrum.
+
+85
+00:04:02,000 --> 00:04:04,000
+Một lần nữa, không quá quan trọng để biết ngay bây giờ.
+
+86
+00:04:04,000 --> 00:04:07,000
+Chúng ta sẽ tạo một dự án quy trình công việc cơ bản
+
+87
+00:04:07,000 --> 00:04:09,000
+và sau đó chúng ta sẽ định nghĩa những điều này
+
+88
+00:04:09,000 --> 00:04:11,000
+khi chúng ta nói nhiều hơn về Azure Boards.
+
+89
+00:04:11,000 --> 00:04:15,000
+Vì vậy, bây giờ, tất cả những gì bạn phải làm là đặt tên cho dự án,
+
+90
+00:04:15,000 --> 00:04:17,000
+một mô tả, nhấp vào riêng tư,
+
+91
+00:04:17,000 --> 00:04:19,000
+và sau đó tạo dự án của bạn.
+
+92
+00:04:19,000 --> 00:04:21,000
+Được rồi, vì vậy bạn có thể đặt tên giống như vậy nếu bạn muốn.
+
+93
+00:04:21,000 --> 00:04:23,000
+Tôi đã đặt tên dự án của mình là The MacGuffin.
+
+94
+00:04:23,000 --> 00:04:25,000
+Tôi đã cung cấp một mô tả ngắn gọn ở đây.
+
+95
+00:04:25,000 --> 00:04:27,000
+Bạn có thể nhận ra tài liệu tham khảo phim.
+
+96
+00:04:27,000 --> 00:04:30,000
+Nếu không, cứ tự nhiên tìm hiểu.
+
+97
+00:04:30,000 --> 00:04:32,000
+Nó liên quan đến Albert Hitchcock.
+
+98
+00:04:32,000 --> 00:04:34,000
+Và sau đó chúng ta sẽ tạo dự án.
+
+99
+00:04:34,000 --> 00:04:36,000
+Ngay sau khi bạn nhấp vào tạo dự án,
+
+100
+00:04:36,000 --> 00:04:38,000
+bạn sẽ được đưa đến trang chủ dự án của mình,
+
+101
+00:04:38,000 --> 00:04:41,000
+và bạn sẽ thấy một cái nhìn tổng quan,
+
+102
+00:04:41,000 --> 00:04:43,000
+thực sự nên hiển thị ở nút tóm tắt.
+
+103
+00:04:43,000 --> 00:04:46,000
+Và sau đó bên dưới đó, bạn sẽ thấy các dịch vụ
+
+104
+00:04:46,000 --> 00:04:47,000
+mà bạn có thể sử dụng,
+
+105
+00:04:47,000 --> 00:04:51,000
+và chúng ta sẽ làm việc với boards, repos, pipelines,
+
+106
+00:04:51,000 --> 00:04:54,000
+test plans, và sau đó là artifacts ở dưới đây.
+
+107
+00:04:54,000 --> 00:04:56,000
+Chúng ta sẽ bắt đầu trong phần tiếp theo
+
+108
+00:04:56,000 --> 00:05:00,000
+bằng cách tạo các work item của mình bằng Azure Boards.
+
+109
+00:05:00,000 --> 00:05:01,000
+Vậy là bạn đã làm rất tốt cho đến nay.
+
+110
+00:05:01,000 --> 00:05:04,000
+Chúc mừng bạn đã đi được đến đây.
+
+111
+00:05:04,000 --> 00:05:07,000
+Bây giờ bạn đã hiểu rõ về DevOps là gì,
+
+112
+00:05:07,000 --> 00:05:09,000
+và chúng ta đã tạo một dự án đầu tiên
+
+113
+00:05:09,000 --> 00:05:11,000
+bằng Microsoft Azure DevOps.

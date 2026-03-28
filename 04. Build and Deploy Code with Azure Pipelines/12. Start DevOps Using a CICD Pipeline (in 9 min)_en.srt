@@ -1,0 +1,740 @@
+1
+00:00:02,000 --> 00:00:07,000
+-: If you have a subscription to Azure and a DevOps account,
+
+2
+00:00:07,000 --> 00:00:10,000
+then you can create a continuous integration,
+
+3
+00:00:10,000 --> 00:00:14,000
+continuous deployment pipeline in about five minutes.
+
+4
+00:00:14,000 --> 00:00:18,000
+All you have to do is start at your Azure account
+
+5
+00:00:18,000 --> 00:00:20,000
+and go to the homepage of Azure.
+
+6
+00:00:20,000 --> 00:00:23,000
+So just go to portal.azure.com, log in,
+
+7
+00:00:23,000 --> 00:00:25,000
+and then you'll create a new resource.
+
+8
+00:00:25,000 --> 00:00:27,000
+When you create that new resource,
+
+9
+00:00:27,000 --> 00:00:30,000
+in the list of resources that you can create,
+
+10
+00:00:30,000 --> 00:00:32,000
+select DevOps from the list here,
+
+11
+00:00:32,000 --> 00:00:36,000
+and then you can create a DevOps project and get started.
+
+12
+00:00:36,000 --> 00:00:38,000
+And then if you want to, you can of course use this
+
+13
+00:00:38,000 --> 00:00:42,000
+as a learning environment or you can use this as a template
+
+14
+00:00:42,000 --> 00:00:44,000
+and then just replace the contents
+
+15
+00:00:44,000 --> 00:00:49,000
+of this DevOps project with your own code.
+
+16
+00:00:49,000 --> 00:00:51,000
+So in this case here, we are going to create
+
+17
+00:00:51,000 --> 00:00:54,000
+a very simple MVC application,
+
+18
+00:00:54,000 --> 00:00:57,000
+that stands for model-view-controller,
+
+19
+00:00:57,000 --> 00:01:00,000
+using .NET as our framework.
+
+20
+00:01:00,000 --> 00:01:02,000
+So to create that placeholder application,
+
+21
+00:01:02,000 --> 00:01:06,000
+I'm gonna start with .NET and then click on next.
+
+22
+00:01:06,000 --> 00:01:07,000
+And then from the application framework,
+
+23
+00:01:07,000 --> 00:01:11,000
+I'm gonna choose the middle one here, ASP.NET Core,
+
+24
+00:01:11,000 --> 00:01:14,000
+and then I will add the SQL database.
+
+25
+00:01:14,000 --> 00:01:17,000
+So if you're not exactly sure the implications
+
+26
+00:01:17,000 --> 00:01:20,000
+of all of these choices so far, that's okay.
+
+27
+00:01:20,000 --> 00:01:22,000
+The full discussion is beyond the scope of this lesson.
+
+28
+00:01:22,000 --> 00:01:25,000
+We just wanna get up and running as quickly as possible.
+
+29
+00:01:25,000 --> 00:01:27,000
+So I am gonna click on next.
+
+30
+00:01:27,000 --> 00:01:30,000
+And then for the Azure service to deploy the application,
+
+31
+00:01:30,000 --> 00:01:31,000
+a Windows web app.
+
+32
+00:01:31,000 --> 00:01:33,000
+I can deploy to a virtual machine,
+
+33
+00:01:33,000 --> 00:01:35,000
+but I wanna choose this one.
+
+34
+00:01:35,000 --> 00:01:37,000
+This is the most simple and straightforward.
+
+35
+00:01:37,000 --> 00:01:39,000
+With a virtual machine, I'll have to configure
+
+36
+00:01:39,000 --> 00:01:42,000
+the virtual machines operating system and take a lot
+
+37
+00:01:42,000 --> 00:01:47,000
+of unnecessary steps for just hosting a web application.
+
+38
+00:01:47,000 --> 00:01:50,000
+So I'll click on next, and then it's just a matter
+
+39
+00:01:50,000 --> 00:01:53,000
+of filling out some additional information,
+
+40
+00:01:53,000 --> 00:01:55,000
+such as the project name and the location.
+
+41
+00:01:55,000 --> 00:01:58,000
+So I recommend that you use a location
+
+42
+00:01:58,000 --> 00:02:01,000
+that is nearer to your geographic settings.
+
+43
+00:02:01,000 --> 00:02:03,000
+When you click on additional settings,
+
+44
+00:02:03,000 --> 00:02:06,000
+you'll be doing the same for your database.
+
+45
+00:02:06,000 --> 00:02:09,000
+So I'll take just a moment and give the project a name
+
+46
+00:02:09,000 --> 00:02:13,000
+and decide on the location for my resources.
+
+47
+00:02:13,000 --> 00:02:14,000
+So I'll come over here,
+
+48
+00:02:14,000 --> 00:02:17,000
+and I don't wanna create a new organization.
+
+49
+00:02:17,000 --> 00:02:20,000
+As I mentioned, you can go to dev.azure.com
+
+50
+00:02:20,000 --> 00:02:24,000
+in order to create your free Azure DevOps account.
+
+51
+00:02:24,000 --> 00:02:25,000
+I've already got one here.
+
+52
+00:02:25,000 --> 00:02:28,000
+So now I have filled out the resource group name
+
+53
+00:02:28,000 --> 00:02:30,000
+and the server name and the database name.
+
+54
+00:02:30,000 --> 00:02:34,000
+And notice that these are names that Microsoft is grabbing
+
+55
+00:02:34,000 --> 00:02:35,000
+from the project name
+
+56
+00:02:35,000 --> 00:02:39,000
+and just appending either an RG or a DB.
+
+57
+00:02:39,000 --> 00:02:43,000
+And I don't wanna create a new DevOps organization
+
+58
+00:02:43,000 --> 00:02:48,000
+in this instance here because you can go to dev.azure.com,
+
+59
+00:02:48,000 --> 00:02:51,000
+like I have, and create an organization.
+
+60
+00:02:51,000 --> 00:02:53,000
+You can decide to create a new one if you want to.
+
+61
+00:02:53,000 --> 00:02:57,000
+But here, I'm just gonna be creating a new DevOps project
+
+62
+00:02:57,000 --> 00:03:00,000
+with a new build and release pipeline.
+
+63
+00:03:00,000 --> 00:03:03,000
+So after I localize this a little more specific
+
+64
+00:03:03,000 --> 00:03:06,000
+to my location, I'm ready to click on OK here.
+
+65
+00:03:06,000 --> 00:03:09,000
+And I'm going to do the same thing in this location here.
+
+66
+00:03:09,000 --> 00:03:13,000
+Now, after clicking on done, the deployment will proceed.
+
+67
+00:03:13,000 --> 00:03:16,000
+You'll get this page after a minute or two,
+
+68
+00:03:16,000 --> 00:03:17,000
+and then you'll be able to go
+
+69
+00:03:17,000 --> 00:03:20,000
+to the resource that you have created.
+
+70
+00:03:20,000 --> 00:03:22,000
+Now, once you've spun up your DevOps project,
+
+71
+00:03:22,000 --> 00:03:27,000
+you will be able to see the CI/CD pipeline here, the code,
+
+72
+00:03:27,000 --> 00:03:32,000
+and the pipeline, the build pipeline on the left hand side,
+
+73
+00:03:32,000 --> 00:03:35,000
+and on the right hand side, it may not appear right away
+
+74
+00:03:35,000 --> 00:03:39,000
+because it will still be in the process of being spun up,
+
+75
+00:03:39,000 --> 00:03:41,000
+but you can visit the application endpoint
+
+76
+00:03:41,000 --> 00:03:43,000
+by cutting and pasting that into a browser
+
+77
+00:03:43,000 --> 00:03:46,000
+or copy, paste it into a browser or right click
+
+78
+00:03:46,000 --> 00:03:50,000
+and open it in a new tab or just click there.
+
+79
+00:03:50,000 --> 00:03:52,000
+And this is the website you should see.
+
+80
+00:03:52,000 --> 00:03:54,000
+Again, if you don't see that right away,
+
+81
+00:03:54,000 --> 00:03:55,000
+just give it some time.
+
+82
+00:03:55,000 --> 00:03:57,000
+Remember that Microsoft Azure Cloud
+
+83
+00:03:57,000 --> 00:04:02,000
+is deploying the resources that you've just spun up.
+
+84
+00:04:02,000 --> 00:04:04,000
+Now, take a note of the contents of this page
+
+85
+00:04:04,000 --> 00:04:06,000
+because we'll do a very simple code change,
+
+86
+00:04:06,000 --> 00:04:09,000
+and we'll change some of the content
+
+87
+00:04:09,000 --> 00:04:11,000
+that appears in these headings.
+
+88
+00:04:11,000 --> 00:04:15,000
+So navigate back to your sample DevOps project,
+
+89
+00:04:15,000 --> 00:04:18,000
+and these links towards the top of the page will take you
+
+90
+00:04:18,000 --> 00:04:22,000
+right in to the build pipelines or the repositories
+
+91
+00:04:22,000 --> 00:04:26,000
+that are stored in your Azure DevOps account.
+
+92
+00:04:26,000 --> 00:04:29,000
+So in this case here, here's the project
+
+93
+00:04:29,000 --> 00:04:32,000
+that was just spun up, sample like a boss,
+
+94
+00:04:32,000 --> 00:04:33,000
+and because I clicked on pipelines,
+
+95
+00:04:33,000 --> 00:04:36,000
+it takes me to the build pipeline.
+
+96
+00:04:36,000 --> 00:04:39,000
+And as I mentioned earlier, you can use this sample
+
+97
+00:04:39,000 --> 00:04:41,000
+just as a way to get comfortable
+
+98
+00:04:41,000 --> 00:04:45,000
+with what's going on or what kind of jobs or tasks
+
+99
+00:04:45,000 --> 00:04:49,000
+go into the creation of a build pipeline.
+
+100
+00:04:49,000 --> 00:04:51,000
+So you can kind of reverse engineer this
+
+101
+00:04:51,000 --> 00:04:54,000
+for your own code deployments.
+
+102
+00:04:54,000 --> 00:04:57,000
+So as you look at the tasks, you can also do this.
+
+103
+00:04:57,000 --> 00:04:59,000
+If I click on triggers, it is now looking
+
+104
+00:04:59,000 --> 00:05:02,000
+at the continuous integration trigger
+
+105
+00:05:02,000 --> 00:05:04,000
+for the build pipeline.
+
+106
+00:05:04,000 --> 00:05:07,000
+Notice that this isn't specific to a particular task,
+
+107
+00:05:07,000 --> 00:05:10,000
+and this is checked by default.
+
+108
+00:05:10,000 --> 00:05:13,000
+This is the continuous integration check box
+
+109
+00:05:13,000 --> 00:05:15,000
+that will kick off a build job
+
+110
+00:05:15,000 --> 00:05:19,000
+anytime there is a change to the master branch.
+
+111
+00:05:19,000 --> 00:05:21,000
+And these are the branch filters,
+
+112
+00:05:21,000 --> 00:05:23,000
+that, of course, you can edit if you need to.
+
+113
+00:05:23,000 --> 00:05:25,000
+So you can include or exclude,
+
+114
+00:05:25,000 --> 00:05:28,000
+but this is a very common configuration.
+
+115
+00:05:28,000 --> 00:05:29,000
+Anytime there's a change to the master,
+
+116
+00:05:29,000 --> 00:05:32,000
+it kicks off this build pipeline,
+
+117
+00:05:32,000 --> 00:05:37,000
+which will, of course, then run each of these tasks.
+
+118
+00:05:37,000 --> 00:05:40,000
+So the build pipeline is going to build our code,
+
+119
+00:05:40,000 --> 00:05:42,000
+resulting in an artifact.
+
+120
+00:05:42,000 --> 00:05:46,000
+The release pipeline is going to deploy our code.
+
+121
+00:05:46,000 --> 00:05:48,000
+So I'm gonna click on release now.
+
+122
+00:05:48,000 --> 00:05:50,000
+So this is the other thing that was created
+
+123
+00:05:50,000 --> 00:05:54,000
+when we set up that DevOps project in Azure.
+
+124
+00:05:54,000 --> 00:05:55,000
+And again, I'll just select
+
+125
+00:05:55,000 --> 00:05:58,000
+or make sure that the pipeline is selected,
+
+126
+00:05:58,000 --> 00:06:02,000
+the CD pipeline is selected, and click on edit.
+
+127
+00:06:02,000 --> 00:06:04,000
+And then from edit, I'm gonna look at,
+
+128
+00:06:04,000 --> 00:06:08,000
+the drop is the artifact that is going to be deployed.
+
+129
+00:06:08,000 --> 00:06:11,000
+These are the one job consisting of five tasks
+
+130
+00:06:11,000 --> 00:06:13,000
+I can investigate if I need to here.
+
+131
+00:06:13,000 --> 00:06:15,000
+But a particular note here
+
+132
+00:06:15,000 --> 00:06:18,000
+is I'm gonna click on that little lightning bolt,
+
+133
+00:06:18,000 --> 00:06:21,000
+and this is my continuous deployment trigger.
+
+134
+00:06:21,000 --> 00:06:24,000
+So this is enabled, it's enabled by default,
+
+135
+00:06:24,000 --> 00:06:27,000
+and what the trigger is saying is that it's going to create
+
+136
+00:06:27,000 --> 00:06:31,000
+a release every time a new build is available.
+
+137
+00:06:31,000 --> 00:06:33,000
+So let's just make that happen.
+
+138
+00:06:33,000 --> 00:06:35,000
+So to do that, I will close this
+
+139
+00:06:35,000 --> 00:06:38,000
+and go over to repos so I can look at my code.
+
+140
+00:06:38,000 --> 00:06:42,000
+So in repos, I'm going to click on files,
+
+141
+00:06:42,000 --> 00:06:45,000
+and there is the repo that stores the code
+
+142
+00:06:45,000 --> 00:06:48,000
+that's used to create this application.
+
+143
+00:06:48,000 --> 00:06:51,000
+So I'm gonna expand the application folder.
+
+144
+00:06:51,000 --> 00:06:56,000
+I'm now going to expand the ASP.NET Core, .NET Core folder,
+
+145
+00:06:57,000 --> 00:06:59,000
+and then I'm just going to find from here
+
+146
+00:06:59,000 --> 00:07:04,000
+in the pages directory just the index, CSHTML file.
+
+147
+00:07:06,000 --> 00:07:08,000
+So once I navigate to that,
+
+148
+00:07:08,000 --> 00:07:10,000
+I can just edit this in a web browser.
+
+149
+00:07:10,000 --> 00:07:14,000
+Of course, we can clone this to an IDE if we need to,
+
+150
+00:07:14,000 --> 00:07:17,000
+but now, I'm just gonna click on edit
+
+151
+00:07:17,000 --> 00:07:20,000
+and just make a very simple edit or two to this code.
+
+152
+00:07:20,000 --> 00:07:23,000
+So get started right away. Continuous delivery.
+
+153
+00:07:23,000 --> 00:07:27,000
+This is the part that I told you we would make a change to.
+
+154
+00:07:30,000 --> 00:07:31,000
+And now, I'll just type in something
+
+155
+00:07:31,000 --> 00:07:34,000
+like continuous delivery in a sample environment.
+
+156
+00:07:34,000 --> 00:07:36,000
+So I'll just make that edit to the code.
+
+157
+00:07:36,000 --> 00:07:38,000
+I'm going to commit my changes,
+
+158
+00:07:38,000 --> 00:07:40,000
+and if I want to, I can add a comment,
+
+159
+00:07:40,000 --> 00:07:42,000
+but it's going to be committed to the branch.
+
+160
+00:07:42,000 --> 00:07:44,000
+I'm gonna click on commit,
+
+161
+00:07:44,000 --> 00:07:46,000
+and this is going to be the trigger
+
+162
+00:07:46,000 --> 00:07:51,000
+that is going to create a new build and then a new release.
+
+163
+00:07:51,000 --> 00:07:54,000
+I can verify that this is happening now
+
+164
+00:07:54,000 --> 00:07:57,000
+without any further intervention for me
+
+165
+00:07:57,000 --> 00:07:59,000
+by visiting pipelines builds.
+
+166
+00:07:59,000 --> 00:08:03,000
+And now, this is the updated index commit
+
+167
+00:08:03,000 --> 00:08:05,000
+that has just kicked off this build.
+
+168
+00:08:05,000 --> 00:08:09,000
+So you can see that the build is progressing right now.
+
+169
+00:08:09,000 --> 00:08:13,000
+When it is done, it is going to trigger a new release.
+
+170
+00:08:13,000 --> 00:08:14,000
+Okay, so there you have it.
+
+171
+00:08:14,000 --> 00:08:18,000
+After the build kicks off, the release will release
+
+172
+00:08:18,000 --> 00:08:22,000
+a new version of the app into your environment.
+
+173
+00:08:22,000 --> 00:08:25,000
+And when you're done, you'll have a new homepage,
+
+174
+00:08:25,000 --> 00:08:27,000
+new web app that looks like this.
+
+175
+00:08:27,000 --> 00:08:29,000
+And there is the new heading
+
+176
+00:08:29,000 --> 00:08:32,000
+that we've just added to our code.
+
+177
+00:08:32,000 --> 00:08:36,000
+So as you have just seen, in about five minutes,
+
+178
+00:08:36,000 --> 00:08:41,000
+you can create and deploy a sample .NET application
+
+179
+00:08:42,000 --> 00:08:45,000
+using Azure DevOps, as long as you have an account,
+
+180
+00:08:45,000 --> 00:08:48,000
+and you can deploy all the infrastructure
+
+181
+00:08:48,000 --> 00:08:50,000
+needed to support that application,
+
+182
+00:08:50,000 --> 00:08:53,000
+as long as you have a Microsoft Azure account.
+
+183
+00:08:53,000 --> 00:08:57,000
+And you can, of course, use this very same procedure
+
+184
+00:08:57,000 --> 00:08:59,000
+to reverse engineer and create something
+
+185
+00:08:59,000 --> 00:09:04,000
+that fits your own application deployment scenarios.
+

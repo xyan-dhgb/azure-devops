@@ -1,0 +1,472 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: So as we get started,
+
+2
+00:00:04,000 --> 00:00:06,000
+let's spend a moment identifying some
+
+3
+00:00:06,000 --> 00:00:08,000
+of the tests that you may encounter
+
+4
+00:00:08,000 --> 00:00:12,000
+as you create your test plans in Azure DevOps.
+
+5
+00:00:12,000 --> 00:00:15,000
+And I'll point out six types of tests
+
+6
+00:00:15,000 --> 00:00:18,000
+that you may encounter and/or configure.
+
+7
+00:00:18,000 --> 00:00:21,000
+But this is not a subject that you need to memorize,
+
+8
+00:00:21,000 --> 00:00:22,000
+especially if you're new.
+
+9
+00:00:22,000 --> 00:00:23,000
+If you're familiar with development,
+
+10
+00:00:23,000 --> 00:00:26,000
+then you may be familiar with many of these types of tests.
+
+11
+00:00:26,000 --> 00:00:27,000
+If not, again, don't worry about,
+
+12
+00:00:27,000 --> 00:00:29,000
+don't try to memorize this list.
+
+13
+00:00:29,000 --> 00:00:32,000
+I'm gonna leave a reference guide for you attached
+
+14
+00:00:32,000 --> 00:00:35,000
+to this lesson so that you can have that information
+
+15
+00:00:35,000 --> 00:00:38,000
+at your fingertips when the time comes for that.
+
+16
+00:00:38,000 --> 00:00:42,000
+So the first one I want to describe is a unit test.
+
+17
+00:00:42,000 --> 00:00:46,000
+And this is a type of test that's written by a developer.
+
+18
+00:00:46,000 --> 00:00:48,000
+And this can sometimes be written
+
+19
+00:00:48,000 --> 00:00:51,000
+at the time that they are creating the code.
+
+20
+00:00:51,000 --> 00:00:52,000
+So this is a kind of test
+
+21
+00:00:52,000 --> 00:00:55,000
+that just verifies a single requirement
+
+22
+00:00:55,000 --> 00:01:00,000
+and usually just takes a few milliseconds to verify.
+
+23
+00:01:00,000 --> 00:01:02,000
+So these kinds of tests in general
+
+24
+00:01:02,000 --> 00:01:04,000
+are very inexpensive to automate,
+
+25
+00:01:04,000 --> 00:01:09,000
+and can be run quickly by a continuous integration server
+
+26
+00:01:09,000 --> 00:01:11,000
+or service like Azure DevOps.
+
+27
+00:01:11,000 --> 00:01:13,000
+So you'll see in just a moment that these should serve
+
+28
+00:01:13,000 --> 00:01:16,000
+as the foundation of a testing pyramid.
+
+29
+00:01:16,000 --> 00:01:19,000
+Second one I wanna identify is an integration test.
+
+30
+00:01:19,000 --> 00:01:22,000
+And an integration test makes sure that different services
+
+31
+00:01:22,000 --> 00:01:26,000
+or modules in an application work well together.
+
+32
+00:01:26,000 --> 00:01:28,000
+So an integration test might include something
+
+33
+00:01:28,000 --> 00:01:31,000
+of whether a service is able to retrieve data
+
+34
+00:01:31,000 --> 00:01:32,000
+from a database.
+
+35
+00:01:32,000 --> 00:01:36,000
+So these are a little more involved to create and run.
+
+36
+00:01:36,000 --> 00:01:39,000
+They require multiple parts of the application
+
+37
+00:01:39,000 --> 00:01:42,000
+to be up and running at the time that the test is performed.
+
+38
+00:01:42,000 --> 00:01:45,000
+An API test is another type of test you may encounter,
+
+39
+00:01:45,000 --> 00:01:47,000
+and this is something that is written
+
+40
+00:01:47,000 --> 00:01:50,000
+to test a fully functioning application,
+
+41
+00:01:50,000 --> 00:01:53,000
+where you're testing the endpoint of an application.
+
+42
+00:01:53,000 --> 00:01:57,000
+So this is most typically a full use test case,
+
+43
+00:01:57,000 --> 00:02:00,000
+where again, you are writing a test
+
+44
+00:02:00,000 --> 00:02:04,000
+that will hit a URL of an API endpoint.
+
+45
+00:02:04,000 --> 00:02:07,000
+An automated UI test is sometimes referred to
+
+46
+00:02:07,000 --> 00:02:12,000
+as an end to end test, and this replicates user behavior
+
+47
+00:02:12,000 --> 00:02:15,000
+with an application in a complete environment.
+
+48
+00:02:15,000 --> 00:02:18,000
+So an automated UI test
+
+49
+00:02:18,000 --> 00:02:20,000
+is just what the name indicates here,
+
+50
+00:02:20,000 --> 00:02:24,000
+where it automates, it scripts the interaction
+
+51
+00:02:24,000 --> 00:02:26,000
+of an end user with the application.
+
+52
+00:02:26,000 --> 00:02:30,000
+So it tries to replicate a typical user workflow,
+
+53
+00:02:30,000 --> 00:02:32,000
+and it might test something like a behavior,
+
+54
+00:02:32,000 --> 00:02:36,000
+like a user being able to log in to a website
+
+55
+00:02:36,000 --> 00:02:38,000
+or making sure that a payment completes,
+
+56
+00:02:38,000 --> 00:02:41,000
+or that an email notification goes out, something like that.
+
+57
+00:02:41,000 --> 00:02:43,000
+But again, it's all automated.
+
+58
+00:02:43,000 --> 00:02:44,000
+Manual tests are just that.
+
+59
+00:02:44,000 --> 00:02:46,000
+They are manually written tests,
+
+60
+00:02:46,000 --> 00:02:49,000
+and these of the lists that you've seen so far,
+
+61
+00:02:49,000 --> 00:02:53,000
+these are the things that take the longest to create,
+
+62
+00:02:53,000 --> 00:02:56,000
+and typically take the longest to run the actual test.
+
+63
+00:02:56,000 --> 00:02:59,000
+So among other things, manual tests can sometimes
+
+64
+00:02:59,000 --> 00:03:02,000
+be used to replicate other user behaviors
+
+65
+00:03:02,000 --> 00:03:06,000
+and also measure performance of a system.
+
+66
+00:03:06,000 --> 00:03:09,000
+So it is testing whether or not certain goals
+
+67
+00:03:09,000 --> 00:03:12,000
+of the application are met.
+
+68
+00:03:12,000 --> 00:03:14,000
+The last kind of test that I wanna mention here
+
+69
+00:03:14,000 --> 00:03:18,000
+is something that can be referred to as a performance test.
+
+70
+00:03:18,000 --> 00:03:22,000
+This is another type of test that explores the function
+
+71
+00:03:22,000 --> 00:03:26,000
+of an entire system and usually tries to stress a system.
+
+72
+00:03:26,000 --> 00:03:28,000
+So you can sometimes use performance tests
+
+73
+00:03:28,000 --> 00:03:31,000
+to see if a solution will scale,
+
+74
+00:03:31,000 --> 00:03:35,000
+to see if it is reliable, if it will crash
+
+75
+00:03:35,000 --> 00:03:37,000
+under a given workload.
+
+76
+00:03:37,000 --> 00:03:39,000
+So if you are developing an app that,
+
+77
+00:03:39,000 --> 00:03:43,000
+or a website that is expected to run a one day deal,
+
+78
+00:03:43,000 --> 00:03:45,000
+or something that's close to shopping season,
+
+79
+00:03:45,000 --> 00:03:48,000
+you can think of Amazon with around Christmas time,
+
+80
+00:03:48,000 --> 00:03:51,000
+or on Black Friday, you're testing the performance
+
+81
+00:03:51,000 --> 00:03:55,000
+of that system to see if it could handle heavy workloads.
+
+82
+00:03:55,000 --> 00:03:56,000
+So that's just one example
+
+83
+00:03:56,000 --> 00:03:59,000
+of what a performance test might do.
+
+84
+00:03:59,000 --> 00:04:00,000
+So as I mentioned,
+
+85
+00:04:00,000 --> 00:04:04,000
+this is a topic that almost could be a separate course
+
+86
+00:04:04,000 --> 00:04:06,000
+in terms of doing testing of software,
+
+87
+00:04:06,000 --> 00:04:10,000
+and that's why I've left a quick reference attached
+
+88
+00:04:10,000 --> 00:04:10,000
+to this lesson.
+
+89
+00:04:10,000 --> 00:04:12,000
+But before we go,
+
+90
+00:04:12,000 --> 00:04:16,000
+I want to also mention something known as a testing pyramid.
+
+91
+00:04:16,000 --> 00:04:19,000
+So as you develop your testing plans
+
+92
+00:04:19,000 --> 00:04:21,000
+from within a DevOps workflow,
+
+93
+00:04:21,000 --> 00:04:24,000
+your manual types of tests should be
+
+94
+00:04:24,000 --> 00:04:28,000
+the least frequently used types of tests
+
+95
+00:04:28,000 --> 00:04:31,000
+because they're going to involve a significant overhead
+
+96
+00:04:31,000 --> 00:04:33,000
+to create and run those tests.
+
+97
+00:04:33,000 --> 00:04:36,000
+The next rung down on this typical testing pyramid
+
+98
+00:04:36,000 --> 00:04:38,000
+would be an automated UI test.
+
+99
+00:04:38,000 --> 00:04:41,000
+So these are used more frequently than a manual test.
+
+100
+00:04:41,000 --> 00:04:45,000
+Underneath those would be an integration type of a test.
+
+101
+00:04:45,000 --> 00:04:47,000
+And then the lower level, the most frequently used,
+
+102
+00:04:47,000 --> 00:04:51,000
+the easiest to configure and run and integrate
+
+103
+00:04:51,000 --> 00:04:55,000
+within a DevOps workflow, would be a unit test.
+
+104
+00:04:55,000 --> 00:04:57,000
+So these are some of the concepts
+
+105
+00:04:57,000 --> 00:05:00,000
+that go into any kind of testing plan.
+
+106
+00:05:00,000 --> 00:05:03,000
+And of course we will deploy our test plans
+
+107
+00:05:03,000 --> 00:05:06,000
+in Azure DevOps using the test plan's node.
+
+108
+00:05:06,000 --> 00:05:08,000
+But this pyramid just gives you
+
+109
+00:05:08,000 --> 00:05:13,000
+a fairly good conceptual understanding of the use of tests,
+
+110
+00:05:13,000 --> 00:05:15,000
+not only to make sure that the code
+
+111
+00:05:15,000 --> 00:05:18,000
+that we write is correct, that it works,
+
+112
+00:05:18,000 --> 00:05:21,000
+but also that it works under particular circumstances,
+
+113
+00:05:21,000 --> 00:05:24,000
+when we inject bad data into the system,
+
+114
+00:05:24,000 --> 00:05:29,000
+or when we subject an application to a very heavy workload.
+
+115
+00:05:30,000 --> 00:05:34,000
+Finally, just remember that these tests, they are code.
+
+116
+00:05:34,000 --> 00:05:38,000
+They are a part of the entire DevOps workflow,
+
+117
+00:05:38,000 --> 00:05:41,000
+and therefore are an important component
+
+118
+00:05:41,000 --> 00:05:43,000
+of getting your code into production.
+

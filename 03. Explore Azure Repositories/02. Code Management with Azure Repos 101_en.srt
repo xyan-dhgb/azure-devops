@@ -1,0 +1,336 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: In this section of DevOps Fundamentals
+
+2
+00:00:04,000 --> 00:00:07,000
+we are going to take a look at Azure Repos.
+
+3
+00:00:07,000 --> 00:00:08,000
+So let's first
+
+4
+00:00:08,000 --> 00:00:11,000
+start with the flashcard word association
+
+5
+00:00:11,000 --> 00:00:13,000
+that I want you to have about
+
+6
+00:00:13,000 --> 00:00:14,000
+an Azure repo.
+
+7
+00:00:14,000 --> 00:00:17,000
+And that is, it is a place to store code
+
+8
+00:00:17,000 --> 00:00:19,000
+so that people and teams
+
+9
+00:00:19,000 --> 00:00:22,000
+can collaborate on that code.
+
+10
+00:00:22,000 --> 00:00:24,000
+So if you look at Microsoft's website
+
+11
+00:00:24,000 --> 00:00:26,000
+that advertises Azure DevOps,
+
+12
+00:00:26,000 --> 00:00:29,000
+you see that repos are defined
+
+13
+00:00:29,000 --> 00:00:31,000
+as a place to get unlimited cloud based
+
+14
+00:00:31,000 --> 00:00:34,000
+private Git repos and collaborate
+
+15
+00:00:34,000 --> 00:00:36,000
+to build better code with pull requests
+
+16
+00:00:36,000 --> 00:00:38,000
+and advanced file management.
+
+17
+00:00:38,000 --> 00:00:40,000
+So let's unpack this little bit
+
+18
+00:00:40,000 --> 00:00:41,000
+because that's a little bit
+
+19
+00:00:41,000 --> 00:00:43,000
+of a nebulous definition,
+
+20
+00:00:43,000 --> 00:00:45,000
+but you can only define so much
+
+21
+00:00:45,000 --> 00:00:48,000
+in three lines here on a third of a page.
+
+22
+00:00:48,000 --> 00:00:50,000
+So what I want you to understand is that
+
+23
+00:00:50,000 --> 00:00:54,000
+and Azure repo offers version control for your code.
+
+24
+00:00:54,000 --> 00:00:57,000
+A set of tools that you can use to manage your code.
+
+25
+00:00:57,000 --> 00:00:59,000
+What significance about this is
+
+26
+00:00:59,000 --> 00:01:01,000
+that version control systems is
+
+27
+00:01:01,000 --> 00:01:03,000
+that they are pieces of software that help you
+
+28
+00:01:03,000 --> 00:01:07,000
+track changes you make to code over time.
+
+29
+00:01:07,000 --> 00:01:08,000
+So as you make edits,
+
+30
+00:01:08,000 --> 00:01:10,000
+you tell the version control system
+
+31
+00:01:10,000 --> 00:01:12,000
+to take a snapshot of your files
+
+32
+00:01:12,000 --> 00:01:15,000
+and then this is saved permanently
+
+33
+00:01:15,000 --> 00:01:17,000
+so that you can recall it
+
+34
+00:01:17,000 --> 00:01:18,000
+later as you need it.
+
+35
+00:01:18,000 --> 00:01:20,000
+So you use a version control system
+
+36
+00:01:20,000 --> 00:01:21,000
+to save your work
+
+37
+00:01:21,000 --> 00:01:24,000
+and coordinate code changes
+
+38
+00:01:24,000 --> 00:01:25,000
+across your team.
+
+39
+00:01:25,000 --> 00:01:27,000
+So conceptually this is very similar
+
+40
+00:01:27,000 --> 00:01:30,000
+to taking an Excel spreadsheet
+
+41
+00:01:30,000 --> 00:01:32,000
+and storing it in something like SharePoint.
+
+42
+00:01:32,000 --> 00:01:35,000
+And then multiple people can access it
+
+43
+00:01:35,000 --> 00:01:37,000
+and then they can make changes.
+
+44
+00:01:37,000 --> 00:01:38,000
+But you can roll back those changes.
+
+45
+00:01:38,000 --> 00:01:41,000
+So if you work with something like that
+
+46
+00:01:41,000 --> 00:01:42,000
+you probably have a pretty good understanding
+
+47
+00:01:42,000 --> 00:01:45,000
+of what a repo is all about.
+
+48
+00:01:45,000 --> 00:01:48,000
+And even if you're a single developer
+
+49
+00:01:48,000 --> 00:01:50,000
+the version control is very beneficial.
+
+50
+00:01:50,000 --> 00:01:51,000
+It helps you stay organized.
+
+51
+00:01:51,000 --> 00:01:54,000
+It keeps a history of your development
+
+52
+00:01:54,000 --> 00:01:55,000
+so that you can review those changes
+
+53
+00:01:55,000 --> 00:01:59,000
+and again, roll back to any version of your code
+
+54
+00:01:59,000 --> 00:02:01,000
+that you've built previously.
+
+55
+00:02:01,000 --> 00:02:03,000
+So Azure offers two different types
+
+56
+00:02:03,000 --> 00:02:06,000
+of version control tools.
+
+57
+00:02:06,000 --> 00:02:08,000
+It offers Git in its repos
+
+58
+00:02:08,000 --> 00:02:11,000
+and it offers something called TFVC
+
+59
+00:02:11,000 --> 00:02:14,000
+which stands for Team Foundation Version Control
+
+60
+00:02:14,000 --> 00:02:16,000
+as you can see on the screen.
+
+61
+00:02:16,000 --> 00:02:18,000
+This is a centralized version control.
+
+62
+00:02:18,000 --> 00:02:21,000
+Git is distributed.
+
+63
+00:02:21,000 --> 00:02:24,000
+So of the two types of version control systems,
+
+64
+00:02:24,000 --> 00:02:27,000
+the one you should probably be most familiar with is Git.
+
+65
+00:02:27,000 --> 00:02:30,000
+It's the most commonly used version control system today.
+
+66
+00:02:30,000 --> 00:02:33,000
+It's quickly becoming the standard.
+
+67
+00:02:33,000 --> 00:02:36,000
+It offers a distributed version control system
+
+68
+00:02:36,000 --> 00:02:39,000
+as I just mentioned, so that you have a local copy of
+
+69
+00:02:39,000 --> 00:02:43,000
+your code that contains a complete version control history.
+
+70
+00:02:43,000 --> 00:02:45,000
+It's a complete version control repository.
+
+71
+00:02:45,000 --> 00:02:49,000
+So with a local copy of a repository,
+
+72
+00:02:49,000 --> 00:02:51,000
+it makes it easy to work offline
+
+73
+00:02:51,000 --> 00:02:53,000
+or even remotely.
+
+74
+00:02:53,000 --> 00:02:54,000
+With this local copy,
+
+75
+00:02:54,000 --> 00:02:57,000
+you can then commit your work locally on your computer
+
+76
+00:02:57,000 --> 00:02:59,000
+and then sync your copy
+
+77
+00:02:59,000 --> 00:03:00,000
+of the repository
+
+78
+00:03:00,000 --> 00:03:03,000
+with the copy that lives on the server.
+
+79
+00:03:03,000 --> 00:03:06,000
+So that's your introduction to Azure Repos.
+
+80
+00:03:06,000 --> 00:03:09,000
+And as we have been talking quite a bit
+
+81
+00:03:09,000 --> 00:03:12,000
+about Git in this introductory lesson,
+
+82
+00:03:12,000 --> 00:03:14,000
+I wanna take that one step further
+
+83
+00:03:14,000 --> 00:03:16,000
+and talk about Git
+
+84
+00:03:16,000 --> 00:03:20,000
+and how it relates to GitHub in the following lesson.
+

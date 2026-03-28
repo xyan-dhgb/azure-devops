@@ -1,0 +1,327 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Vậy giờ chúng ta đã thực hiện một số thao tác bấm nút
+
+2
+00:00:04,000 --> 00:00:06,000
+và thiết lập môi trường của mình,
+
+3
+00:00:06,000 --> 00:00:10,000
+hãy cùng đi vào một số vấn đề mang tính khái niệm hơn trong bài học này
+
+4
+00:00:10,000 --> 00:00:14,000
+và trả lời câu hỏi cơ bản này, DevOps thực sự là gì?
+
+5
+00:00:14,000 --> 00:00:17,000
+DevOps, như tôi đã đề cập ngay từ đầu,
+
+6
+00:00:17,000 --> 00:00:20,000
+giống một framework hơn là bất cứ thứ gì khác.
+
+7
+00:00:20,000 --> 00:00:23,000
+Nó cũng bao gồm một bộ thuật ngữ chuẩn hóa
+
+8
+00:00:23,000 --> 00:00:26,000
+và một bộ quy trình thực hành chuẩn hóa.
+
+9
+00:00:26,000 --> 00:00:28,000
+Framework đó, bộ thuật ngữ đó,
+
+10
+00:00:28,000 --> 00:00:32,000
+các quy trình thực hành đó được thiết kế để giảm thời gian
+
+11
+00:00:32,000 --> 00:00:34,000
+giữa việc cam kết một thay đổi phần mềm
+
+12
+00:00:34,000 --> 00:00:36,000
+và thời điểm thay đổi đó được đưa vào
+
+13
+00:00:36,000 --> 00:00:37,000
+môi trường sản xuất,
+
+14
+00:00:37,000 --> 00:00:41,000
+đồng thời đảm bảo chất lượng cao.
+
+15
+00:00:41,000 --> 00:00:44,000
+Đó là ý nghĩa của DevOps.
+
+16
+00:00:44,000 --> 00:00:47,000
+Bây giờ chúng ta hãy trả lời, hãy định nghĩa rõ hơn DevOps là gì
+
+17
+00:00:47,000 --> 00:00:49,000
+bằng cách định nghĩa nó không phải là gì.
+
+18
+00:00:49,000 --> 00:00:53,000
+Và để làm điều đó, chúng ta hãy xem một quy trình làm việc điển hình
+
+19
+00:00:53,000 --> 00:00:55,000
+để đưa mã vào sản xuất
+
+20
+00:00:55,000 --> 00:01:00,000
+trước khi có framework DevOps.
+
+21
+00:01:00,000 --> 00:01:03,000
+Vì vậy, trong những gì đi trước DevOps,
+
+22
+00:01:03,000 --> 00:01:06,000
+các nhà phát triển thường tạo mã
+
+23
+00:01:06,000 --> 00:01:10,000
+và sau đó đưa mã đó vào một thứ gọi là kiểm soát nguồn (source control).
+
+24
+00:01:10,000 --> 00:01:12,000
+Bộ phận QA,
+
+25
+00:01:12,000 --> 00:01:16,000
+những người QA sẽ kiểm tra mã nguồn mới đó.
+
+26
+00:01:16,000 --> 00:01:19,000
+Họ sẽ ghi lại các lỗi và sau đó họ sẽ gửi các lỗi đó
+
+27
+00:01:19,000 --> 00:01:20,000
+trở lại cho nhóm phát triển.
+
+28
+00:01:20,000 --> 00:01:23,000
+Và sau đó bạn lặp lại quy trình này
+
+29
+00:01:23,000 --> 00:01:28,000
+cho đến khi mã đó được đưa vào hàng đợi vận hành (operations queue).
+
+30
+00:01:28,000 --> 00:01:32,000
+Bây giờ, bộ phận vận hành sẽ phát hành mã đó vào sản xuất,
+
+31
+00:01:32,000 --> 00:01:34,000
+và nếu gặp sự cố,
+
+32
+00:01:34,000 --> 00:01:37,000
+thì chúng ta sẽ hoàn tác mã đã đẩy đó, mã mới đẩy đó,
+
+33
+00:01:37,000 --> 00:01:39,000
+và mã sẽ được gửi lại cho nhóm phát triển
+
+34
+00:01:39,000 --> 00:01:43,000
+để cải tiến và sửa lỗi, v.v.
+
+35
+00:01:43,000 --> 00:01:48,000
+Vì vậy, vấn đề cốt lõi là trước DevOps,
+
+36
+00:01:48,000 --> 00:01:53,000
+phát triển và vận hành là hai thứ riêng biệt.
+
+37
+00:01:53,000 --> 00:01:55,000
+Đó là những gì không phải là DevOps.
+
+38
+00:01:55,000 --> 00:01:59,000
+Vậy bây giờ chúng ta hãy định nghĩa lại DevOps là gì.
+
+39
+00:01:59,000 --> 00:02:04,000
+Với DevOps, như tên gọi ám chỉ, hai bộ phận riêng biệt này trở thành một.
+
+40
+00:02:04,000 --> 00:02:07,000
+Phát triển và vận hành được kết hợp
+
+41
+00:02:07,000 --> 00:02:11,000
+thành một thực thể có thể triển khai liên tục (continuous deployment)
+
+42
+00:02:11,000 --> 00:02:13,000
+và cải tiến liên tục (continuous improving) phần mềm.
+
+43
+00:02:13,000 --> 00:02:16,000
+Vì vậy, lợi ích của các tổ chức DevOps là
+
+44
+00:02:16,000 --> 00:02:18,000
+thời gian đưa mã và tính năng sản phẩm ra thị trường
+
+45
+00:02:18,000 --> 00:02:22,000
+được rút ngắn.
+
+46
+00:02:22,000 --> 00:02:25,000
+Chất lượng của mã đó được cải thiện
+
+47
+00:02:25,000 --> 00:02:28,000
+vì nhiều vấn đề được phát hiện sớm
+
+48
+00:02:28,000 --> 00:02:30,000
+trong quy trình phát triển.
+
+49
+00:02:30,000 --> 00:02:32,000
+Và sau đó, kết quả của hai điều đó,
+
+50
+00:02:32,000 --> 00:02:33,000
+bạn có một văn hóa làm việc tốt hơn.
+
+51
+00:02:33,000 --> 00:02:36,000
+Bạn có ít xung đột giữa các phòng ban,
+
+52
+00:02:36,000 --> 00:02:39,000
+bạn ít bị kiệt sức hơn, bạn không liên tục dập lửa,
+
+53
+00:02:39,000 --> 00:02:41,000
+và bạn có cơ hội tốt hơn nhiều
+
+54
+00:02:41,000 --> 00:02:44,000
+để hình thành một môi trường hợp tác
+
+55
+00:02:44,000 --> 00:02:46,000
+thay vì một văn hóa đổ lỗi.
+
+56
+00:02:46,000 --> 00:02:50,000
+Vì vậy, nói tóm lại, DevOps là một bộ các quy trình thực hành.
+
+57
+00:02:50,000 --> 00:02:52,000
+Nó không phải là một thứ cụ thể.
+
+58
+00:02:52,000 --> 00:02:54,000
+Có rất nhiều công cụ có thể được sử dụng
+
+59
+00:02:54,000 --> 00:02:57,000
+để triển khai DevOps thành công,
+
+60
+00:02:57,000 --> 00:02:58,000
+và chúng ta sẽ xem xét
+
+61
+00:02:58,000 --> 00:03:01,000
+một bộ công cụ đó trong môi trường Azure.
+
+62
+00:03:01,000 --> 00:03:03,000
+Nhưng như biểu đồ chỉ ra ở đây,
+
+63
+00:03:03,000 --> 00:03:06,000
+đó là một bộ tính năng tích hợp liên tục
+
+64
+00:03:06,000 --> 00:03:09,000
+giúp các tổ chức lập kế hoạch, làm việc, hợp tác
+
+65
+00:03:09,000 --> 00:03:14,000
+trong việc phát triển mã, sau đó xây dựng và triển khai ứng dụng.
+
+66
+00:03:14,000 --> 00:03:17,000
+Vì vậy, trong môi trường Azure ở đây,
+
+67
+00:03:17,000 --> 00:03:22,000
+chúng ta sẽ gặp một bộ công cụ cụ thể
+
+68
+00:03:22,000 --> 00:03:26,000
+đại diện cho một cách để tạo ra một tổ chức DevOps.
+
+69
+00:03:26,000 --> 00:03:31,000
+Và các công cụ đó là Azure Boards, Repos, Pipelines,
+
+70
+00:03:31,000 --> 00:03:33,000
+Test Plans và Artifacts.
+
+71
+00:03:33,000 --> 00:03:35,000
+Và thực sự, điều này đặt ra dàn ý
+
+72
+00:03:35,000 --> 00:03:38,000
+cho phần còn lại của khóa học và những gì chúng ta sẽ làm.
+
+73
+00:03:38,000 --> 00:03:40,000
+Chúng ta sẽ sử dụng một bảng (board) để lập kế hoạch.
+
+74
+00:03:40,000 --> 00:03:41,000
+Chúng ta sẽ sử dụng một kho lưu trữ (repo).
+
+75
+00:03:41,000 --> 00:03:44,000
+Chúng ta sẽ sử dụng tất cả các công cụ Azure này
+
+76
+00:03:44,000 --> 00:03:47,000
+để thực hiện lời hứa của DevOps.
+
+77
+00:03:47,000 --> 00:03:49,000
+Bây giờ, khi tôi kết thúc, tôi sẽ đề cập
+
+78
+00:03:49,000 --> 00:03:52,000
+rằng bài học này đã thiết lập một khuôn khổ khái niệm
+
+79
+00:03:52,000 --> 00:03:55,000
+về DevOps là gì và những lợi ích mà nó mang lại
+
+80
+00:03:55,000 --> 00:03:58,000
+cho những tổ chức sử dụng DevOps.
+
+81
+00:03:58,000 --> 00:04:01,000
+Về cách DevOps có thể tác động đến bạn,
+
+82
+00:04:01,000 --> 00:04:03,000
+tôi sẽ đề cập đến điều đó trong bài học tiếp theo.

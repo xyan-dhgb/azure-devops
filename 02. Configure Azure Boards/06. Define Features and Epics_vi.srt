@@ -1,0 +1,443 @@
+1
+00:00:00,000 --> 00:00:02,000
+(đồ họa lướt nhanh)
+
+2
+00:00:02,000 --> 00:00:05,000
+: Như chúng ta đã đề cập trước đó, một trong những đặc điểm
+
+3
+00:00:05,000 --> 00:00:07,000
+thiết kế chính của Azure DevOps,
+
+4
+00:00:07,000 --> 00:00:10,000
+bộ công cụ, là nó tích hợp
+
+5
+00:00:10,000 --> 00:00:13,000
+vào các quy trình phát triển phần mềm hiện đại.
+
+6
+00:00:13,000 --> 00:00:16,000
+Và có lẽ quy trình nổi tiếng nhất, mặc dù một lần nữa,
+
+7
+00:00:16,000 --> 00:00:20,000
+nó giống một triết lý hơn là một quy trình, là Agile.
+
+8
+00:00:20,000 --> 00:00:21,000
+Vì vậy, khi nói đến Agile,
+
+9
+00:00:21,000 --> 00:00:25,000
+chúng ta đã thảo luận về tầm quan trọng của user story,
+
+10
+00:00:25,000 --> 00:00:28,000
+và chúng ta đã xem nhanh cách bạn có thể tạo một story,
+
+11
+00:00:28,000 --> 00:00:31,000
+và cách bạn có thể tạo một story bằng hầu hết
+
+12
+00:00:31,000 --> 00:00:35,000
+các quy trình làm việc có sẵn trong DevOps.
+
+13
+00:00:35,000 --> 00:00:36,000
+Và vì vậy, đối với ví dụ này,
+
+14
+00:00:36,000 --> 00:00:41,000
+tôi đã tạo một dự án mới, dự án epics giàu tính năng.
+
+15
+00:00:42,000 --> 00:00:45,000
+Và mục tiêu của dự án này chỉ là xem nhanh
+
+16
+00:00:45,000 --> 00:00:48,000
+quy trình làm việc Agile trong Azure DevOps,
+
+17
+00:00:48,000 --> 00:00:51,000
+và xem các loại mục có thể được tạo,
+
+18
+00:00:51,000 --> 00:00:53,000
+vì tôi nghĩ nó sẽ được sử dụng rất phổ biến.
+
+19
+00:00:53,000 --> 00:00:56,000
+Vì vậy, khi tôi xem một bảng được tạo
+
+20
+00:00:56,000 --> 00:00:59,000
+với quy trình làm việc Agile và tôi bắt đầu tạo các mục mới,
+
+21
+00:00:59,000 --> 00:01:02,000
+bạn thấy rằng khi tôi hoàn thành việc tạo mục,
+
+22
+00:01:02,000 --> 00:01:05,000
+có biểu tượng cuốn sách nhỏ này bên cạnh nó.
+
+23
+00:01:05,000 --> 00:01:07,000
+Và đó là chỉ báo cho một user story,
+
+24
+00:01:07,000 --> 00:01:09,000
+rằng mục công việc này là một user story.
+
+25
+00:01:09,000 --> 00:01:12,000
+Vì vậy, bạn có thể thêm các mục rất nhanh chóng
+
+26
+00:01:12,000 --> 00:01:14,000
+như thêm giỏ hàng mua sắm di động
+
+27
+00:01:14,000 --> 00:01:18,000
+hoặc hỗ trợ cảnh báo qua email.
+
+28
+00:01:18,000 --> 00:01:20,000
+Và sau đó nếu tôi gõ xong,
+
+29
+00:01:20,000 --> 00:01:22,000
+tôi chỉ cần bắt đầu với những điều cơ bản.
+
+30
+00:01:22,000 --> 00:01:24,000
+Và sau đó một lần nữa, đó là một user story.
+
+31
+00:01:24,000 --> 00:01:26,000
+Bây giờ nếu tôi muốn sửa đổi nó,
+
+32
+00:01:26,000 --> 00:01:29,000
+tất cả những gì tôi phải làm là vào đây và mở nó ra.
+
+33
+00:01:31,000 --> 00:01:33,000
+Và từ đây, tôi có thể thêm mô tả,
+
+34
+00:01:33,000 --> 00:01:35,000
+tôi có thể thêm tiêu chí chấp nhận,
+
+35
+00:01:35,000 --> 00:01:39,000
+thường là một phần rất quan trọng của user story.
+
+36
+00:01:39,000 --> 00:01:41,000
+Hoặc, tôi có thể lên đây,
+
+37
+00:01:41,000 --> 00:01:45,000
+và tôi có thể thay đổi ý định về loại mục công việc mà nó là.
+
+38
+00:01:45,000 --> 00:01:50,000
+Vì vậy, từ danh sách thả xuống này, tôi có thể chọn bug, epic, feature,
+
+39
+00:01:50,000 --> 00:01:52,000
+issue, hoặc task, tất cả đều trở thành một phần của
+
+40
+00:01:52,000 --> 00:01:56,000
+từ vựng của quy trình làm việc phát triển Agile.
+
+41
+00:01:56,000 --> 00:02:00,000
+Vì vậy, tôi sẽ thay đổi mục công việc này thành một feature,
+
+42
+00:02:00,000 --> 00:02:02,000
+và tôi sẽ nhấp vào OK.
+
+43
+00:02:02,000 --> 00:02:04,000
+Bây giờ, bạn có thể thêm lý do, tôi sẽ không làm vậy.
+
+44
+00:02:04,000 --> 00:02:06,000
+Và tôi sẽ nhấp vào OK ở đây.
+
+45
+00:02:07,000 --> 00:02:11,000
+Và sau đó khi tôi hoàn thành, tôi sẽ lưu và đóng.
+
+46
+00:02:11,000 --> 00:02:14,000
+Vì vậy, chúng ta hãy dành một chút thời gian để định nghĩa hai mục này
+
+47
+00:02:14,000 --> 00:02:16,000
+chi tiết hơn một chút.
+
+48
+00:02:16,000 --> 00:02:19,000
+Nói một cách đơn giản, epics và features
+
+49
+00:02:19,000 --> 00:02:22,000
+nên phản ánh trọng tâm kinh doanh
+
+50
+00:02:22,000 --> 00:02:23,000
+của tổ chức bạn.
+
+51
+00:02:23,000 --> 00:02:28,000
+Các user story hoặc mục product backlog nói chung
+
+52
+00:02:28,000 --> 00:02:30,000
+sẽ được gộp vào các feature,
+
+53
+00:02:30,000 --> 00:02:32,000
+và các feature nói chung sẽ được gộp vào epic.
+
+54
+00:02:32,000 --> 00:02:35,000
+Vì vậy, chỉ để đưa ra một vài ví dụ, một lần nữa,
+
+55
+00:02:35,000 --> 00:02:37,000
+không có đúng hay sai ở đây.
+
+56
+00:02:37,000 --> 00:02:40,000
+Và bạn có thể đưa ra những lập luận chính đáng rằng, à,
+
+57
+00:02:40,000 --> 00:02:42,000
+đây không thực sự là một epic, đây là một feature,
+
+58
+00:02:42,000 --> 00:02:44,000
+đây thực sự là một story.
+
+59
+00:02:44,000 --> 00:02:46,000
+Dù sao đi nữa, chỉ cần một vài ví dụ điển hình về epic
+
+60
+00:02:46,000 --> 00:02:48,000
+sẽ là các mục có cái nhìn tổng quan hơn,
+
+61
+00:02:48,000 --> 00:02:50,000
+như chúng ta sẽ triển khai một ứng dụng di động.
+
+62
+00:02:50,000 --> 00:02:52,000
+Chúng ta sẽ đơn giản hóa trải nghiệm người dùng.
+
+63
+00:02:52,000 --> 00:02:55,000
+Chúng ta sẽ tập trung vào việc cải thiện hiệu suất ứng dụng.
+
+64
+00:02:55,000 --> 00:02:59,000
+Và đôi khi nếu bạn đang ở trong thế giới Agile scrum,
+
+65
+00:02:59,000 --> 00:03:01,000
+bạn có thể nói, à, đó thực sự là các theme.
+
+66
+00:03:01,000 --> 00:03:05,000
+Nhưng một lần nữa, đó là một cuộc thảo luận cho một khóa học khác.
+
+67
+00:03:05,000 --> 00:03:07,000
+Về các ví dụ feature sẽ tương ứng
+
+68
+00:03:07,000 --> 00:03:12,000
+với các ví dụ đó, bạn có thể thêm giỏ hàng di động
+
+69
+00:03:12,000 --> 00:03:14,000
+vào việc hỗ trợ phát triển ứng dụng di động,
+
+70
+00:03:14,000 --> 00:03:18,000
+thông báo qua email cho việc phát triển ứng dụng di động và cập nhật giao diện
+
+71
+00:03:18,000 --> 00:03:23,000
+của một trang web cho dù là để phản hồi trên thiết bị di động,
+
+72
+00:03:23,000 --> 00:03:26,000
+hoặc có thể bạn chỉ đang làm việc trên feature,
+
+73
+00:03:26,000 --> 00:03:27,000
+giao diện của một trang web.
+
+74
+00:03:27,000 --> 00:03:31,000
+Vì vậy, chỉ là một vài ví dụ để giúp bạn hình dung
+
+75
+00:03:31,000 --> 00:03:35,000
+những gì đang diễn ra trong Azure boards của bạn.
+
+76
+00:03:35,000 --> 00:03:38,000
+Nhưng một lần nữa, một cuộc thảo luận đầy đủ
+
+77
+00:03:38,000 --> 00:03:43,000
+về features, epics, themes, user stories, bugs, blockers,
+
+78
+00:03:43,000 --> 00:03:47,000
+tất cả những điều đó là chủ đề của một khóa học khác.
+
+79
+00:03:47,000 --> 00:03:48,000
+Khi nói đến
+
+80
+00:03:48,000 --> 00:03:50,000
+việc sử dụng boards trong Azure DevOps,
+
+81
+00:03:50,000 --> 00:03:52,000
+việc nhấp chuột là phần dễ dàng.
+
+82
+00:03:52,000 --> 00:03:54,000
+Phần khó là tất cả công việc
+
+83
+00:03:54,000 --> 00:03:58,000
+trong việc hiểu cách các nhóm phát triển phần mềm hiện đại
+
+84
+00:03:58,000 --> 00:04:00,000
+sử dụng một số mục công việc này,
+
+85
+00:04:00,000 --> 00:04:03,000
+và thực sự làm thế nào bạn có thể điều chỉnh suy nghĩ của mình
+
+86
+00:04:03,000 --> 00:04:06,000
+vào các nhóm phát triển hiện có.
+
+87
+00:04:06,000 --> 00:04:09,000
+Để thực hiện công việc tạo epics, features và stories,
+
+88
+00:04:09,000 --> 00:04:13,000
+chỉ cần truy cập work items, sau đó thêm new work item.
+
+89
+00:04:13,000 --> 00:04:15,000
+Và sau đó nếu tôi muốn thêm một epic mới,
+
+90
+00:04:15,000 --> 00:04:18,000
+nó sẽ trông giống như thêm một story.
+
+91
+00:04:18,000 --> 00:04:20,000
+Bạn sẽ có một mô tả, có thể là một cuộc thảo luận.
+
+92
+00:04:20,000 --> 00:04:21,000
+Nó sẽ trông giống hệt nhau.
+
+93
+00:04:21,000 --> 00:04:25,000
+Thực sự, tất cả những gì bạn phải làm để bắt đầu là nhập một tiêu đề,
+
+94
+00:04:29,000 --> 00:04:31,000
+sau đó nhấp vào Save khi bạn hoàn tất.
+
+95
+00:04:32,000 --> 00:04:34,000
+Nếu bạn muốn xem công việc của mình nhiều hơn
+
+96
+00:04:34,000 --> 00:04:38,000
+theo nghĩa product backlog hoặc project backlog ở đây,
+
+97
+00:04:38,000 --> 00:04:40,000
+tất cả những thứ tôi muốn làm
+
+98
+00:04:40,000 --> 00:04:43,000
+cho một dự án cụ thể mà tôi đang làm,
+
+99
+00:04:43,000 --> 00:04:46,000
+tôi muốn thêm giỏ hàng di động, chẳng hạn.
+
+100
+00:04:47,000 --> 00:04:48,000
+Một trong những cách tôi có thể thêm các mục
+
+101
+00:04:48,000 --> 00:04:51,000
+từ danh sách tồn đọng của tôi và ưu tiên chúng,
+
+102
+00:04:51,000 --> 00:04:54,000
+và lập kế hoạch cho chúng trong các sprint sắp tới chỉ đơn giản là
+
+103
+00:04:54,000 --> 00:04:55,000
+kéo và thả.
+
+104
+00:04:56,000 --> 00:04:58,000
+Vì vậy, tôi có thể lấy cái này, kéo nó, và lập kế hoạch rằng
+
+105
+00:04:58,000 --> 00:05:01,000
+chúng tôi sẽ thực hiện điều này trong vòng lặp hai, hay nói cách khác,
+
+106
+00:05:01,000 --> 00:05:05,000
+sprint hai sử dụng quy trình làm việc Agile này.
+
+107
+00:05:05,000 --> 00:05:07,000
+Bây giờ, như một lưu ý cuối cùng,
+
+108
+00:05:07,000 --> 00:05:11,000
+bạn có thể lưu trữ danh sách sản phẩm tồn đọng của mình ở nơi khác,
+
+109
+00:05:11,000 --> 00:05:12,000
+các mục cần làm của bạn được lưu trữ ở nơi khác.
+
+110
+00:05:12,000 --> 00:05:16,000
+Và Azure DevOps đáp ứng tình huống đó.
+
+111
+00:05:16,000 --> 00:05:17,000
+Chúng ta sẽ xem xét điều đó trong bài học tiếp theo.

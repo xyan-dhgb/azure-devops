@@ -1,0 +1,655 @@
+1
+00:00:02,000 --> 00:00:05,000
+: Vậy là bây giờ chúng ta đã dành thời gian để định nghĩa các thuật ngữ
+
+2
+00:00:05,000 --> 00:00:06,000
+và thiết lập môi trường phát triển của mình,
+
+3
+00:00:06,000 --> 00:00:10,000
+hãy bắt đầu bài học này bằng cách tạo một kho lưu trữ (repo).
+
+4
+00:00:10,000 --> 00:00:12,000
+Vì vậy, với ví dụ này ở đây, tôi sẽ bắt đầu
+
+5
+00:00:12,000 --> 00:00:15,000
+bằng cách truy cập GitHub và đăng nhập vào tài khoản demo của tôi.
+
+6
+00:00:15,000 --> 00:00:18,000
+Vì vậy, khi bạn tạo tài khoản GitHub của mình
+
+7
+00:00:18,000 --> 00:00:21,000
+bạn sẽ thiết lập kho lưu trữ đầu tiên này, Hello World.
+
+8
+00:00:21,000 --> 00:00:23,000
+Và sau đó, điều tiếp theo chúng ta sẽ làm để tiếp tục
+
+9
+00:00:23,000 --> 00:00:26,000
+môi trường lab của chúng ta ở đây là chúng ta sẽ lấy một trò chơi.
+
+10
+00:00:26,000 --> 00:00:30,000
+Và trò chơi này có sẵn công khai và nó có tên là Flatris
+
+11
+00:00:30,000 --> 00:00:33,000
+và nó liên quan đến Tetris, mà bạn có thể đã chơi
+
+12
+00:00:33,000 --> 00:00:36,000
+trên Game Boy nếu bạn ở một độ tuổi nhất định.
+
+13
+00:00:36,000 --> 00:00:39,000
+Vì vậy, đó là đối với những bạn không quen, Game Boy là
+
+14
+00:00:39,000 --> 00:00:42,000
+một thiết bị trò chơi điện tử cầm tay nhỏ
+
+15
+00:00:42,000 --> 00:00:44,000
+mà Nintendo đã sản xuất và phổ biến
+
+16
+00:00:44,000 --> 00:00:46,000
+vào cuối những năm 90 và đầu những năm 2000.
+
+17
+00:00:46,000 --> 00:00:51,000
+Vì vậy, Flatris là một phiên bản của nó, một họ hàng gần của nó
+
+18
+00:00:51,000 --> 00:00:55,000
+và nó là thứ được viết bằng ngôn ngữ JavaScript.
+
+19
+00:00:55,000 --> 00:00:58,000
+Vì vậy, bây giờ chúng ta có thể làm gì để tạo một bản sao
+
+20
+00:00:58,000 --> 00:01:02,000
+một bản fork của kho lưu trữ Flatris này là
+
+21
+00:01:02,000 --> 00:01:07,000
+bạn chỉ cần tìm kiếm Flatris, tức là F-L-A-T-R-I-S
+
+22
+00:01:07,000 --> 00:01:11,000
+trong khu vực tìm kiếm ở đây, và bạn muốn tìm kiếm toàn bộ GitHub.
+
+23
+00:01:11,000 --> 00:01:14,000
+Vì vậy, khi bạn thực hiện tìm kiếm, bạn sẽ thấy 24 kết quả repo
+
+24
+00:01:14,000 --> 00:01:18,000
+tại thời điểm của khóa học này, và đây là cái chúng ta muốn.
+
+25
+00:01:18,000 --> 00:01:21,000
+Vì vậy, trong JavaScript skidding là tên người dùng
+
+26
+00:01:21,000 --> 00:01:24,000
+và sau đó flatter là repo.
+
+27
+00:01:24,000 --> 00:01:25,000
+Chỉ là một đoạn chèn nhỏ nhanh thôi.
+
+28
+00:01:25,000 --> 00:01:29,000
+Bài học sẽ yêu cầu bạn tìm kho lưu trữ này
+
+29
+00:01:29,000 --> 00:01:31,000
+nhưng thay vào đó, nó sẽ diễn ra suôn sẻ hơn một chút
+
+30
+00:01:31,000 --> 00:01:33,000
+khi chúng ta bắt đầu xem xét các pipeline.
+
+31
+00:01:33,000 --> 00:01:38,000
+Nếu bạn sử dụng kho lưu trữ này thay thế, Flatris dash L-A-B này
+
+32
+00:01:38,000 --> 00:01:42,000
+Tôi sẽ để lại siêu liên kết cho nó trong phần mô tả
+
+33
+00:01:42,000 --> 00:01:44,000
+của bài học này để bạn có thể tìm thấy nó rất dễ dàng
+
+34
+00:01:44,000 --> 00:01:45,000
+và tạo bản fork của bạn theo cách đó.
+
+35
+00:01:45,000 --> 00:01:48,000
+Và hãy nhớ rằng bạn có thể sử dụng bất kỳ repo nào bạn muốn.
+
+36
+00:01:48,000 --> 00:01:52,000
+Bạn không nhất thiết phải sử dụng repo này
+
+37
+00:01:52,000 --> 00:01:53,000
+để tiếp tục.
+
+38
+00:01:53,000 --> 00:01:55,000
+Thậm chí, trong thực tế,
+
+39
+00:01:55,000 --> 00:01:57,000
+bạn vẫn làm việc với các repo khác nhau.
+
+40
+00:01:57,000 --> 00:02:00,000
+Trong khóa học này, chúng ta sẽ triển khai
+
+41
+00:02:00,000 --> 00:02:03,000
+các repo khác ngoài trò chơi Flatris.
+
+42
+00:02:03,000 --> 00:02:04,000
+Được rồi, hãy tiếp tục.
+
+43
+00:02:04,000 --> 00:02:06,000
+Và sau đó bạn sẽ tìm kiếm
+
+44
+00:02:06,000 --> 00:02:08,000
+tùy chọn fork ở đây.
+
+45
+00:02:08,000 --> 00:02:11,000
+Vì vậy, điều này cho phép chúng ta fork một bản sao của riêng mình.
+
+46
+00:02:11,000 --> 00:02:14,000
+Vì vậy, nó lấy một bản sao của mọi thứ tồn tại
+
+47
+00:02:14,000 --> 00:02:18,000
+trong repo này và đặt nó vào tài khoản GitHub của chúng ta.
+
+48
+00:02:18,000 --> 00:02:19,000
+Vì vậy, chúng ta sẽ nhấp vào đó
+
+49
+00:02:19,000 --> 00:02:23,000
+và fork một bản sao của repo này vào tài khoản của chúng ta.
+
+50
+00:02:23,000 --> 00:02:26,000
+Một khi thao tác đó hoàn tất, bạn sẽ có thể quay lại
+
+51
+00:02:26,000 --> 00:02:29,000
+tài khoản của mình và có một vài cách để điều hướng
+
+52
+00:02:29,000 --> 00:02:32,000
+đến tài khoản của bạn, và sau đó bạn có thể xem các kho lưu trữ của mình
+
+53
+00:02:32,000 --> 00:02:35,000
+và bạn sẽ thấy kho lưu trữ ở đó.
+
+54
+00:02:35,000 --> 00:02:36,000
+Vì vậy, chỉ cần vài
+
+55
+00:02:36,000 --> 00:02:39,000
+cú nhấp chuột để fork mã
+
+56
+00:02:39,000 --> 00:02:43,000
+mà chúng ta sẽ làm việc trong môi trường demo này.
+
+57
+00:02:43,000 --> 00:02:44,000
+Vì vậy, khi bạn hoàn thành
+
+58
+00:02:44,000 --> 00:02:46,000
+điều đó, hãy nhấp vào repo
+
+59
+00:02:46,000 --> 00:02:48,000
+và sau đó bạn có thể thấy cấu trúc thư mục
+
+60
+00:02:48,000 --> 00:02:51,000
+và các tệp tồn tại trong repo này.
+
+61
+00:02:51,000 --> 00:02:53,000
+Và bây giờ chúng ta sẽ tìm
+
+62
+00:02:53,000 --> 00:02:56,000
+cái này ở đây, clone hoặc download.
+
+63
+00:02:56,000 --> 00:02:57,000
+Vì vậy, điều này giới thiệu một vài
+
+64
+00:02:57,000 --> 00:03:00,000
+thuật ngữ rất quan trọng để hiểu
+
+65
+00:03:00,000 --> 00:03:04,000
+và tôi có một tài liệu đính kèm với bài học này đi sâu
+
+66
+00:03:04,000 --> 00:03:08,000
+vào chi tiết hơn về fork so với clone
+
+67
+00:03:08,000 --> 00:03:13,000
+và cũng định nghĩa các thuật ngữ DevOps khác như pull request.
+
+68
+00:03:13,000 --> 00:03:15,000
+Vì vậy, bây giờ, chúng ta muốn làm điều này, chúng ta muốn
+
+69
+00:03:15,000 --> 00:03:19,000
+clone và điều này sẽ tạo ra một bản sao
+
+70
+00:03:19,000 --> 00:03:22,000
+của toàn bộ kho lưu trữ này
+
+71
+00:03:22,000 --> 00:03:26,000
+và chúng ta sẽ clone nó vào môi trường Azure DevOps của mình.
+
+72
+00:03:26,000 --> 00:03:28,000
+Vì vậy, repo Azure DevOps của chúng ta.
+
+73
+00:03:28,000 --> 00:03:31,000
+Vì vậy, chúng ta muốn sao chép URL này ở đây
+
+74
+00:03:31,000 --> 00:03:32,000
+và bạn có thể chỉ cần sao chép nó ở đây.
+
+75
+00:03:32,000 --> 00:03:34,000
+Chúng ta có thể tải xuống nếu muốn và sau đó tải lên.
+
+76
+00:03:34,000 --> 00:03:37,000
+Vì vậy, có một vài cách khác nhau để thực hiện điều này
+
+77
+00:03:37,000 --> 00:03:41,000
+nhưng có lẽ cách dễ nhất là chỉ cần sao chép URL.
+
+78
+00:03:41,000 --> 00:03:43,000
+Và sau đó bây giờ chúng ta sẽ đi
+
+79
+00:03:43,000 --> 00:03:45,000
+vào môi trường Azure DevOps của chúng ta.
+
+80
+00:03:45,000 --> 00:03:47,000
+Bây giờ, khi bạn đã vào môi trường DevOps của mình
+
+81
+00:03:47,000 --> 00:03:50,000
+trong Azure, hãy nhấp vào repos.
+
+82
+00:03:50,000 --> 00:03:51,000
+Và điều này đưa chúng ta
+
+83
+00:03:51,000 --> 00:03:55,000
+đến các repo mà chúng ta có với dự án này.
+
+84
+00:03:55,000 --> 00:03:56,000
+Bây giờ, lần đầu tiên bạn mở
+
+85
+00:03:56,000 --> 00:04:00,000
+repos trong một dự án trống
+
+86
+00:04:00,000 --> 00:04:02,000
+bạn sẽ nhận được một số tùy chọn về cách bắt đầu.
+
+87
+00:04:02,000 --> 00:04:05,000
+Vì vậy, cách dễ nhất để bắt đầu là chỉ cần
+
+88
+00:04:05,000 --> 00:04:06,000
+tạo một tệp readme.
+
+89
+00:04:06,000 --> 00:04:08,000
+Và điều này tạo ra về cơ bản
+
+90
+00:04:09,000 --> 00:04:12,000
+một thư mục trống nơi bạn có một tệp duy nhất
+
+91
+00:04:12,000 --> 00:04:15,000
+và tệp duy nhất đó là toàn bộ kho lưu trữ.
+
+92
+00:04:15,000 --> 00:04:19,000
+Vì vậy, bạn có thể thấy rằng khi tôi tạo môi trường demo này
+
+93
+00:04:19,000 --> 00:04:22,000
+tôi đã tạo một ở đây, hầu hết
+
+94
+00:04:22,000 --> 00:04:25,000
+các trường hợp bạn sẽ chọn cái này, và sau đó
+
+95
+00:04:25,000 --> 00:04:28,000
+bạn sẽ tạo một kho lưu trữ mới hoặc nhập một kho lưu trữ.
+
+96
+00:04:28,000 --> 00:04:30,000
+Vì vậy, nếu bạn nhấp vào mới
+
+97
+00:04:30,000 --> 00:04:33,000
+bạn có thể bắt đầu và sao chép những gì tôi vừa làm ở đây
+
+98
+00:04:33,000 --> 00:04:36,000
+bằng cách đặt tên cho kho lưu trữ.
+
+99
+00:04:36,000 --> 00:04:37,000
+Bạn sẽ nhận thấy ở đây trong danh sách thả xuống
+
+100
+00:04:37,000 --> 00:04:40,000
+bạn có hai lựa chọn ở đây, get và TFBC.
+
+101
+00:04:40,000 --> 00:04:43,000
+Vì vậy, hãy nhớ từ các bài học trước
+
+102
+00:04:43,000 --> 00:04:46,000
+rằng chúng ta hầu như luôn muốn sử dụng một kho lưu trữ get
+
+103
+00:04:46,000 --> 00:04:48,000
+mặc dù chắc chắn không có cách đúng hay sai
+
+104
+00:04:48,000 --> 00:04:52,000
+nó chỉ là điều này sẽ là trong hầu hết các trường hợp, phổ biến nhất.
+
+105
+00:04:52,000 --> 00:04:54,000
+Và sau đó nếu bạn muốn thêm một tệp readme
+
+106
+00:04:54,000 --> 00:04:57,000
+để mô tả kho lưu trữ của bạn, bạn có thể, và sau đó
+
+107
+00:04:57,000 --> 00:05:01,000
+bạn có thể bắt đầu với một kho lưu trữ trống.
+
+108
+00:05:01,000 --> 00:05:04,000
+Tệp Git ignore này, bạn có thể nhấp vào menu thả xuống ở đây
+
+109
+00:05:04,000 --> 00:05:07,000
+và bạn có nhiều mẫu tệp Git ignore
+
+110
+00:05:07,000 --> 00:05:09,000
+để chọn từ đây.
+
+111
+00:05:09,000 --> 00:05:14,000
+Nhưng điều này cũng đặt ra câu hỏi, tệp này là gì?
+
+112
+00:05:14,000 --> 00:05:16,000
+Vì vậy, tôi sẽ dành chút thời gian để định nghĩa tệp Git ignore đó.
+
+113
+00:05:16,000 --> 00:05:18,000
+Và đây là thứ chỉ định
+
+114
+00:05:18,000 --> 00:05:23,000
+một tệp được theo dõi có chủ đích mà Git nên bỏ qua.
+
+115
+00:05:23,000 --> 00:05:26,000
+Vì vậy, nếu bạn muốn Git không theo dõi các thay đổi
+
+116
+00:05:26,000 --> 00:05:28,000
+trong một tệp nhất định và không đẩy
+
+117
+00:05:28,000 --> 00:05:31,000
+và kéo các thay đổi đó qua lại
+
+118
+00:05:31,000 --> 00:05:34,000
+giữa máy tính cục bộ của bạn và kho lưu trữ đám mây của bạn
+
+119
+00:05:34,000 --> 00:05:38,000
+thì bạn có thể chỉ định các loại tệp này
+
+120
+00:05:38,000 --> 00:05:42,000
+hoặc các mẫu loại này mà Git không nên theo dõi.
+
+121
+00:05:42,000 --> 00:05:46,000
+Ví dụ, nếu bạn có một tệp DS store
+
+122
+00:05:46,000 --> 00:05:48,000
+nếu bạn có nhiều tệp này
+
+123
+00:05:48,000 --> 00:05:51,000
+trong tất cả các thư mục của bạn, thì bạn có thể thêm dot ds store
+
+124
+00:05:51,000 --> 00:05:54,000
+làm một dòng trong tệp Git ignore đó.
+
+125
+00:05:54,000 --> 00:05:58,000
+Vì vậy, với tất cả những điều đó, khi tôi tạo một kho lưu trữ mới ở đây
+
+126
+00:05:58,000 --> 00:05:59,000
+đó là tất cả những gì bạn cần làm để bắt đầu.
+
+127
+00:05:59,000 --> 00:06:01,000
+Và tôi sẽ hủy bỏ
+
+128
+00:06:01,000 --> 00:06:03,000
+khỏi điều này bởi vì chúng ta có một kho lưu trữ
+
+129
+00:06:03,000 --> 00:06:08,000
+mà chúng ta muốn nhập vào Azure DevOps.
+
+130
+00:06:08,000 --> 00:06:11,000
+Vì vậy, tôi sẽ nhấp vào đây, nhập kho lưu trữ.
+
+131
+00:06:11,000 --> 00:06:14,000
+Loại nguồn là Git, một lần nữa là Git hoặc TFBC.
+
+132
+00:06:16,000 --> 00:06:18,000
+URL Clone, bây giờ nó đang yêu cầu chúng ta URL clone.
+
+133
+00:06:18,000 --> 00:06:23,000
+Đây là nơi bạn sẽ sử dụng URL đã sao chép
+
+134
+00:06:23,000 --> 00:06:26,000
+mà bạn sẽ lấy từ kho lưu trữ GitHub đó.
+
+135
+00:06:26,000 --> 00:06:29,000
+Vì vậy, một lần nữa, trước tiên bạn fork kho lưu trữ
+
+136
+00:06:29,000 --> 00:06:32,000
+cho trò chơi Flatris, và sau đó khi nó
+
+137
+00:06:32,000 --> 00:06:36,000
+trong tài khoản GitHub của bạn, bây giờ bạn sẽ clone một bản sao
+
+138
+00:06:36,000 --> 00:06:39,000
+của nó và bạn có thể giữ nguyên tên Flatris
+
+139
+00:06:39,000 --> 00:06:42,000
+hoặc bạn có thể đổi tên nó nếu muốn, bất cứ điều gì
+
+140
+00:06:42,000 --> 00:06:46,000
+để giúp bạn nhớ bạn đang làm việc với repo nào.
+
+141
+00:06:46,000 --> 00:06:47,000
+Vì vậy, tôi sẽ nhanh chóng đổi tên
+
+142
+00:06:47,000 --> 00:06:50,000
+tệp này Flatris underscore Like A Boss
+
+143
+00:06:50,000 --> 00:06:51,000
+và sau đó nhấp vào nhập.
+
+144
+00:06:51,000 --> 00:06:54,000
+Khi bạn hoàn thành, bạn sẽ thấy màn hình này
+
+145
+00:06:54,000 --> 00:06:55,000
+việc nhập đã thành công.
+
+146
+00:06:55,000 --> 00:06:58,000
+Bạn sẽ được chuyển hướng đến trang kho lưu trữ của mình.
+
+147
+00:06:58,000 --> 00:07:02,000
+Và bây giờ khi bạn hoàn thành, bạn có một repo trong Azure DevOps.
+
+148
+00:07:02,000 --> 00:07:04,000
+Bạn có thể kiểm tra bài tập về nhà của mình
+
+149
+00:07:04,000 --> 00:07:06,000
+nếu bạn quay lại tài khoản GitHub của mình
+
+150
+00:07:06,000 --> 00:07:09,000
+và bạn có thể xác minh rằng các tệp
+
+151
+00:07:09,000 --> 00:07:11,000
+và thư mục mà bạn thấy ở đây là các tệp
+
+152
+00:07:11,000 --> 00:07:14,000
+và thư mục mà bạn hiện có trong Azure.
+
+153
+00:07:14,000 --> 00:07:15,000
+Được rồi, vậy là làm tốt lắm.
+
+154
+00:07:15,000 --> 00:07:20,000
+Bạn đã tạo một kho lưu trữ và bạn có thể có hai repo
+
+155
+00:07:20,000 --> 00:07:22,000
+trong dự án của mình và bạn có thể điều hướng.
+
+156
+00:07:22,000 --> 00:07:26,000
+Điều này có thể hơi khó hiểu vì nếu bạn nhấp vào đây
+
+157
+00:07:26,000 --> 00:07:28,000
+bạn chỉ ở lại kho lưu trữ hiện có.
+
+158
+00:07:28,000 --> 00:07:32,000
+Nếu bạn muốn chuyển đổi qua lại, đây là nơi bạn nhấp
+
+159
+00:07:32,000 --> 00:07:35,000
+trong breadcrumbs của bạn, bạn nhấp vào menu thả xuống nhỏ đó
+
+160
+00:07:35,000 --> 00:07:38,000
+và bạn có thể điều hướng đến các repo khác nhau
+
+161
+00:07:38,000 --> 00:07:39,000
+trong dự án của bạn.
+
+162
+00:07:39,000 --> 00:07:42,000
+Vậy là đủ cho bây giờ, chúng ta có một repo
+
+163
+00:07:42,000 --> 00:07:46,000
+mà chúng ta có thể sử dụng và làm việc với và sửa đổi các tệp
+
+164
+00:07:46,000 --> 00:07:49,000
+và tạo các pipeline build của chúng ta khi chúng ta tiếp tục.

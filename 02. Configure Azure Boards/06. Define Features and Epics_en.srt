@@ -1,0 +1,444 @@
+1
+00:00:00,000 --> 00:00:02,000
+(graphics swishing)
+
+2
+00:00:02,000 --> 00:00:05,000
+-: As we have mentioned earlier, one of the key
+
+3
+00:00:05,000 --> 00:00:07,000
+design characteristics of Azure DevOps,
+
+4
+00:00:07,000 --> 00:00:10,000
+the set of tools, is that it integrates
+
+5
+00:00:10,000 --> 00:00:13,000
+into modern software development workflows.
+
+6
+00:00:13,000 --> 00:00:16,000
+And probably the most famous workflow, although again,
+
+7
+00:00:16,000 --> 00:00:20,000
+it's more of a philosophy than a workflow, is Agile.
+
+8
+00:00:20,000 --> 00:00:21,000
+So when it comes to Agile,
+
+9
+00:00:21,000 --> 00:00:25,000
+we have discussed the importance of a user story,
+
+10
+00:00:25,000 --> 00:00:28,000
+and we've taken a quick look at how you can create a story,
+
+11
+00:00:28,000 --> 00:00:31,000
+and how you can create a story using pretty much any
+
+12
+00:00:31,000 --> 00:00:35,000
+of the work processes that are available in DevOps.
+
+13
+00:00:35,000 --> 00:00:36,000
+And so for this example here,
+
+14
+00:00:36,000 --> 00:00:41,000
+I have created a new project, feature-rich epics project.
+
+15
+00:00:42,000 --> 00:00:45,000
+And the goal of this project is just to take a quick look
+
+16
+00:00:45,000 --> 00:00:48,000
+at the Agile work process in Azure DevOps,
+
+17
+00:00:48,000 --> 00:00:51,000
+and look at the types of items that can be created,
+
+18
+00:00:51,000 --> 00:00:53,000
+because I think it'll be used so commonly.
+
+19
+00:00:53,000 --> 00:00:56,000
+So, when I look at a board that is created
+
+20
+00:00:56,000 --> 00:00:59,000
+with the Agile work process and I start to create new items,
+
+21
+00:00:59,000 --> 00:01:02,000
+you see that when I'm done creating the item,
+
+22
+00:01:02,000 --> 00:01:05,000
+that there's this little book icon next to it.
+
+23
+00:01:05,000 --> 00:01:07,000
+And that is the indicator for a user story,
+
+24
+00:01:07,000 --> 00:01:09,000
+that this work item is a user story.
+
+25
+00:01:09,000 --> 00:01:12,000
+So, you can just very quickly add things
+
+26
+00:01:12,000 --> 00:01:14,000
+like adding a mobile shopping cart
+
+27
+00:01:14,000 --> 00:01:18,000
+or supporting email alerts.
+
+28
+00:01:18,000 --> 00:01:20,000
+And then if I'm done typing,
+
+29
+00:01:20,000 --> 00:01:22,000
+I just need to get started with the basics.
+
+30
+00:01:22,000 --> 00:01:24,000
+And then again, there is a user story.
+
+31
+00:01:24,000 --> 00:01:26,000
+Now if I want to modify that,
+
+32
+00:01:26,000 --> 00:01:29,000
+all I have to do is go here and open it up.
+
+33
+00:01:31,000 --> 00:01:33,000
+And from here, I can add a description,
+
+34
+00:01:33,000 --> 00:01:35,000
+I can add an acceptance criteria,
+
+35
+00:01:35,000 --> 00:01:39,000
+typically very important part of a user story.
+
+36
+00:01:39,000 --> 00:01:41,000
+Or, I can go up here,
+
+37
+00:01:41,000 --> 00:01:45,000
+and I can change my mind about the type of work item it is.
+
+38
+00:01:45,000 --> 00:01:50,000
+So from this dropdown here, I can choose bug epic feature,
+
+39
+00:01:50,000 --> 00:01:52,000
+issue, or task, all of which become part of
+
+40
+00:01:52,000 --> 00:01:56,000
+the vocabulary of the Agile development workflow.
+
+41
+00:01:56,000 --> 00:02:00,000
+So, I'm gonna change this work item into a feature,
+
+42
+00:02:00,000 --> 00:02:02,000
+and I will click on OK.
+
+43
+00:02:02,000 --> 00:02:04,000
+Now, you can add a reason, I'm not going to.
+
+44
+00:02:04,000 --> 00:02:06,000
+And I'm gonna click on OK here.
+
+45
+00:02:07,000 --> 00:02:11,000
+And then when I am done, I'm going to save and close.
+
+46
+00:02:11,000 --> 00:02:14,000
+So, let's take just a moment to define these two items
+
+47
+00:02:14,000 --> 00:02:16,000
+in a little bit more detail.
+
+48
+00:02:16,000 --> 00:02:19,000
+So simply put, epics and features
+
+49
+00:02:19,000 --> 00:02:22,000
+should reflect the business focus
+
+50
+00:02:22,000 --> 00:02:23,000
+of your organization.
+
+51
+00:02:23,000 --> 00:02:28,000
+User stories or product backlog items will generally
+
+52
+00:02:28,000 --> 00:02:30,000
+roll up into features,
+
+53
+00:02:30,000 --> 00:02:32,000
+and features generally roll up into epic.
+
+54
+00:02:32,000 --> 00:02:35,000
+So just to give you a couple of four examples, again,
+
+55
+00:02:35,000 --> 00:02:37,000
+there's no right or wrong here.
+
+56
+00:02:37,000 --> 00:02:40,000
+And you can make legitimate arguments that, well,
+
+57
+00:02:40,000 --> 00:02:42,000
+this isn't really an epic, this is a feature,
+
+58
+00:02:42,000 --> 00:02:44,000
+this is really a story.
+
+59
+00:02:44,000 --> 00:02:46,000
+In any event, just some typical epic examples
+
+60
+00:02:46,000 --> 00:02:48,000
+would be bigger picture items,
+
+61
+00:02:48,000 --> 00:02:50,000
+like we're gonna deploy a mobile app.
+
+62
+00:02:50,000 --> 00:02:52,000
+We're gonna simplify the user experience.
+
+63
+00:02:52,000 --> 00:02:55,000
+We're gonna focus on improving the app performance.
+
+64
+00:02:55,000 --> 00:02:59,000
+And sometimes if you're in the Agile scrum world,
+
+65
+00:02:59,000 --> 00:03:01,000
+you could say, well, those are really themes.
+
+66
+00:03:01,000 --> 00:03:05,000
+But again, that is a discussion for a different course.
+
+67
+00:03:05,000 --> 00:03:07,000
+In terms of feature examples that would map
+
+68
+00:03:07,000 --> 00:03:12,000
+to those examples, you could add a mobile shopping cart
+
+69
+00:03:12,000 --> 00:03:14,000
+to a mobile app development support,
+
+70
+00:03:14,000 --> 00:03:18,000
+email alerts for mobile app development, and update the look
+
+71
+00:03:18,000 --> 00:03:23,000
+and feel of a website either for mobile responsiveness,
+
+72
+00:03:23,000 --> 00:03:26,000
+or just maybe you just are working on the feature,
+
+73
+00:03:26,000 --> 00:03:27,000
+the look and feel of a website.
+
+74
+00:03:27,000 --> 00:03:31,000
+So, just a couple of examples to help get your mind around
+
+75
+00:03:31,000 --> 00:03:35,000
+what is going on in your Azure boards.
+
+76
+00:03:35,000 --> 00:03:38,000
+But once again, a full discussion
+
+77
+00:03:38,000 --> 00:03:43,000
+of features, epics, themes, user stories, bugs, blockers,
+
+78
+00:03:43,000 --> 00:03:47,000
+all of that is the topic of a different course.
+
+79
+00:03:47,000 --> 00:03:48,000
+When it comes
+
+80
+00:03:48,000 --> 00:03:50,000
+to the use of boards in Azure DevOps,
+
+81
+00:03:50,000 --> 00:03:52,000
+the button clicking is the easy part.
+
+82
+00:03:52,000 --> 00:03:54,000
+The hard part is all of the work
+
+83
+00:03:54,000 --> 00:03:58,000
+in understanding how modern software development teams
+
+84
+00:03:58,000 --> 00:04:00,000
+use some of these work items,
+
+85
+00:04:00,000 --> 00:04:03,000
+and really how you can fit your own thinking
+
+86
+00:04:03,000 --> 00:04:06,000
+into existing development teams.
+
+87
+00:04:06,000 --> 00:04:09,000
+To do the work of creating epics and features, and stories,
+
+88
+00:04:09,000 --> 00:04:13,000
+just go to work items, and then add a new work item.
+
+89
+00:04:13,000 --> 00:04:15,000
+And then if I want to add a new epic,
+
+90
+00:04:15,000 --> 00:04:18,000
+it's going to look the same as adding a story.
+
+91
+00:04:18,000 --> 00:04:20,000
+You're gonna have a description, maybe a discussion.
+
+92
+00:04:20,000 --> 00:04:21,000
+It's gonna look exactly the same.
+
+93
+00:04:21,000 --> 00:04:25,000
+Really, all you have to do to get started is enter a title,
+
+94
+00:04:29,000 --> 00:04:31,000
+and then click on Save when you are done.
+
+95
+00:04:32,000 --> 00:04:34,000
+If you want to view your work more
+
+96
+00:04:34,000 --> 00:04:38,000
+in terms of a product backlog or a project backlog here,
+
+97
+00:04:38,000 --> 00:04:40,000
+all the things that I want to do
+
+98
+00:04:40,000 --> 00:04:43,000
+for a particular project I'm working on,
+
+99
+00:04:43,000 --> 00:04:46,000
+I want to add a mobile shopping cart, for example.
+
+100
+00:04:47,000 --> 00:04:48,000
+One of the ways that I can add items
+
+101
+00:04:48,000 --> 00:04:51,000
+from my backlog and kind of prioritize them,
+
+102
+00:04:51,000 --> 00:04:54,000
+and plan for them in upcoming sprints is just
+
+103
+00:04:54,000 --> 00:04:55,000
+to drag and drop.
+
+104
+00:04:56,000 --> 00:04:58,000
+So I can take this, drag it, and plan that
+
+105
+00:04:58,000 --> 00:05:01,000
+we are going to do this in iteration to, or in other words,
+
+106
+00:05:01,000 --> 00:05:05,000
+sprint to using this Agile work process.
+
+107
+00:05:05,000 --> 00:05:07,000
+Now as a final note,
+
+108
+00:05:07,000 --> 00:05:11,000
+you might have your product backlog stored elsewhere,
+
+109
+00:05:11,000 --> 00:05:12,000
+your to-do items stored elsewhere.
+
+110
+00:05:12,000 --> 00:05:16,000
+And Azure DevOps accommodates that scenario.
+
+111
+00:05:16,000 --> 00:05:17,000
+We'll look at that in the next lesson.
+

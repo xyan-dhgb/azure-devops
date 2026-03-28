@@ -1,0 +1,800 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: So we've gotten started creating
+
+2
+00:00:04,000 --> 00:00:07,000
+what should be our very first Azure DevOps pipeline
+
+3
+00:00:07,000 --> 00:00:10,000
+using a repository with almost nothing in it.
+
+4
+00:00:10,000 --> 00:00:12,000
+In this lesson, we will continue that
+
+5
+00:00:12,000 --> 00:00:16,000
+and deal with a much more real world example
+
+6
+00:00:16,000 --> 00:00:17,000
+and that is this one right here
+
+7
+00:00:17,000 --> 00:00:20,000
+this fletters game that we have been working
+
+8
+00:00:20,000 --> 00:00:23,000
+with and set up the repository for.
+
+9
+00:00:23,000 --> 00:00:26,000
+So for this one we want to just replicate
+
+10
+00:00:26,000 --> 00:00:27,000
+the button clicking and just show you some
+
+11
+00:00:27,000 --> 00:00:31,000
+of the options that you have in front of you.
+
+12
+00:00:31,000 --> 00:00:34,000
+Again, we can't cover every particular instance
+
+13
+00:00:34,000 --> 00:00:36,000
+of how this might work
+
+14
+00:00:36,000 --> 00:00:38,000
+but we can get you at least pointed in the right direction
+
+15
+00:00:38,000 --> 00:00:41,000
+in terms of exploring those other possibilities
+
+16
+00:00:41,000 --> 00:00:44,000
+that will be applicable in your development environment.
+
+17
+00:00:44,000 --> 00:00:48,000
+So here we are in pipelines of Navigated to Builds
+
+18
+00:00:48,000 --> 00:00:50,000
+and I can click here and create a new build pipeline.
+
+19
+00:00:50,000 --> 00:00:53,000
+I can also import a pipeline
+
+20
+00:00:53,000 --> 00:00:56,000
+and I just wanna briefly show you what this might look like.
+
+21
+00:00:56,000 --> 00:00:58,000
+You can select a build pipeline JSON file
+
+22
+00:00:58,000 --> 00:01:00,000
+to import its contents.
+
+23
+00:01:00,000 --> 00:01:02,000
+So really the reason I bring this up is that
+
+24
+00:01:02,000 --> 00:01:06,000
+if you're using a DevOps tool like Jenkins
+
+25
+00:01:06,000 --> 00:01:09,000
+to do your continuous integration and deployments
+
+26
+00:01:09,000 --> 00:01:12,000
+you can use that existing solution
+
+27
+00:01:12,000 --> 00:01:15,000
+the existing work that is saved to JSON files
+
+28
+00:01:15,000 --> 00:01:19,000
+and import that file and use the JSON file
+
+29
+00:01:19,000 --> 00:01:23,000
+that Jenkins is using in your Azure DevOps solution.
+
+30
+00:01:23,000 --> 00:01:25,000
+But again, this is not a course about Jenkins
+
+31
+00:01:25,000 --> 00:01:28,000
+about how Jenkins is used to deploy code.
+
+32
+00:01:28,000 --> 00:01:30,000
+This is a course about Azure DevOps.
+
+33
+00:01:30,000 --> 00:01:32,000
+And so I just wanted to point that out.
+
+34
+00:01:32,000 --> 00:01:35,000
+This is yet another option that you have.
+
+35
+00:01:37,000 --> 00:01:39,000
+So when we are building this pipeline
+
+36
+00:01:39,000 --> 00:01:41,000
+with the fletters game,
+
+37
+00:01:41,000 --> 00:01:43,000
+I am gonna create a new build pipeline.
+
+38
+00:01:43,000 --> 00:01:47,000
+Now the pipeline that the code lives here
+
+39
+00:01:47,000 --> 00:01:48,000
+and we know it lives here
+
+40
+00:01:48,000 --> 00:01:50,000
+because that's what we've dealt with before.
+
+41
+00:01:50,000 --> 00:01:52,000
+So all I have to do is click and select,
+
+42
+00:01:52,000 --> 00:01:54,000
+but this is just replicating exactly
+
+43
+00:01:54,000 --> 00:01:57,000
+what we've done previously.
+
+44
+00:01:57,000 --> 00:01:58,000
+As I've mentioned,
+
+45
+00:01:58,000 --> 00:01:59,000
+Azure DevOps is very modular
+
+46
+00:01:59,000 --> 00:02:03,000
+so you don't have to use the Azure repos
+
+47
+00:02:03,000 --> 00:02:06,000
+in order to take advantage of the benefits
+
+48
+00:02:06,000 --> 00:02:08,000
+of creating an Azure pipeline.
+
+49
+00:02:08,000 --> 00:02:10,000
+You can start here if you want to
+
+50
+00:02:10,000 --> 00:02:12,000
+if your code lives in something like GitHub
+
+51
+00:02:12,000 --> 00:02:15,000
+and that's gonna be a very frequent example
+
+52
+00:02:15,000 --> 00:02:18,000
+of how people might get up and running with Azure DevOps.
+
+53
+00:02:18,000 --> 00:02:21,000
+So this type, I'm gonna click on GitHub
+
+54
+00:02:21,000 --> 00:02:24,000
+because of course the code that I have forked
+
+55
+00:02:24,000 --> 00:02:27,000
+into the Azure repo first lives in GitHub.
+
+56
+00:02:27,000 --> 00:02:29,000
+It started out in GitHub,
+
+57
+00:02:29,000 --> 00:02:33,000
+so I'm gonna use GitHub as the place where my code lives
+
+58
+00:02:33,000 --> 00:02:35,000
+and now I just have to select a repository.
+
+59
+00:02:35,000 --> 00:02:37,000
+Now to do this, you have to make sure
+
+60
+00:02:37,000 --> 00:02:40,000
+that there has been a connection established
+
+61
+00:02:40,000 --> 00:02:43,000
+between Azure DevOps and your GitHub account.
+
+62
+00:02:43,000 --> 00:02:46,000
+And so that's already been done in this example here
+
+63
+00:02:46,000 --> 00:02:48,000
+you can see in this demo environment I've set up.
+
+64
+00:02:48,000 --> 00:02:51,000
+I've got my first repo, which was hello world
+
+65
+00:02:51,000 --> 00:02:54,000
+and I've got this one, fletters which was forked
+
+66
+00:02:54,000 --> 00:02:56,000
+from an existing repo.
+
+67
+00:02:56,000 --> 00:02:57,000
+So the first thing you have to do is make sure
+
+68
+00:02:57,000 --> 00:02:59,000
+that you provide access.
+
+69
+00:02:59,000 --> 00:03:00,000
+So I'll just go ahead and show you
+
+70
+00:03:00,000 --> 00:03:01,000
+what this is going to look like
+
+71
+00:03:01,000 --> 00:03:04,000
+if you have connected,
+
+72
+00:03:04,000 --> 00:03:07,000
+you are going to go to GitHub and you are going
+
+73
+00:03:07,000 --> 00:03:11,000
+to install something provided by Microsoft
+
+74
+00:03:11,000 --> 00:03:12,000
+and it's called Azure Pipelines.
+
+75
+00:03:12,000 --> 00:03:14,000
+So if I'm here in my GitHub account
+
+76
+00:03:14,000 --> 00:03:18,000
+and I am looking at this particular repository
+
+77
+00:03:18,000 --> 00:03:23,000
+I can establish that connection by going to the marketplace.
+
+78
+00:03:23,000 --> 00:03:24,000
+And once you're in the marketplace
+
+79
+00:03:24,000 --> 00:03:26,000
+just do a search, just Azure.
+
+80
+00:03:28,000 --> 00:03:31,000
+You could just start with Azure pipelines
+
+81
+00:03:31,000 --> 00:03:34,000
+you'll find it and then give that a click,
+
+82
+00:03:34,000 --> 00:03:36,000
+and then you will set up your plan.
+
+83
+00:03:36,000 --> 00:03:37,000
+Now this should be free.
+
+84
+00:03:37,000 --> 00:03:40,000
+There should be no reason as you are getting up
+
+85
+00:03:40,000 --> 00:03:45,000
+and running and building your Azure DevOps baseline
+
+86
+00:03:45,000 --> 00:03:47,000
+of knowledge for you to pay for the parallel jobs,
+
+87
+00:03:47,000 --> 00:03:48,000
+you set up a free account,
+
+88
+00:03:48,000 --> 00:03:50,000
+install it for free,
+
+89
+00:03:50,000 --> 00:03:52,000
+and then again you will have this connection
+
+90
+00:03:52,000 --> 00:03:56,000
+between GitHub account and Azure DevOps.
+
+91
+00:03:56,000 --> 00:03:59,000
+And my recommendation is that you establish
+
+92
+00:03:59,000 --> 00:04:03,000
+that permission for all of your repositories,
+
+93
+00:04:03,000 --> 00:04:06,000
+but again you could do it on a onesie-twosie basis.
+
+94
+00:04:06,000 --> 00:04:10,000
+So again, we are back to selecting the repository
+
+95
+00:04:10,000 --> 00:04:11,000
+as we create this build,
+
+96
+00:04:11,000 --> 00:04:14,000
+I'm gonna select that repository and once,
+
+97
+00:04:14,000 --> 00:04:16,000
+as you're establishes the connection
+
+98
+00:04:16,000 --> 00:04:18,000
+to GitHub to the repository,
+
+99
+00:04:18,000 --> 00:04:20,000
+it's going to look in the files of fact.
+
+100
+00:04:20,000 --> 00:04:24,000
+It's looking at the JSON file that lives in that repository
+
+101
+00:04:24,000 --> 00:04:27,000
+and it's using that information to suggest
+
+102
+00:04:27,000 --> 00:04:29,000
+how we configure this pipeline.
+
+103
+00:04:29,000 --> 00:04:33,000
+I'm going to suggest this one node js with react.
+
+104
+00:04:33,000 --> 00:04:37,000
+There isn't necessarily a right or wrong answer here
+
+105
+00:04:37,000 --> 00:04:39,000
+and it is going to use the selection here,
+
+106
+00:04:39,000 --> 00:04:43,000
+this template in order to build a YAML file
+
+107
+00:04:43,000 --> 00:04:46,000
+which will also become part of the repository.
+
+108
+00:04:46,000 --> 00:04:48,000
+You'll also notice here, in my case,
+
+109
+00:04:48,000 --> 00:04:51,000
+I'm getting a message up here about a public repository.
+
+110
+00:04:51,000 --> 00:04:53,000
+It's not a public project.
+
+111
+00:04:53,000 --> 00:04:54,000
+I could change if I want to
+
+112
+00:04:54,000 --> 00:04:56,000
+it's not really gonna affect anything
+
+113
+00:04:56,000 --> 00:04:58,000
+but I'll just show you what this will look like
+
+114
+00:04:58,000 --> 00:05:02,000
+if you were to change the visibility from private to public.
+
+115
+00:05:02,000 --> 00:05:05,000
+Again, not a big deal in this instance here
+
+116
+00:05:05,000 --> 00:05:10,000
+because we're just creating the build job for this repo.
+
+117
+00:05:10,000 --> 00:05:12,000
+So now you can see some of the contents
+
+118
+00:05:12,000 --> 00:05:15,000
+of the YAML file talking about the trigger
+
+119
+00:05:15,000 --> 00:05:16,000
+of the change to the master branch.
+
+120
+00:05:16,000 --> 00:05:18,000
+The scripts that are gonna be run
+
+121
+00:05:18,000 --> 00:05:20,000
+npm install, npm run build.
+
+122
+00:05:20,000 --> 00:05:24,000
+If you are curious about the significance
+
+123
+00:05:24,000 --> 00:05:25,000
+of some of these scripts,
+
+124
+00:05:25,000 --> 00:05:27,000
+of course they are significant.
+
+125
+00:05:27,000 --> 00:05:30,000
+But a full explanation of this particular topic
+
+126
+00:05:30,000 --> 00:05:32,000
+is beyond the scope of this course.
+
+127
+00:05:32,000 --> 00:05:35,000
+These are install and build scripts
+
+128
+00:05:35,000 --> 00:05:37,000
+that are typically run in conjunction
+
+129
+00:05:37,000 --> 00:05:39,000
+with a JavaScript application.
+
+130
+00:05:39,000 --> 00:05:42,000
+So all we need to do right now to kick off
+
+131
+00:05:42,000 --> 00:05:44,000
+the build job that we just created
+
+132
+00:05:44,000 --> 00:05:48,000
+with this GitHub repository is this.
+
+133
+00:05:48,000 --> 00:05:49,000
+So now I'll just give this a,
+
+134
+00:05:49,000 --> 00:05:51,000
+just edit this commit message
+
+135
+00:05:53,000 --> 00:05:56,000
+and I'll change it to flatters GitHub CI
+
+136
+00:05:56,000 --> 00:05:58,000
+with Azure Pipelines, save and run.
+
+137
+00:05:58,000 --> 00:06:00,000
+So if you have followed along
+
+138
+00:06:00,000 --> 00:06:01,000
+you should see something similar
+
+139
+00:06:01,000 --> 00:06:03,000
+to what you're seeing in front of you now,
+
+140
+00:06:03,000 --> 00:06:05,000
+which is that the build dob job has run.
+
+141
+00:06:05,000 --> 00:06:08,000
+It'll take a minute or so as you can see
+
+142
+00:06:08,000 --> 00:06:11,000
+in order for the scripts to run the install
+
+143
+00:06:11,000 --> 00:06:12,000
+and build scripts to run,
+
+144
+00:06:12,000 --> 00:06:15,000
+but things should have succeeded.
+
+145
+00:06:15,000 --> 00:06:18,000
+Just a quick little update to what you've seen this far.
+
+146
+00:06:18,000 --> 00:06:22,000
+Microsoft continues to update Azure DevOps
+
+147
+00:06:22,000 --> 00:06:24,000
+and because of that, you'll see little changes
+
+148
+00:06:24,000 --> 00:06:28,000
+to the interface in the pipelines especially,
+
+149
+00:06:28,000 --> 00:06:30,000
+and what used to be pipelines
+
+150
+00:06:30,000 --> 00:06:33,000
+and then builds has now changed to pipelines.
+
+151
+00:06:33,000 --> 00:06:36,000
+Pipelines, but everything else should look the same
+
+152
+00:06:36,000 --> 00:06:37,000
+especially when we are connecting
+
+153
+00:06:37,000 --> 00:06:40,000
+to that GitHub repository and creating
+
+154
+00:06:40,000 --> 00:06:42,000
+our build job from there,
+
+155
+00:06:42,000 --> 00:06:46,000
+using that fletters dash lab GitHub repo
+
+156
+00:06:46,000 --> 00:06:50,000
+that you probably forked earlier on in the previous lessons.
+
+157
+00:06:50,000 --> 00:06:53,000
+There is just a little bit of a change also
+
+158
+00:06:53,000 --> 00:06:55,000
+to the buttons that you see up here.
+
+159
+00:06:55,000 --> 00:06:56,000
+There used to be a release button,
+
+160
+00:06:56,000 --> 00:06:59,000
+which is now under this ellipsis,
+
+161
+00:06:59,000 --> 00:07:01,000
+or the more actions drop down here.
+
+162
+00:07:01,000 --> 00:07:04,000
+So if you wanna create your release pipeline right
+
+163
+00:07:04,000 --> 00:07:05,000
+after creating your build,
+
+164
+00:07:05,000 --> 00:07:06,000
+then go ahead and do that.
+
+165
+00:07:06,000 --> 00:07:07,000
+If you click on run new
+
+166
+00:07:07,000 --> 00:07:11,000
+it will just run the Build pipeline once again.
+
+167
+00:07:11,000 --> 00:07:13,000
+In terms of drilling down into some
+
+168
+00:07:13,000 --> 00:07:16,000
+of the log files that are created, you can click there.
+
+169
+00:07:16,000 --> 00:07:19,000
+It used to kind of list them out individually.
+
+170
+00:07:19,000 --> 00:07:21,000
+This is a little bit easier to navigate.
+
+171
+00:07:21,000 --> 00:07:23,000
+So if you wanna see the individual steps
+
+172
+00:07:23,000 --> 00:07:26,000
+and the code that was involved in creating
+
+173
+00:07:26,000 --> 00:07:29,000
+that build job you can click into them
+
+174
+00:07:29,000 --> 00:07:30,000
+and navigate this way,
+
+175
+00:07:30,000 --> 00:07:32,000
+and this is something that's necessary
+
+176
+00:07:32,000 --> 00:07:36,000
+when you run into errors in the build job.
+
+177
+00:07:36,000 --> 00:07:37,000
+To go back, you click on the back.
+
+178
+00:07:37,000 --> 00:07:39,000
+So again, it's pretty straightforward.
+
+179
+00:07:39,000 --> 00:07:43,000
+The other difference you'll see is this environment's node
+
+180
+00:07:43,000 --> 00:07:46,000
+and I'll talk about that in due time.
+
+181
+00:07:46,000 --> 00:07:49,000
+So if you've followed along precisely,
+
+182
+00:07:49,000 --> 00:07:51,000
+and you can if you want to
+
+183
+00:07:51,000 --> 00:07:52,000
+or you can just kind of experiment
+
+184
+00:07:52,000 --> 00:07:54,000
+with your own repositories.
+
+185
+00:07:54,000 --> 00:07:57,000
+You now should click on pipelines,
+
+186
+00:07:57,000 --> 00:07:59,000
+and you should see too, the first one we built
+
+187
+00:07:59,000 --> 00:08:03,000
+the McGuffin, which was essentially that empty repository
+
+188
+00:08:03,000 --> 00:08:05,000
+with the ReadMe file and this new one,
+
+189
+00:08:05,000 --> 00:08:08,000
+which connects to the GitHub repository
+
+190
+00:08:08,000 --> 00:08:12,000
+of fletters dash lab or whatever you've named it
+
+191
+00:08:12,000 --> 00:08:13,000
+on your end.
+
+192
+00:08:13,000 --> 00:08:16,000
+You will also notice that if you return to GitHub
+
+193
+00:08:16,000 --> 00:08:18,000
+you will notice this file.
+
+194
+00:08:18,000 --> 00:08:21,000
+So this file has been placed into the repository.
+
+195
+00:08:21,000 --> 00:08:24,000
+This is your configuration as code
+
+196
+00:08:24,000 --> 00:08:27,000
+and it is part of that GitHub repo.
+
+197
+00:08:27,000 --> 00:08:29,000
+Now, what's next after you have built that code?
+
+198
+00:08:29,000 --> 00:08:31,000
+It is time to deploy that code.
+
+199
+00:08:31,000 --> 00:08:33,000
+It's time to release that code
+
+200
+00:08:33,000 --> 00:08:35,000
+into a production environment.
+

@@ -1,0 +1,808 @@
+1
+00:00:00,000 --> 00:00:02,000
+-: Now, if you followed along exactly,
+
+2
+00:00:02,000 --> 00:00:05,000
+then by the time we create that release pipeline
+
+3
+00:00:05,000 --> 00:00:07,000
+that I've just been walking us through,
+
+4
+00:00:07,000 --> 00:00:09,000
+you get to an error message like this.
+
+5
+00:00:09,000 --> 00:00:10,000
+You see that the deployment,
+
+6
+00:00:10,000 --> 00:00:14,000
+the release pipeline has failed on the deploy.
+
+7
+00:00:14,000 --> 00:00:16,000
+So I'll clean this up before we continue.
+
+8
+00:00:16,000 --> 00:00:19,000
+You don't have to, but you can just make sure
+
+9
+00:00:19,000 --> 00:00:21,000
+that release pipeline is selected
+
+10
+00:00:21,000 --> 00:00:23,000
+and then go up here and then delete it.
+
+11
+00:00:23,000 --> 00:00:24,000
+You can add a comment if you want to.
+
+12
+00:00:24,000 --> 00:00:27,000
+I'm not going to, in this case.
+
+13
+00:00:27,000 --> 00:00:29,000
+Now, why is this happening?
+
+14
+00:00:29,000 --> 00:00:34,000
+It has to do with something that is specific to this repo.
+
+15
+00:00:34,000 --> 00:00:37,000
+And if I go back to the repo, to this flattrees repo
+
+16
+00:00:37,000 --> 00:00:40,000
+I can see this file right here.
+
+17
+00:00:40,000 --> 00:00:43,000
+And this babel.config.js is telling me
+
+18
+00:00:43,000 --> 00:00:48,000
+that this repo is using a Babel JavaScript compiler
+
+19
+00:00:49,000 --> 00:00:50,000
+at build time.
+
+20
+00:00:50,000 --> 00:00:53,000
+And what that does is creating symbolic links
+
+21
+00:00:53,000 --> 00:00:57,000
+which are absolute references that this application
+
+22
+00:00:57,000 --> 00:01:00,000
+is making to other files within the application.
+
+23
+00:01:00,000 --> 00:01:02,000
+So the long and short of it is
+
+24
+00:01:02,000 --> 00:01:04,000
+that when this is building in DevOps,
+
+25
+00:01:04,000 --> 00:01:07,000
+it's creating these references that refer
+
+26
+00:01:07,000 --> 00:01:11,000
+to servers that live in Azure DevOps.
+
+27
+00:01:11,000 --> 00:01:14,000
+Now, when I port the application
+
+28
+00:01:14,000 --> 00:01:16,000
+over to my Azure environment
+
+29
+00:01:16,000 --> 00:01:20,000
+which is gonna be the hosting service for this application
+
+30
+00:01:20,000 --> 00:01:22,000
+it's still pointing to things that live on DevOps.
+
+31
+00:01:22,000 --> 00:01:25,000
+That's the root cause of what's going on.
+
+32
+00:01:25,000 --> 00:01:27,000
+So we're gonna mitigate this.
+
+33
+00:01:27,000 --> 00:01:30,000
+This is gonna be specific to this repo
+
+34
+00:01:30,000 --> 00:01:32,000
+but we're first gonna set up our web app.
+
+35
+00:01:32,000 --> 00:01:35,000
+We're then going to create a service connection
+
+36
+00:01:35,000 --> 00:01:37,000
+and then we're gonna use a customized YAML.
+
+37
+00:01:37,000 --> 00:01:38,000
+Now, the first two you can use
+
+38
+00:01:38,000 --> 00:01:40,000
+for almost any deployment scenario.
+
+39
+00:01:40,000 --> 00:01:41,000
+And in fact, I'll show you
+
+40
+00:01:41,000 --> 00:01:43,000
+some different deployment scenarios
+
+41
+00:01:43,000 --> 00:01:47,000
+as we continue on in this section of the course.
+
+42
+00:01:47,000 --> 00:01:49,000
+But for now, if you haven't already,
+
+43
+00:01:49,000 --> 00:01:53,000
+go to Azure and create a resource.
+
+44
+00:01:53,000 --> 00:01:54,000
+So the first step here is
+
+45
+00:01:54,000 --> 00:01:55,000
+that you're gonna create that web app
+
+46
+00:01:55,000 --> 00:01:59,000
+that is going to be the host for the application.
+
+47
+00:01:59,000 --> 00:02:03,000
+So select your subscription, select the resource group
+
+48
+00:02:03,000 --> 00:02:07,000
+that you want to host your application in.
+
+49
+00:02:07,000 --> 00:02:08,000
+This is the important one,
+
+50
+00:02:08,000 --> 00:02:11,000
+to give your web app a unique name.
+
+51
+00:02:13,000 --> 00:02:16,000
+So we'll see if a unique web app name is available,
+
+52
+00:02:16,000 --> 00:02:19,000
+and it is, and the runtime stack, you should be able to
+
+53
+00:02:19,000 --> 00:02:24,000
+select node 12 LTS, that's long term support.
+
+54
+00:02:24,000 --> 00:02:26,000
+If you need to know, you don't need to know
+
+55
+00:02:26,000 --> 00:02:30,000
+but that should work for the configuration
+
+56
+00:02:30,000 --> 00:02:31,000
+of the runtime stack.
+
+57
+00:02:31,000 --> 00:02:35,000
+The region and the plan, I'm gonna leave up to you.
+
+58
+00:02:35,000 --> 00:02:37,000
+You're gonna select a region and a plan
+
+59
+00:02:37,000 --> 00:02:39,000
+that is appropriate to your situation.
+
+60
+00:02:39,000 --> 00:02:42,000
+You can probably get away with hosting this on a free plan
+
+61
+00:02:42,000 --> 00:02:46,000
+but I have chosen to use like the tier above that.
+
+62
+00:02:46,000 --> 00:02:48,000
+So it's a basic plan.
+
+63
+00:02:48,000 --> 00:02:49,000
+It costs a little bit a month,
+
+64
+00:02:49,000 --> 00:02:52,000
+but it doesn't cost that much per month.
+
+65
+00:02:52,000 --> 00:02:54,000
+Now, if you're not familiar with some of these concepts
+
+66
+00:02:54,000 --> 00:02:59,000
+I highly recommend that you also add Azure Fundamentals
+
+67
+00:02:59,000 --> 00:03:01,000
+to your training mix.
+
+68
+00:03:01,000 --> 00:03:05,000
+I've got a course that maps to the certification objectives
+
+69
+00:03:05,000 --> 00:03:09,000
+for the AZ900 exam, and it provides a great overview
+
+70
+00:03:09,000 --> 00:03:11,000
+of the infrastructure
+
+71
+00:03:11,000 --> 00:03:15,000
+that you can configure on the cloud to host this web app
+
+72
+00:03:15,000 --> 00:03:18,000
+or host the computing services
+
+73
+00:03:18,000 --> 00:03:21,000
+the computing needs of entire enterprises.
+
+74
+00:03:21,000 --> 00:03:22,000
+So I'll cancel out of this.
+
+75
+00:03:22,000 --> 00:03:24,000
+You're gonna review and create
+
+76
+00:03:24,000 --> 00:03:27,000
+to create this web app resource.
+
+77
+00:03:27,000 --> 00:03:31,000
+But the one I've got is I'll go back to the home
+
+78
+00:03:31,000 --> 00:03:36,000
+and it's in this resource group and it's testgame-bc.
+
+79
+00:03:36,000 --> 00:03:38,000
+And by the way, if you have something already
+
+80
+00:03:38,000 --> 00:03:42,000
+you can always reconfigure it on the configuration tab.
+
+81
+00:03:42,000 --> 00:03:45,000
+You can change the pricing tier
+
+82
+00:03:45,000 --> 00:03:49,000
+and scale it up or scale it out, you would scale it up.
+
+83
+00:03:49,000 --> 00:03:51,000
+That's actually also how you scale it down.
+
+84
+00:03:51,000 --> 00:03:52,000
+But you would click on scale up
+
+85
+00:03:52,000 --> 00:03:54,000
+to choose from different plans.
+
+86
+00:03:54,000 --> 00:03:57,000
+So there's the basic plan that I was talking about earlier.
+
+87
+00:03:57,000 --> 00:04:00,000
+And then on the configuration tab is where I can go
+
+88
+00:04:00,000 --> 00:04:04,000
+and set the parameters on the general settings.
+
+89
+00:04:04,000 --> 00:04:06,000
+So on this one I've got node 10.
+
+90
+00:04:06,000 --> 00:04:07,000
+Yeah, that should work, too,
+
+91
+00:04:07,000 --> 00:04:10,000
+but I'll change it to node LTS and save it.
+
+92
+00:04:10,000 --> 00:04:12,000
+And I don't need a startup command.
+
+93
+00:04:12,000 --> 00:04:14,000
+All right, so that should be step one.
+
+94
+00:04:14,000 --> 00:04:16,000
+Now, step two is gonna look like this.
+
+95
+00:04:16,000 --> 00:04:18,000
+In the project settings
+
+96
+00:04:18,000 --> 00:04:20,000
+you're just gonna create a connection
+
+97
+00:04:20,000 --> 00:04:24,000
+between DevOps and your environment.
+
+98
+00:04:24,000 --> 00:04:27,000
+And in this case here, the environment is Azure.
+
+99
+00:04:27,000 --> 00:04:28,000
+From the project settings
+
+100
+00:04:28,000 --> 00:04:31,000
+I'm gonna click on service Connections.
+
+101
+00:04:31,000 --> 00:04:33,000
+Now, I've already got this service connection that I need
+
+102
+00:04:33,000 --> 00:04:34,000
+but what you'll do,
+
+103
+00:04:34,000 --> 00:04:37,000
+is you'll create a new service connection.
+
+104
+00:04:37,000 --> 00:04:40,000
+And now you're gonna click on Azure Resource Manager.
+
+105
+00:04:40,000 --> 00:04:45,000
+Again, you can see that you can preconfigure connections
+
+106
+00:04:45,000 --> 00:04:48,000
+to lots and lots of different services.
+
+107
+00:04:48,000 --> 00:04:51,000
+But the one that's gonna help us publish this web app
+
+108
+00:04:51,000 --> 00:04:52,000
+is Azure Resource Manager.
+
+109
+00:04:52,000 --> 00:04:54,000
+Click on Next.
+
+110
+00:04:54,000 --> 00:04:57,000
+You're going to probably use a service principle automatic.
+
+111
+00:04:57,000 --> 00:05:00,000
+That's the recommended one that works in most scenarios.
+
+112
+00:05:00,000 --> 00:05:02,000
+And what that essentially means as you click
+
+113
+00:05:02,000 --> 00:05:06,000
+through next is that you give the Service Connection a name
+
+114
+00:05:06,000 --> 00:05:09,000
+and you specify the subscription.
+
+115
+00:05:09,000 --> 00:05:11,000
+Once you've selected the subscription
+
+116
+00:05:11,000 --> 00:05:12,000
+you'll select the resource group.
+
+117
+00:05:12,000 --> 00:05:15,000
+So you'll select from possibly
+
+118
+00:05:15,000 --> 00:05:17,000
+multiple resource group, wherever the web app
+
+119
+00:05:17,000 --> 00:05:19,000
+that you've configured lives.
+
+120
+00:05:19,000 --> 00:05:20,000
+And then the important thing is
+
+121
+00:05:20,000 --> 00:05:23,000
+that you will give the Service Connection a name.
+
+122
+00:05:23,000 --> 00:05:25,000
+So you'll need to remember that name
+
+123
+00:05:25,000 --> 00:05:28,000
+because you'll use that as you build the YAML file.
+
+124
+00:05:28,000 --> 00:05:30,000
+So I'm gonna close out of this
+
+125
+00:05:30,000 --> 00:05:33,000
+'cause I've already got the connection configured
+
+126
+00:05:33,000 --> 00:05:35,000
+that I'm going to use.
+
+127
+00:05:35,000 --> 00:05:38,000
+That's gonna let me get the build that I use
+
+128
+00:05:38,000 --> 00:05:43,000
+in Azure DevOps and get that over to Microsoft Azure.
+
+129
+00:05:43,000 --> 00:05:46,000
+Now, when it comes to actually creating the pipeline,
+
+130
+00:05:46,000 --> 00:05:49,000
+I'm going to go back to pipelines
+
+131
+00:05:49,000 --> 00:05:50,000
+and click on pipelines here.
+
+132
+00:05:50,000 --> 00:05:53,000
+Even though this will end up being a released pipeline
+
+133
+00:05:53,000 --> 00:05:54,000
+I'm gonna build the whole thing all
+
+134
+00:05:54,000 --> 00:05:57,000
+at once by clicking on pipelines.
+
+135
+00:05:57,000 --> 00:06:00,000
+So I'm gonna click on New Pipeline here to get started.
+
+136
+00:06:00,000 --> 00:06:03,000
+The code is going to live in Azure Repos git.
+
+137
+00:06:03,000 --> 00:06:06,000
+We know what code we're going to release by now.
+
+138
+00:06:06,000 --> 00:06:07,000
+Flattress like a Boss.
+
+139
+00:06:07,000 --> 00:06:10,000
+Now this is going to be a node JS app,
+
+140
+00:06:10,000 --> 00:06:14,000
+and really, you can select either of the top two here
+
+141
+00:06:14,000 --> 00:06:15,000
+because you're gonna end up
+
+142
+00:06:15,000 --> 00:06:19,000
+replacing the YAML pipeline that is created.
+
+143
+00:06:19,000 --> 00:06:24,000
+So Microsoft is going to suggest this as the Build pipeline
+
+144
+00:06:24,000 --> 00:06:26,000
+but instead you're gonna use this one
+
+145
+00:06:26,000 --> 00:06:31,000
+and I'll leave this of course, attached to this lesson.
+
+146
+00:06:31,000 --> 00:06:33,000
+And all you have to do is select everything
+
+147
+00:06:33,000 --> 00:06:37,000
+and then copy and then paste it.
+
+148
+00:06:37,000 --> 00:06:39,000
+So there we go.
+
+149
+00:06:39,000 --> 00:06:42,000
+Now, once this code is pasted into your YAML file,
+
+150
+00:06:42,000 --> 00:06:44,000
+go back up to the top and you'll notice
+
+151
+00:06:44,000 --> 00:06:46,000
+that the top part is the same.
+
+152
+00:06:46,000 --> 00:06:48,000
+The variables is what you will change.
+
+153
+00:06:48,000 --> 00:06:51,000
+You will change this to your service connection name
+
+154
+00:06:51,000 --> 00:06:54,000
+your Lennox app, your Azure resource group
+
+155
+00:06:54,000 --> 00:06:56,000
+and then this and that are gonna be the same.
+
+156
+00:06:56,000 --> 00:06:57,000
+The web app name
+
+157
+00:06:57,000 --> 00:06:59,000
+and the environment name are going to be the same.
+
+158
+00:06:59,000 --> 00:07:01,000
+You'll make those four edits.
+
+159
+00:07:01,000 --> 00:07:03,000
+And then I'll also talk about
+
+160
+00:07:03,000 --> 00:07:06,000
+what's going on in this YAML file.
+
+161
+00:07:06,000 --> 00:07:09,000
+So once those four variables are set
+
+162
+00:07:09,000 --> 00:07:11,000
+let's just take a peek at what's going on.
+
+163
+00:07:11,000 --> 00:07:13,000
+What is the YAML file telling us to do
+
+164
+00:07:13,000 --> 00:07:15,000
+or telling DevOps to do?
+
+165
+00:07:15,000 --> 00:07:19,000
+One of the significant things that it's saying here is this,
+
+166
+00:07:19,000 --> 00:07:20,000
+this command here is significant
+
+167
+00:07:20,000 --> 00:07:24,000
+'cause it's doing the build during deployment.
+
+168
+00:07:24,000 --> 00:07:27,000
+So this app setting is known as a flag.
+
+169
+00:07:27,000 --> 00:07:31,000
+It's recognized as an app setting in Azure.
+
+170
+00:07:31,000 --> 00:07:33,000
+So this thing, again, is significant.
+
+171
+00:07:33,000 --> 00:07:35,000
+It's gonna be specific to this build
+
+172
+00:07:35,000 --> 00:07:37,000
+although it may affect some repos
+
+173
+00:07:37,000 --> 00:07:39,000
+that you might be working on.
+
+174
+00:07:39,000 --> 00:07:43,000
+But what it's essentially saying is hold off on the creation
+
+175
+00:07:43,000 --> 00:07:45,000
+of the actual application, the build of the app
+
+176
+00:07:45,000 --> 00:07:50,000
+until all of the code gets over to its destination.
+
+177
+00:07:50,000 --> 00:07:52,000
+So now this is the part where we're building
+
+178
+00:07:52,000 --> 00:07:53,000
+we're just taking all the code
+
+179
+00:07:53,000 --> 00:07:55,000
+we're putting it into a big .zip file.
+
+180
+00:07:55,000 --> 00:07:57,000
+Now we're taking that .zip file
+
+181
+00:07:57,000 --> 00:08:01,000
+and we are placing it on our destination location.
+
+182
+00:08:01,000 --> 00:08:03,000
+So there's the destination
+
+183
+00:08:03,000 --> 00:08:06,000
+there's the variable that we've entered in up here
+
+184
+00:08:06,000 --> 00:08:08,000
+and we're just taking that .zip file
+
+185
+00:08:08,000 --> 00:08:11,000
+and we're getting it over to our Azure web app.
+
+186
+00:08:11,000 --> 00:08:14,000
+And then we are building the web app.
+
+187
+00:08:14,000 --> 00:08:19,000
+So that's what's going on with this YAML file.
+
+188
+00:08:19,000 --> 00:08:20,000
+And when you are ready, go ahead
+
+189
+00:08:20,000 --> 00:08:23,000
+and click on Save and Run Commit message.
+
+190
+00:08:23,000 --> 00:08:25,000
+If you'd like, you can edit it if you like.
+
+191
+00:08:25,000 --> 00:08:26,000
+I'm not going to do that
+
+192
+00:08:26,000 --> 00:08:29,000
+but now I'm gonna click on Save and Run.
+
+193
+00:08:29,000 --> 00:08:32,000
+Now before I wrap things up, what is significant is
+
+194
+00:08:32,000 --> 00:08:36,000
+that you've got this archive stage and the deploy stage.
+
+195
+00:08:36,000 --> 00:08:39,000
+So you've got essentially the build
+
+196
+00:08:39,000 --> 00:08:42,000
+and the release combined into one YAML file.
+
+197
+00:08:42,000 --> 00:08:46,000
+And that's why I think Microsoft has stopped
+
+198
+00:08:46,000 --> 00:08:49,000
+having a build pipeline and a release pipeline
+
+199
+00:08:49,000 --> 00:08:52,000
+as separate objects because sometimes you can just
+
+200
+00:08:52,000 --> 00:08:56,000
+create a single YAML file that defines everything.
+
+201
+00:08:56,000 --> 00:08:57,000
+All right, so this will take several minutes
+
+202
+00:08:57,000 --> 00:09:01,000
+and we'll come back with a quick wrap up in the next lesson.
+

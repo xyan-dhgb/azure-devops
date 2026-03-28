@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:01,000
+Giảng viên: Xin chào và chào mừng
+
+2
+00:00:01,000 --> 00:00:04,000
+đến với khóa học này về các khái niệm cơ bản của Azure DevOps.
+
+3
+00:00:04,000 --> 00:00:05,000
+Tôi là Brian.
+
+4
+00:00:05,000 --> 00:00:07,000
+Tôi đã làm công việc giảng dạy, viết lách và quản trị
+
+5
+00:00:07,000 --> 00:00:11,000
+trong gần 20 năm cho các công ty lớn và nhỏ,
+
+6
+00:00:11,000 --> 00:00:12,000
+và tôi sẽ là người hướng dẫn của bạn
+
+7
+00:00:12,000 --> 00:00:15,000
+khi chúng ta khám phá DevOps trên Microsoft Azure.
+
+8
+00:00:15,000 --> 00:00:18,000
+Nói một cách đơn giản, DevOps là một tập hợp các khái niệm
+
+9
+00:00:18,000 --> 00:00:22,000
+và thực tiễn đưa phần mềm ra thế giới.
+
+10
+00:00:22,000 --> 00:00:24,000
+Trên thực tế, tôi có một bài học riêng, nơi chúng ta sẽ định nghĩa DevOps
+
+11
+00:00:24,000 --> 00:00:26,000
+chi tiết hơn, và tôi sẽ nói
+
+12
+00:00:26,000 --> 00:00:29,000
+về lý do tại sao điều đó lại quan trọng với bạn.
+
+13
+00:00:29,000 --> 00:00:32,000
+Nói về bạn, đây là một khóa học về các khái niệm cơ bản của DevOps.
+
+14
+00:00:32,000 --> 00:00:34,000
+Vì vậy, khóa học này là hoàn hảo nếu bạn mới
+
+15
+00:00:34,000 --> 00:00:36,000
+làm quen với các khái niệm và thực tiễn DevOps,
+
+16
+00:00:36,000 --> 00:00:39,000
+hoặc nếu bạn đã được giới thiệu về một số thuật ngữ
+
+17
+00:00:39,000 --> 00:00:40,000
+nhưng muốn trải nghiệm DevOps
+
+18
+00:00:40,000 --> 00:00:44,000
+trong thực tế trên thế giới Microsoft Azure.
+
+19
+00:00:44,000 --> 00:00:47,000
+Nói tóm lại, đây là khóa học mà tôi ước mình đã tìm thấy
+
+20
+00:00:47,000 --> 00:00:50,000
+khi lần đầu tiên nghe đến thuật ngữ DevOps.
+
+21
+00:00:50,000 --> 00:00:50,000
+Vì vậy, khi chúng ta bắt đầu,
+
+22
+00:00:50,000 --> 00:00:54,000
+hãy để tôi chia sẻ thêm một chút về những gì sắp tới.
+
+23
+00:00:54,000 --> 00:00:57,000
+Thứ nhất, nếu bạn mới làm quen với DevOps, không sao cả.
+
+24
+00:00:57,000 --> 00:01:00,000
+Như tôi vừa đề cập, có rất nhiều thuật ngữ kỹ thuật
+
+25
+00:01:00,000 --> 00:01:03,000
+trong thế giới DevOps, nhưng tôi sẽ giải thích các khái niệm này
+
+26
+00:01:03,000 --> 00:01:06,000
+khi chúng ta đi qua và vào thời điểm chúng cần thiết.
+
+27
+00:01:06,000 --> 00:01:09,000
+Thứ hai, chúng ta sẽ học thông qua các bài tập thực hành.
+
+28
+00:01:09,000 --> 00:01:11,000
+Cuối khóa học này, bạn sẽ tạo ra một dự án
+
+29
+00:01:11,000 --> 00:01:14,000
+và đã triển khai một ứng dụng đơn giản khởi chạy
+
+30
+00:01:14,000 --> 00:01:17,000
+một trò chơi trong trình duyệt web, và nếu bạn từng sở hữu
+
+31
+00:01:17,000 --> 00:01:19,000
+một chiếc Nintendo Game Boy khi còn nhỏ, giống như tôi,
+
+32
+00:01:19,000 --> 00:01:21,000
+bạn có thể đã quen thuộc với trò chơi này.
+
+33
+00:01:21,000 --> 00:01:23,000
+Thứ ba, bởi vì hai điểm đầu tiên này,
+
+34
+00:01:23,000 --> 00:01:26,000
+khóa học này có thể đóng vai trò là một phần chuẩn bị cho bài kiểm tra
+
+35
+00:01:26,000 --> 00:01:31,000
+cho kỳ thi chứng chỉ Microsoft AZ-400.
+
+36
+00:01:31,000 --> 00:01:34,000
+Bây giờ, với ba điều đó trong tâm trí, hãy bắt đầu ngay.
+
+37
+00:01:34,000 --> 00:01:36,000
+Trên thực tế, trong bài học tiếp theo, chúng ta sẽ thiết lập
+
+38
+00:01:36,000 --> 00:01:39,000
+một tổ chức Azure DevOps, điều này sẽ tạo ra
+
+39
+00:01:39,000 --> 00:01:42,000
+môi trường phòng lab của chúng ta cho phần còn lại của khóa học.
+
+40
+00:01:42,000 --> 00:01:44,000
+Thấy chưa, tôi đã nói với bạn là nó thực hành mà.
+
+41
+00:01:44,000 --> 00:01:48,000
+Được rồi, đến lúc cấu hình DevOps trong Azure.
+
+42
+00:01:48,000 --> 00:01:49,000
+Hẹn gặp lại các bạn bên trong.

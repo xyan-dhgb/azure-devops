@@ -1,0 +1,375 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Trong phần này của khóa học,
+
+2
+00:00:04,000 --> 00:00:06,000
+chúng ta sẽ tìm hiểu về Azure Boards.
+
+3
+00:00:06,000 --> 00:00:07,000
+Và như bạn đã học trước đó,
+
+4
+00:00:07,000 --> 00:00:09,000
+đây là nơi bạn sẽ lên kế hoạch
+
+5
+00:00:09,000 --> 00:00:12,000
+và theo dõi công việc cần làm.
+
+6
+00:00:12,000 --> 00:00:14,000
+Vì vậy, nếu điều đó nghe giống như một danh sách việc cần làm,
+
+7
+00:00:14,000 --> 00:00:16,000
+thì thực sự, bạn đã đúng.
+
+8
+00:00:16,000 --> 00:00:21,000
+Azure Board về cơ bản là một danh sách việc cần làm ưu tiên cao cấp
+
+9
+00:00:21,000 --> 00:00:24,000
+và hầu hết các tổ chức đều đề cập đến các mục
+
+10
+00:00:24,000 --> 00:00:25,000
+mà họ đưa vào danh sách việc cần làm của họ,
+
+11
+00:00:25,000 --> 00:00:27,000
+họ gọi chúng là stories.
+
+12
+00:00:27,000 --> 00:00:30,000
+Vì vậy, một story chỉ là một cách cụ thể
+
+13
+00:00:30,000 --> 00:00:33,000
+để diễn đạt và định dạng một mục việc cần làm.
+
+14
+00:00:33,000 --> 00:00:36,000
+Vì vậy, khi chúng ta bắt đầu tạo Azure Boards của mình,
+
+15
+00:00:36,000 --> 00:00:39,000
+chúng ta sẽ gặp một trong năm thành phần của Azure Boards.
+
+16
+00:00:39,000 --> 00:00:42,000
+Chúng sẽ là các work items, các board,
+
+17
+00:00:42,000 --> 00:00:46,000
+backlogs, sprints và dashboards.
+
+18
+00:00:46,000 --> 00:00:48,000
+Vì vậy, chúng ta sẽ bắt đầu tạo các board
+
+19
+00:00:48,000 --> 00:00:51,000
+và điền các mục việc cần làm đầu tiên của chúng ta vào các board đó
+
+20
+00:00:51,000 --> 00:00:53,000
+trong bài học tiếp theo.
+
+21
+00:00:53,000 --> 00:00:55,000
+Nhưng khi chúng ta bắt đầu,
+
+22
+00:00:55,000 --> 00:00:58,000
+và như đã đề cập trước đó, khi chúng ta tạo cái này,
+
+23
+00:00:58,000 --> 00:01:03,000
+chúng ta sẽ chọn từ một trong bốn quy trình làm việc chính thức.
+
+24
+00:01:03,000 --> 00:01:05,000
+Và đây là tên của các quy trình đó.
+
+25
+00:01:05,000 --> 00:01:10,000
+Basic, Agile, Scrum và một cái được gọi là CMMI,
+
+26
+00:01:10,000 --> 00:01:13,000
+hoặc Capability Maturity Model Integration.
+
+27
+00:01:13,000 --> 00:01:16,000
+Hiện tại, định nghĩa đầy đủ về từng quy trình làm việc này
+
+28
+00:01:16,000 --> 00:01:18,000
+nằm ngoài phạm vi của khóa học.
+
+29
+00:01:18,000 --> 00:01:22,000
+Đây là một khóa học về DevOps chứ không phải là một khóa học về Agile,
+
+30
+00:01:22,000 --> 00:01:26,000
+mặc dù hai lĩnh vực này có liên quan khá chặt chẽ.
+
+31
+00:01:26,000 --> 00:01:29,000
+Vì vậy, tôi sẽ đính kèm một hướng dẫn tham khảo cho bài học này
+
+32
+00:01:29,000 --> 00:01:30,000
+nơi bạn có thể tìm hiểu sâu hơn một chút
+
+33
+00:01:30,000 --> 00:01:35,000
+về các thuật ngữ như Agile, Scrum và thậm chí cả CMMI.
+
+34
+00:01:36,000 --> 00:01:37,000
+Trong khóa học này,
+
+35
+00:01:37,000 --> 00:01:39,000
+chúng ta sẽ sử dụng quy trình làm việc Basic,
+
+36
+00:01:39,000 --> 00:01:42,000
+và một lý do là vì nó là mặc định
+
+37
+00:01:42,000 --> 00:01:45,000
+và cũng là đơn giản nhất để triển khai
+
+38
+00:01:45,000 --> 00:01:48,000
+và đơn giản nhất để hầu hết mọi người hiểu,
+
+39
+00:01:48,000 --> 00:01:50,000
+đặc biệt là nếu họ đang chuyển đổi
+
+40
+00:01:50,000 --> 00:01:54,000
+sang triển khai DevOps trong tổ chức của họ.
+
+41
+00:01:54,000 --> 00:01:56,000
+Vì vậy, quy trình Basic
+
+42
+00:01:56,000 --> 00:02:01,000
+hoặc quy trình làm việc Basic chỉ bao gồm ba mục.
+
+43
+00:02:01,000 --> 00:02:03,000
+Có thứ bạn định nghĩa, một story bạn định nghĩa,
+
+44
+00:02:03,000 --> 00:02:06,000
+và nó nằm trong cột to-do,
+
+45
+00:02:06,000 --> 00:02:09,000
+nó đang được thực hiện (doing), bạn đang làm việc trên story đó,
+
+46
+00:02:09,000 --> 00:02:11,000
+hoặc nó đã hoàn thành (done).
+
+47
+00:02:11,000 --> 00:02:14,000
+Vì vậy, đó không phải là một khái niệm quá khó để nắm bắt.
+
+48
+00:02:14,000 --> 00:02:17,000
+Vì vậy, đó là thứ chúng ta sẽ làm việc trong khóa học này.
+
+49
+00:02:17,000 --> 00:02:20,000
+Bây giờ, quay trở lại tổ chức Azure DevOps của tôi,
+
+50
+00:02:20,000 --> 00:02:23,000
+và tại bản tóm tắt dự án đang hoạt động
+
+51
+00:02:23,000 --> 00:02:24,000
+mà chúng ta sẽ làm việc,
+
+52
+00:02:24,000 --> 00:02:27,000
+tôi muốn cho bạn thấy một tùy chọn mà bạn có
+
+53
+00:02:27,000 --> 00:02:28,000
+sau khi bạn đã tạo
+
+54
+00:02:28,000 --> 00:02:31,000
+hoặc thậm chí trước khi bạn tạo dự án tiếp theo của mình,
+
+55
+00:02:31,000 --> 00:02:33,000
+đó là bạn có thể đi tới Project Settings
+
+56
+00:02:33,000 --> 00:02:34,000
+ở dưới cùng này.
+
+57
+00:02:34,000 --> 00:02:36,000
+Vì vậy, nếu bạn nhấp vào Project Settings,
+
+58
+00:02:36,000 --> 00:02:38,000
+bạn sẽ thấy chi tiết dự án
+
+59
+00:02:38,000 --> 00:02:40,000
+cho dự án bạn đang làm việc
+
+60
+00:02:40,000 --> 00:02:43,000
+và bạn thấy quy trình ở đây là Basic.
+
+61
+00:02:43,000 --> 00:02:45,000
+Vì vậy, từ đây, bạn không chỉ có thể xem lại
+
+62
+00:02:45,000 --> 00:02:47,000
+và thực hiện một số thay đổi, ví dụ,
+
+63
+00:02:47,000 --> 00:02:49,000
+về khả năng hiển thị của dự án,
+
+64
+00:02:49,000 --> 00:02:52,000
+hoặc bạn có thể bật và tắt các dịch vụ khác nhau
+
+65
+00:02:52,000 --> 00:02:54,000
+được sử dụng cho dự án này.
+
+66
+00:02:54,000 --> 00:02:56,000
+Hãy nhớ ví dụ về Nordstrom từ trước đó
+
+67
+00:02:56,000 --> 00:02:59,000
+nơi họ đang sử dụng một số thực hành DevOps
+
+68
+00:02:59,000 --> 00:03:02,000
+trong những việc không nhất thiết liên quan đến mã.
+
+69
+00:03:02,000 --> 00:03:05,000
+Chà, có lẽ bạn muốn tắt một số dịch vụ này
+
+70
+00:03:05,000 --> 00:03:07,000
+cho một dự án cụ thể.
+
+71
+00:03:07,000 --> 00:03:10,000
+Và chúng ta sẽ để tất cả chúng được bật ở đây.
+
+72
+00:03:10,000 --> 00:03:12,000
+Và chúng ta sẽ nhấp vào Basic.
+
+73
+00:03:12,000 --> 00:03:13,000
+Và tôi sẽ chỉ cho bạn nhanh chóng
+
+74
+00:03:13,000 --> 00:03:16,000
+trước khi chúng ta kết thúc bài học này, cách thay đổi mặc định.
+
+75
+00:03:16,000 --> 00:03:18,000
+Đây là một số loại work item
+
+76
+00:03:18,000 --> 00:03:22,000
+mà bạn sẽ có thể thêm vào quy trình làm việc Basic.
+
+77
+00:03:22,000 --> 00:03:25,000
+Khi bạn ở đây, cuộn xuống,
+
+78
+00:03:25,000 --> 00:03:29,000
+và bạn sẽ thấy dưới Boards, bạn thấy quy trình này.
+
+79
+00:03:29,000 --> 00:03:32,000
+Nhấp vào đó, và nó sẽ đưa bạn đến đây.
+
+80
+00:03:32,000 --> 00:03:34,000
+Nó chỉ đưa bạn lên một cấp
+
+81
+00:03:34,000 --> 00:03:38,000
+trong hệ thống phân cấp mà bạn đã nhấp qua ở đây.
+
+82
+00:03:38,000 --> 00:03:39,000
+Nhưng đây là nơi bạn có tất cả các quy trình
+
+83
+00:03:39,000 --> 00:03:43,000
+như Basic, Agile, Scrum và CMMI.
+
+84
+00:03:43,000 --> 00:03:45,000
+Vì vậy, bạn nhận được một định nghĩa nhỏ ở đây
+
+85
+00:03:45,000 --> 00:03:49,000
+về các mẫu quy trình làm việc này.
+
+86
+00:03:49,000 --> 00:03:50,000
+Nhưng nếu bạn muốn thay đổi bất kỳ quy trình nào trong số chúng,
+
+87
+00:03:50,000 --> 00:03:54,000
+nếu bạn đang làm việc trong một môi trường Agile và bạn muốn đặt cái này
+
+88
+00:03:54,000 --> 00:03:57,000
+làm quy trình mặc định cho bất kỳ dự án mới nào,
+
+89
+00:03:57,000 --> 00:04:00,000
+bạn chắc chắn có thể thực hiện điều đó ngay từ đây.
+
+90
+00:04:00,000 --> 00:04:04,000
+Nhưng một lần nữa, đừng quên tham khảo hướng dẫn tham khảo
+
+91
+00:04:04,000 --> 00:04:08,000
+để có thêm định nghĩa về Agile, Scrum và CMMI.
+
+92
+00:04:08,000 --> 00:04:10,000
+Hiện tại, chúng ta đang sử dụng Basic
+
+93
+00:04:10,000 --> 00:04:14,000
+và chúng ta sẽ bắt đầu cấu hình một nhóm DevOps
+
+94
+00:04:14,000 --> 00:04:17,000
+và bảng DevOps đầu tiên của chúng ta trong bài học tiếp theo.

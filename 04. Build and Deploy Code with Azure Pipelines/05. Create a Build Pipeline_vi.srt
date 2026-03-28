@@ -1,0 +1,547 @@
+1
+00:00:02,000 --> 00:00:03,000
+: Trong bài học này, chúng ta sẽ xem
+
+2
+00:00:03,000 --> 00:00:05,000
+xét một số thao tác nhấp nút
+
+3
+00:00:05,000 --> 00:00:07,000
+liên quan đến việc tạo một pipeline.
+
+4
+00:00:07,000 --> 00:00:11,000
+Và tôi sẽ bắt đầu với dự án rất đơn giản này,
+
+5
+00:00:11,000 --> 00:00:14,000
+thứ mà về cơ bản chỉ có một tệp README bên trong.
+
+6
+00:00:14,000 --> 00:00:17,000
+Và tôi sẽ sử dụng nó để xây dựng một pipeline.
+
+7
+00:00:17,000 --> 00:00:20,000
+Vì vậy, tôi có thể điều hướng đến đây tới các pipeline,
+
+8
+00:00:20,000 --> 00:00:21,000
+và khi tôi nhấp vào đó,
+
+9
+00:00:21,000 --> 00:00:24,000
+tôi muốn đảm bảo và điều hướng đến phần build.
+
+10
+00:00:24,000 --> 00:00:28,000
+Vì vậy, chúng ta sẽ thấy điều này lần đầu tiên chúng ta sử dụng Azure pipelines,
+
+11
+00:00:28,000 --> 00:00:30,000
+không có pipeline nào được tìm thấy,
+
+12
+00:00:30,000 --> 00:00:32,000
+và vì vậy chúng ta sẽ tạo một cái mới
+
+13
+00:00:32,000 --> 00:00:34,000
+bằng cách nhấp vào new pipeline.
+
+14
+00:00:34,000 --> 00:00:36,000
+Vì vậy, hãy lưu ý ở đây rằng bạn về cơ bản chỉ đang từng bước
+
+15
+00:00:36,000 --> 00:00:38,000
+thực hiện một trình hướng dẫn cấu hình
+
+16
+00:00:38,000 --> 00:00:40,000
+khi bạn tạo pipeline build.
+
+17
+00:00:40,000 --> 00:00:43,000
+Và điều đầu tiên bạn được hỏi là, mã của bạn ở đâu?
+
+18
+00:00:43,000 --> 00:00:47,000
+Vì vậy, ở đây chúng tôi nhấn mạnh rằng mã có thể nằm ở bất kỳ đâu.
+
+19
+00:00:47,000 --> 00:00:50,000
+Không có câu trả lời đúng hoặc sai duy nhất.
+
+20
+00:00:50,000 --> 00:00:52,000
+Với Azure DevOps, nó tích hợp
+
+21
+00:00:52,000 --> 00:00:54,000
+với rất nhiều công cụ hiện có.
+
+22
+00:00:54,000 --> 00:00:57,000
+Vì vậy, cho đến nay, chúng ta đã làm việc với mã nằm
+
+23
+00:00:57,000 --> 00:01:01,000
+trong Azure Repos Git, và chúng ta đã lấy nó.
+
+24
+00:01:01,000 --> 00:01:03,000
+Một trong những điểm bắt đầu chúng tôi đã sử dụng
+
+25
+00:01:03,000 --> 00:01:04,000
+là chúng tôi đã tạo từ đầu.
+
+26
+00:01:04,000 --> 00:01:07,000
+Một cái khác là chúng tôi đã sao chép mã
+
+27
+00:01:07,000 --> 00:01:10,000
+tồn tại trong một kho lưu trữ GitHub.
+
+28
+00:01:10,000 --> 00:01:12,000
+Nhưng hãy lưu ý rằng mã của bạn không nhất thiết phải nằm ở đây,
+
+29
+00:01:12,000 --> 00:01:16,000
+nó có thể nằm trong Bitbucket, nó có thể nằm trong GitHub.
+
+30
+00:01:16,000 --> 00:01:18,000
+Vì vậy, như tôi đã đề cập trước đây,
+
+31
+00:01:18,000 --> 00:01:23,000
+bạn không nhất thiết phải triển khai một phương pháp DevOps
+
+32
+00:01:23,000 --> 00:01:26,000
+hoặc một khuôn khổ DevOps bằng cách thực hiện tất cả các bước
+
+33
+00:01:26,000 --> 00:01:29,000
+mà chúng ta đã thực hiện trong khóa học này.
+
+34
+00:01:29,000 --> 00:01:31,000
+Bạn có thể bắt đầu chỉ bằng cách xây dựng một pipeline
+
+35
+00:01:31,000 --> 00:01:33,000
+từ mã hiện có, và bắt đầu
+
+36
+00:01:33,000 --> 00:01:36,000
+hành trình Azure DevOps của bạn theo cách đó.
+
+37
+00:01:36,000 --> 00:01:40,000
+Dù sao đi nữa, có một tham chiếu thường xuyên đến YAML ở đây.
+
+38
+00:01:40,000 --> 00:01:42,000
+Và ngay cả ở đây, bạn thấy
+
+39
+00:01:42,000 --> 00:01:45,000
+trình soạn thảo cổ điển, pipeline không có YAML.
+
+40
+00:01:45,000 --> 00:01:48,000
+Vì vậy, thực sự, để hiểu đầy đủ những gì đang diễn ra,
+
+41
+00:01:48,000 --> 00:01:51,000
+bạn phải biết một chút về tệp YAML là gì.
+
+42
+00:01:51,000 --> 00:01:54,000
+Và vì đây là khóa học cơ bản về DevOps,
+
+43
+00:01:54,000 --> 00:01:56,000
+tôi sẽ định nghĩa nó rất ngắn gọn ở đây.
+
+44
+00:01:56,000 --> 00:02:01,000
+Tệp YAML là một tiêu chuẩn chuẩn hóa dữ liệu có thể đọc được bởi con người
+
+45
+00:02:02,000 --> 00:02:04,000
+thường được sử dụng để viết tệp cấu hình.
+
+46
+00:02:04,000 --> 00:02:06,000
+Vậy tại sao điều đó lại quan trọng,
+
+47
+00:02:06,000 --> 00:02:11,000
+và tiêu chuẩn chuẩn hóa dữ liệu là gì?
+
+48
+00:02:11,000 --> 00:02:13,000
+Nếu bạn tìm kiếm về tệp YAML là gì,
+
+49
+00:02:13,000 --> 00:02:16,000
+bạn sẽ thấy thuật ngữ đó được sử dụng mọi lúc.
+
+50
+00:02:16,000 --> 00:02:18,000
+Nó là một định dạng chuẩn hóa dữ liệu,
+
+51
+00:02:18,000 --> 00:02:22,000
+và nó nêu bật một vấn đề thực sự với việc viết kỹ thuật
+
+52
+00:02:22,000 --> 00:02:24,000
+và giáo dục kỹ thuật là có rất nhiều giả định
+
+53
+00:02:24,000 --> 00:02:27,000
+được đưa ra trong nhiều định nghĩa.
+
+54
+00:02:27,000 --> 00:02:28,000
+Vì vậy, định nghĩa này
+
+55
+00:02:28,000 --> 00:02:30,000
+mà bạn sẽ tìm thấy trên khắp Internet
+
+56
+00:02:30,000 --> 00:02:33,000
+giả định rằng bạn biết chuẩn hóa dữ liệu là gì.
+
+57
+00:02:33,000 --> 00:02:38,000
+Chà, một lần nữa, đây là ý nghĩa của chuẩn hóa.
+
+58
+00:02:38,000 --> 00:02:42,000
+Nó có nghĩa là các cấu trúc dữ liệu hoặc trạng thái đối tượng
+
+59
+00:02:42,000 --> 00:02:45,000
+được chuyển đổi thành một định dạng có thể được lưu trữ
+
+60
+00:02:45,000 --> 00:02:47,000
+và tái tạo sau này.
+
+61
+00:02:47,000 --> 00:02:50,000
+Vì vậy, một thuật ngữ khác bạn sẽ nghe liên quan đến YAML
+
+62
+00:02:50,000 --> 00:02:53,000
+là nó là cấu hình dưới dạng mã.
+
+63
+00:02:53,000 --> 00:02:56,000
+Nói cách khác, cấu hình của máy chủ
+
+64
+00:02:56,000 --> 00:03:00,000
+hoặc có thể là container mà mã của bạn được triển khai trên đó
+
+65
+00:03:00,000 --> 00:03:03,000
+sẽ được lưu trữ trong một tệp.
+
+66
+00:03:03,000 --> 00:03:05,000
+Đó là những gì đang xảy ra.
+
+67
+00:03:05,000 --> 00:03:09,000
+Khi bạn kết nối với một trong các nguồn này,
+
+68
+00:03:09,000 --> 00:03:11,000
+bạn sẽ tạo một tệp YAML,
+
+69
+00:03:11,000 --> 00:03:14,000
+khi DevOps của bạn sẽ làm điều đó cho bạn,
+
+70
+00:03:14,000 --> 00:03:18,000
+và nó sẽ lưu trữ môi trường triển khai của bạn
+
+71
+00:03:18,000 --> 00:03:21,000
+dưới dạng tệp, dưới dạng mã.
+
+72
+00:03:21,000 --> 00:03:23,000
+Vì vậy, với nền tảng đó,
+
+73
+00:03:23,000 --> 00:03:26,000
+điều phù hợp trong trường hợp của chúng ta, hoặc trong trường hợp của tôi,
+
+74
+00:03:26,000 --> 00:03:28,000
+bản demo mà tôi đang hướng dẫn mọi người thực hiện
+
+75
+00:03:28,000 --> 00:03:32,000
+là tôi sẽ chọn một kho lưu trữ nằm
+
+76
+00:03:32,000 --> 00:03:34,000
+trong Azure DevOps Git.
+
+77
+00:03:34,000 --> 00:03:36,000
+Tôi sẽ chọn kho lưu trữ đó.
+
+78
+00:03:36,000 --> 00:03:39,000
+Bây giờ tôi sẽ cấu hình pipeline của mình.
+
+79
+00:03:39,000 --> 00:03:42,000
+Hãy lưu ý lại, chúng ta chỉ đang đi qua trình hướng dẫn này.
+
+80
+00:03:42,000 --> 00:03:45,000
+Bây giờ, sau khi công cụ DevOps phân tích kho lưu trữ của bạn,
+
+81
+00:03:45,000 --> 00:03:50,000
+nó sẽ đề xuất một cấu hình cho pipeline của bạn.
+
+82
+00:03:50,000 --> 00:03:51,000
+Vì vậy, trong trường hợp này,
+
+83
+00:03:51,000 --> 00:03:53,000
+nó đang đề xuất một pipeline khởi đầu
+
+84
+00:03:53,000 --> 00:03:57,000
+hoặc có thể chọn một tệp YAML hiện có.
+
+85
+00:03:57,000 --> 00:03:58,000
+Bây giờ, nếu tôi nhấp vào show more,
+
+86
+00:03:58,000 --> 00:04:01,000
+đây là điều tôi đã đề cập trước đó,
+
+87
+00:04:01,000 --> 00:04:03,000
+nơi có hàng nghìn biến thể
+
+88
+00:04:03,000 --> 00:04:06,000
+về cách triển khai mã của bạn.
+
+89
+00:04:06,000 --> 00:04:10,000
+Vì vậy, mỗi cái trong số này có thể là một khóa học riêng biệt,
+
+90
+00:04:10,000 --> 00:04:13,000
+và trong hầu hết các trường hợp, sẽ yêu cầu nghiên cứu
+
+91
+00:04:13,000 --> 00:04:16,000
+và tìm hiểu thêm.
+
+92
+00:04:16,000 --> 00:04:19,000
+Vì vậy, ví dụ, một cơ chế triển khai rất phổ biến hiện nay
+
+93
+00:04:19,000 --> 00:04:22,000
+là triển khai mã của bạn trên một hình ảnh Docker.
+
+94
+00:04:22,000 --> 00:04:25,000
+Và một trong những lý do tại sao điều đó phổ biến
+
+95
+00:04:25,000 --> 00:04:28,000
+là vì nó có khả năng mở rộng cao, nó linh hoạt,
+
+96
+00:04:28,000 --> 00:04:31,000
+và nó không yêu cầu bất kỳ phần cứng vật lý nào
+
+97
+00:04:31,000 --> 00:04:33,000
+mà bạn tự lưu trữ và quản lý.
+
+98
+00:04:33,000 --> 00:04:35,000
+Nhưng một lần nữa, một cuộc thảo luận đầy đủ về Docker
+
+99
+00:04:35,000 --> 00:04:39,000
+hoặc triển khai lên Maven hoặc NodeJS với Angular,
+
+100
+00:04:39,000 --> 00:04:41,000
+tất cả những điều này đều nằm ngoài phạm vi của khóa học này.
+
+101
+00:04:41,000 --> 00:04:45,000
+Vì vậy, tôi sẽ chọn, trong trường hợp này, một pipeline khởi đầu,
+
+102
+00:04:45,000 --> 00:04:48,000
+để hướng dẫn bạn qua quy trình và để đến được đây.
+
+103
+00:04:48,000 --> 00:04:52,000
+Đây là bản xem trước pipeline YAML của bạn.
+
+104
+00:04:52,000 --> 00:04:54,000
+Vì vậy, mà không cần phân tích toàn bộ ở đây,
+
+105
+00:04:54,000 --> 00:04:55,000
+phần quan trọng cần lưu ý
+
+106
+00:04:55,000 --> 00:04:59,000
+trong tệp cấu hình dưới dạng mã này là, yếu tố kích hoạt là gì?
+
+107
+00:04:59,000 --> 00:05:01,000
+Yếu tố kích hoạt này là master.
+
+108
+00:05:01,000 --> 00:05:04,000
+Vì vậy, khi nhánh master được cập nhật
+
+109
+00:05:04,000 --> 00:05:06,000
+trong kho lưu trữ mà chúng tôi đã làm việc,
+
+110
+00:05:06,000 --> 00:05:09,000
+đó là yếu tố kích hoạt cho tác nhân xây dựng này.
+
+111
+00:05:09,000 --> 00:05:11,000
+Và sau đó, thứ sẽ được triển khai đến
+
+112
+00:05:11,000 --> 00:05:14,000
+là một hình ảnh máy ảo
+
+113
+00:05:14,000 --> 00:05:17,000
+sử dụng bản dựng Ubuntu mới nhất.
+
+114
+00:05:17,000 --> 00:05:21,000
+Vì vậy, khi tôi hoàn tất, tôi có thể lưu và chạy.
+
+115
+00:05:21,000 --> 00:05:23,000
+Và đây là thông báo cam kết.
+
+116
+00:05:23,000 --> 00:05:27,000
+Lưu sẽ cam kết YAML pipeline của Azure vào kho lưu trữ.
+
+117
+00:05:27,000 --> 00:05:30,000
+Cấu hình này được lưu trữ trong kho lưu trữ
+
+118
+00:05:30,000 --> 00:05:33,000
+giống như mã khác của tôi.
+
+119
+00:05:33,000 --> 00:05:37,000
+Đó, một lần nữa, ý nghĩa của định nghĩa đó,
+
+120
+00:05:37,000 --> 00:05:39,000
+cấu hình dưới dạng mã.
+
+121
+00:05:39,000 --> 00:05:42,000
+Và tệp YAML này cho phép chúng ta làm gì?
+
+122
+00:05:42,000 --> 00:05:46,000
+Nó cho phép chúng ta thiết lập tích hợp liên tục.
+
+123
+00:05:46,000 --> 00:05:51,000
+Vì vậy, đó là ý nghĩa, đó là phương pháp rất cơ bản
+
+124
+00:05:52,000 --> 00:05:54,000
+để tạo pipeline xây dựng này.
+
+125
+00:05:54,000 --> 00:05:58,000
+Và khi chúng tôi hoàn tất, chúng tôi có thể lưu và chúng tôi có thể chạy.
+
+126
+00:05:58,000 --> 00:06:01,000
+Và sau đó, cuối cùng, sau khi quá trình này chạy xong,
+
+127
+00:06:01,000 --> 00:06:04,000
+bạn sẽ thấy một bản ghi tóm tắt công việc xây dựng
+
+128
+00:06:04,000 --> 00:06:06,000
+vừa được cấu hình.
+
+129
+00:06:06,000 --> 00:06:07,000
+Công việc sẽ được chuẩn bị,
+
+130
+00:06:07,000 --> 00:06:09,000
+mã sẽ được lấy ra,
+
+131
+00:06:09,000 --> 00:06:10,000
+một tập lệnh sẽ được chạy.
+
+132
+00:06:10,000 --> 00:06:13,000
+Bạn có thể xem chi tiết về bất kỳ điều nào trong số này.
+
+133
+00:06:13,000 --> 00:06:15,000
+Đây là tất cả các mục có thể nhấp vào ở đây.
+
+134
+00:06:15,000 --> 00:06:18,000
+Khi công việc hoàn thành, công việc được hoàn tất,
+
+135
+00:06:18,000 --> 00:06:21,000
+và một báo cáo về trạng thái xây dựng.
+
+136
+00:06:21,000 --> 00:06:23,000
+Vì vậy, với điều đó, bạn đã tạo
+
+137
+00:06:23,000 --> 00:06:26,000
+pipeline xây dựng đầu tiên của mình trong Azure DevOps.

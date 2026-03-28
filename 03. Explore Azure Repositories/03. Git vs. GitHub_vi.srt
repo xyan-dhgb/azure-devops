@@ -1,0 +1,427 @@
+1
+00:00:02,000 --> 00:00:03,000
+Giảng viên: Bây giờ, vì lợi ích
+
+2
+00:00:03,000 --> 00:00:07,000
+của những người mới hoàn toàn trong khán giả
+
+3
+00:00:07,000 --> 00:00:10,000
+và mọi người đều là người mới hoàn toàn tại một thời điểm nào đó
+
+4
+00:00:10,000 --> 00:00:14,000
+ngay cả Bill Gates tại một thời điểm nào đó cũng là người mới hoàn toàn
+
+5
+00:00:14,000 --> 00:00:17,000
+khi nói đến Microsoft Code.
+
+6
+00:00:17,000 --> 00:00:20,000
+Tôi muốn thảo luận về hai điều rất quan trọng
+
+7
+00:00:20,000 --> 00:00:22,000
+các mảnh ghép của câu đố DevOps.
+
+8
+00:00:22,000 --> 00:00:24,000
+Git và GitHub.
+
+9
+00:00:24,000 --> 00:00:26,000
+Vì vậy, bạn sẽ thấy chúng được đề cập
+
+10
+00:00:26,000 --> 00:00:29,000
+đặc biệt là khi nói đến Azure pipelines.
+
+11
+00:00:29,000 --> 00:00:31,000
+Vì vậy, tôi muốn dành một bài học riêng
+
+12
+00:00:31,000 --> 00:00:33,000
+và định nghĩa cẩn thận hơn hai thuật ngữ này.
+
+13
+00:00:33,000 --> 00:00:36,000
+Bạn nhận thấy ngay từ đầu rằng chúng ta có thể bắt đầu
+
+14
+00:00:36,000 --> 00:00:40,000
+với môi trường DevOps của chúng ta với tài khoản GitHub.
+
+15
+00:00:40,000 --> 00:00:42,000
+Vì vậy, nó hẳn là một điều khá quan trọng
+
+16
+00:00:42,000 --> 00:00:45,000
+nếu nó được đề cập là một trong hai loại tài khoản
+
+17
+00:00:45,000 --> 00:00:48,000
+bạn có thể sử dụng để bắt đầu với Azure DevOps.
+
+18
+00:00:48,000 --> 00:00:49,000
+Vì vậy, hãy bắt đầu với điều này.
+
+19
+00:00:49,000 --> 00:00:50,000
+Hãy bắt đầu với Git.
+
+20
+00:00:50,000 --> 00:00:55,000
+Git là một hệ thống quản lý phiên bản phân tán mã nguồn mở
+
+21
+00:00:56,000 --> 00:00:59,000
+cho các kho lưu trữ mã.
+
+22
+00:00:59,000 --> 00:01:01,000
+Trước khi đi xa hơn, chúng ta cần dừng lại
+
+23
+00:01:01,000 --> 00:01:04,000
+và định nghĩa một kho mã là gì.
+
+24
+00:01:04,000 --> 00:01:05,000
+Kho là gì?
+
+25
+00:01:05,000 --> 00:01:08,000
+Vâng, một kho là một tập hợp mã.
+
+26
+00:01:08,000 --> 00:01:10,000
+Và để giúp bạn hiểu khái niệm này,
+
+27
+00:01:10,000 --> 00:01:12,000
+hãy xem xét một tệp Microsoft Excel,
+
+28
+00:01:12,000 --> 00:01:15,000
+nếu bạn xem xét một tệp Microsoft Excel,
+
+29
+00:01:15,000 --> 00:01:18,000
+đây là một workbook,
+
+30
+00:01:18,000 --> 00:01:20,000
+nó chứa nhiều phần,
+
+31
+00:01:20,000 --> 00:01:22,000
+nó chứa nhiều trang tính,
+
+32
+00:01:22,000 --> 00:01:26,000
+nó được lưu trữ trong một thư mục trên máy tính của bạn
+
+33
+00:01:26,000 --> 00:01:29,000
+và office theo dõi các phiên bản.
+
+34
+00:01:29,000 --> 00:01:30,000
+Vì vậy, nếu bạn mắc lỗi,
+
+35
+00:01:30,000 --> 00:01:33,000
+bạn có thể quay lại các thay đổi một giờ trước
+
+36
+00:01:33,000 --> 00:01:34,000
+hoặc một ngày trước hoặc bất cứ điều gì.
+
+37
+00:01:34,000 --> 00:01:38,000
+Ngoài ra, thay vì lưu trữ tệp đó
+
+38
+00:01:38,000 --> 00:01:40,000
+trong một thư mục trên máy tính của bạn ở đâu đó,
+
+39
+00:01:40,000 --> 00:01:42,000
+bạn có thể lưu trữ nó trên đám mây,
+
+40
+00:01:42,000 --> 00:01:45,000
+bạn có thể lưu trữ và chia sẻ tệp này
+
+41
+00:01:45,000 --> 00:01:48,000
+để những người khác có thể cộng tác nếu họ có quyền truy cập vào nó.
+
+42
+00:01:48,000 --> 00:01:51,000
+Vì vậy, bạn có thể có nhiều tùy chọn cộng tác khác nhau
+
+43
+00:01:51,000 --> 00:01:53,000
+với một bảng tính Excel.
+
+44
+00:01:53,000 --> 00:01:56,000
+Nhưng một lần nữa, khái niệm khá đơn giản
+
+45
+00:01:56,000 --> 00:01:58,000
+rằng bạn có một tệp, bạn lưu trữ nó ở đâu đó
+
+46
+00:01:58,000 --> 00:02:02,000
+và sau đó nếu cần bạn có thể có người khác cộng tác trên đó.
+
+47
+00:02:02,000 --> 00:02:04,000
+Vì vậy, nếu bạn có thể hiểu
+
+48
+00:02:04,000 --> 00:02:07,000
+khái niệm đó, một bảng tính Excel,
+
+49
+00:02:07,000 --> 00:02:10,000
+thì bạn sẽ hiểu khá dễ dàng
+
+50
+00:02:10,000 --> 00:02:12,000
+kho mã là gì.
+
+51
+00:02:12,000 --> 00:02:16,000
+Đó là một tập hợp các tệp và thư mục
+
+52
+00:02:16,000 --> 00:02:20,000
+và các tệp và thư mục này hoạt động hài hòa với nhau
+
+53
+00:02:20,000 --> 00:02:22,000
+để tạo ra điều gì đó xảy ra
+
+54
+00:02:22,000 --> 00:02:24,000
+như một ứng dụng xuất hiện trên điện thoại thông minh của bạn
+
+55
+00:02:24,000 --> 00:02:27,000
+hoặc một trò chơi trong trình duyệt web.
+
+56
+00:02:27,000 --> 00:02:30,000
+Vì vậy, giống như bảng tính Excel,
+
+57
+00:02:30,000 --> 00:02:33,000
+nó có thể trải qua nhiều phiên bản, kho lưu trữ,
+
+58
+00:02:33,000 --> 00:02:35,000
+nó được lưu trữ ở đâu đó,
+
+59
+00:02:35,000 --> 00:02:38,000
+có thể được lưu trữ cục bộ trên máy tính của bạn hoặc trên đám mây
+
+60
+00:02:38,000 --> 00:02:42,000
+và nếu nó được lưu trữ trên đám mây trong một thứ gì đó như GitHub
+
+61
+00:02:42,000 --> 00:02:43,000
+thì việc mọi người cộng tác trên kho lưu trữ đó sẽ dễ dàng hơn nhiều.
+
+62
+00:02:43,000 --> 00:02:47,000
+Vì vậy, điều đó đưa chúng ta trở lại Git
+
+63
+00:02:47,000 --> 00:02:49,000
+mà một lần nữa là hệ thống quản lý phiên bản phân tán mã nguồn mở
+
+64
+00:02:49,000 --> 00:02:51,000
+cho các kho mã.
+
+65
+00:02:51,000 --> 00:02:54,000
+Nhân tiện, nó là mã nguồn mở, chủ yếu là vì
+
+66
+00:02:54,000 --> 00:02:56,000
+nó được tạo ra bởi Linus Torvalds, người đã tạo ra Linux.
+
+67
+00:02:56,000 --> 00:03:01,000
+Vì vậy, đó chỉ là một chi tiết nhỏ để biết về Git.
+
+68
+00:03:01,000 --> 00:03:04,000
+Bây giờ, xem xét quan trọng khác đối với Git
+
+69
+00:03:04,000 --> 00:03:08,000
+là nó là thứ bạn cài đặt cục bộ.
+
+70
+00:03:08,000 --> 00:03:10,000
+Vì vậy, đây là phần mềm bạn cài đặt cục bộ
+
+71
+00:03:10,000 --> 00:03:13,000
+khi bạn muốn kiểm tra mã
+
+72
+00:03:13,000 --> 00:03:14,000
+và làm việc với nó
+
+73
+00:03:14,000 --> 00:03:15,000
+và Git sẽ theo dõi tất cả các thay đổi.
+
+74
+00:03:15,000 --> 00:03:19,000
+Bây giờ về giao diện người dùng của Git,
+
+75
+00:03:19,000 --> 00:03:21,000
+Git được chạy từ dòng lệnh.
+
+76
+00:03:21,000 --> 00:03:24,000
+Vì vậy, điều đó đưa chúng ta đến vấn đề Git so với GitHub.
+
+77
+00:03:24,000 --> 00:03:28,000
+Hai thứ này có liên quan gì đến nhau?
+
+78
+00:03:28,000 --> 00:03:30,000
+Vâng, GitHub là một trang web
+
+79
+00:03:30,000 --> 00:03:33,000
+và trang web này lưu trữ các kho mã.
+
+80
+00:03:33,000 --> 00:03:38,000
+Và vì nó dựa trên web, nó trình bày các kho mã này
+
+81
+00:03:38,000 --> 00:03:41,000
+theo một cách rất thân thiện với người dùng mà Git không có.
+
+82
+00:03:41,000 --> 00:03:45,000
+Nhưng GitHub dựa vào cơ chế quản lý phiên bản của Git.
+
+83
+00:03:45,000 --> 00:03:50,000
+Khi bạn có tài khoản GitHub và truy cập trang web Git
+
+84
+00:03:50,000 --> 00:03:55,000
+chỉ với vài cú nhấp chuột, bạn có thể tạo các bản sao mã
+
+85
+00:03:55,000 --> 00:04:00,000
+và sau đó bắt đầu làm việc với các kho mã đó cục bộ.
+
+86
+00:04:00,000 --> 00:04:04,000
+Và khi bạn làm điều đó
+
+87
+00:04:04,000 --> 00:04:05,000
+đó được gọi là tạo một fork của kho lưu trữ.
+
+88
+00:04:05,000 --> 00:04:09,000
+Sau đó, sau khi bạn đã thực hiện thay đổi đối với mã
+
+89
+00:04:09,000 --> 00:04:11,000
+bạn có thể tạo một pull request bằng GitHub
+
+90
+00:04:11,000 --> 00:04:14,000
+và đó là một cái gì đó đang yêu cầu
+
+91
+00:04:14,000 --> 00:04:17,000
+rằng mã mà bạn đã thay đổi
+
+92
+00:04:17,000 --> 00:04:20,000
+được hợp nhất trở lại bản gốc
+
+93
+00:04:20,000 --> 00:04:22,000
+branch chính của mã đó.
+
+94
+00:04:22,000 --> 00:04:24,000
+Là một lưu ý cuối cùng, bạn nên biết
+
+95
+00:04:24,000 --> 00:04:26,000
+rằng GitHub không phải là dịch vụ duy nhất
+
+96
+00:04:26,000 --> 00:04:28,000
+lưu trữ kho mã trên một trang web.
+
+97
+00:04:28,000 --> 00:04:31,000
+Bitbucket, Subversion cũng là các dịch vụ rất phổ biến
+
+98
+00:04:31,000 --> 00:04:35,000
+nhưng GitHub là phổ biến nhất
+
+99
+00:04:35,000 --> 00:04:38,000
+và đó là một trong những lý do tại sao bạn có thể bắt đầu
+
+100
+00:04:38,000 --> 00:04:41,000
+Kết thúc.
+
+101
+00:04:41,000 --> 00:04:44,000
+trên Azure DevOps với tài khoản GitHub.
+
+102
+00:04:44,000 --> 00:04:46,000
+Được rồi, đó là phần giới thiệu
+
+103
+00:04:46,000 --> 00:04:48,000
+về Git so với GitHub với một số giải thích
+
+104
+00:04:48,000 --> 00:04:51,000
+về kho mã được thêm vào.
+
+105
+00:04:51,000 --> 00:04:54,000
+Hy vọng, đặc biệt nếu bạn là người mới,
+
+106
+00:04:54,000 --> 00:04:56,000
+điều này sẽ giúp cung cấp một số ngữ cảnh thiết yếu
+
+107
+00:04:56,000 --> 00:04:58,000
+khi bạn bắt đầu hành trình DevOps của mình.

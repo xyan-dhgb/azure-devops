@@ -1,0 +1,471 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Khi chúng ta bắt đầu,
+
+2
+00:00:04,000 --> 00:00:06,000
+hãy dành một chút thời gian để xác định một số
+
+3
+00:00:06,000 --> 00:00:08,000
+loại bài kiểm tra mà bạn có thể gặp phải
+
+4
+00:00:08,000 --> 00:00:12,000
+khi bạn tạo kế hoạch kiểm tra của mình trong Azure DevOps.
+
+5
+00:00:12,000 --> 00:00:15,000
+Và tôi sẽ chỉ ra sáu loại bài kiểm tra
+
+6
+00:00:15,000 --> 00:00:18,000
+mà bạn có thể gặp và/hoặc cấu hình.
+
+7
+00:00:18,000 --> 00:00:21,000
+Nhưng đây không phải là chủ đề bạn cần ghi nhớ,
+
+8
+00:00:21,000 --> 00:00:22,000
+đặc biệt nếu bạn mới bắt đầu.
+
+9
+00:00:22,000 --> 00:00:23,000
+Nếu bạn quen thuộc với việc phát triển phần mềm,
+
+10
+00:00:23,000 --> 00:00:26,000
+thì bạn có thể quen thuộc với nhiều loại bài kiểm tra này.
+
+11
+00:00:26,000 --> 00:00:27,000
+Nếu không, một lần nữa, đừng lo lắng về điều đó,
+
+12
+00:00:27,000 --> 00:00:29,000
+đừng cố gắng ghi nhớ danh sách này.
+
+13
+00:00:29,000 --> 00:00:32,000
+Tôi sẽ để lại một hướng dẫn tham khảo đính kèm
+
+14
+00:00:32,000 --> 00:00:35,000
+với bài học này để bạn có thể có thông tin đó
+
+15
+00:00:35,000 --> 00:00:38,000
+trong tầm tay khi đến lúc cần.
+
+16
+00:00:38,000 --> 00:00:42,000
+Vì vậy, bài kiểm tra đầu tiên tôi muốn mô tả là bài kiểm tra đơn vị (unit test).
+
+17
+00:00:42,000 --> 00:00:46,000
+Và đây là một loại bài kiểm tra được viết bởi một nhà phát triển.
+
+18
+00:00:46,000 --> 00:00:48,000
+Và đôi khi bài kiểm tra này có thể được viết
+
+19
+00:00:48,000 --> 00:00:51,000
+vào thời điểm họ đang tạo mã nguồn.
+
+20
+00:00:51,000 --> 00:00:52,000
+Vì vậy, đây là một loại bài kiểm tra
+
+21
+00:00:52,000 --> 00:00:55,000
+chỉ xác minh một yêu cầu duy nhất
+
+22
+00:00:55,000 --> 00:01:00,000
+và thường chỉ mất vài mili giây để xác minh.
+
+23
+00:01:00,000 --> 00:01:02,000
+Vì vậy, nhìn chung các loại bài kiểm tra này
+
+24
+00:01:02,000 --> 00:01:04,000
+có chi phí tự động hóa rất thấp,
+
+25
+00:01:04,000 --> 00:01:09,000
+và có thể được chạy nhanh chóng bởi một máy chủ tích hợp liên tục (continuous integration server)
+
+26
+00:01:09,000 --> 00:01:11,000
+hoặc dịch vụ như Azure DevOps.
+
+27
+00:01:11,000 --> 00:01:13,000
+Vì vậy, bạn sẽ thấy ngay sau đây rằng chúng nên đóng vai trò
+
+28
+00:01:13,000 --> 00:01:16,000
+là nền tảng của một kim tự tháp kiểm thử (testing pyramid).
+
+29
+00:01:16,000 --> 00:01:19,000
+Bài kiểm tra thứ hai tôi muốn xác định là bài kiểm tra tích hợp (integration test).
+
+30
+00:01:19,000 --> 00:01:22,000
+Và bài kiểm tra tích hợp đảm bảo rằng các dịch vụ khác nhau
+
+31
+00:01:22,000 --> 00:01:26,000
+hoặc các module trong một ứng dụng hoạt động tốt với nhau.
+
+32
+00:01:26,000 --> 00:01:28,000
+Vì vậy, một bài kiểm tra tích hợp có thể bao gồm việc
+
+33
+00:01:28,000 --> 00:01:31,000
+liệu một dịch vụ có thể truy xuất dữ liệu
+
+34
+00:01:31,000 --> 00:01:32,000
+từ cơ sở dữ liệu hay không.
+
+35
+00:01:32,000 --> 00:01:36,000
+Vì vậy, những bài kiểm tra này phức tạp hơn một chút để tạo và chạy.
+
+36
+00:01:36,000 --> 00:01:39,000
+Chúng yêu cầu nhiều bộ phận của ứng dụng
+
+37
+00:01:39,000 --> 00:01:42,000
+phải hoạt động vào thời điểm bài kiểm tra được thực hiện.
+
+38
+00:01:42,000 --> 00:01:45,000
+Bài kiểm tra API (API test) là một loại bài kiểm tra khác mà bạn có thể gặp,
+
+39
+00:01:45,000 --> 00:01:47,000
+và đây là thứ được viết
+
+40
+00:01:47,000 --> 00:01:50,000
+để kiểm tra một ứng dụng hoạt động đầy đủ,
+
+41
+00:01:50,000 --> 00:01:53,000
+nơi bạn kiểm tra điểm cuối (endpoint) của một ứng dụng.
+
+42
+00:01:53,000 --> 00:01:57,000
+Vì vậy, đây thường là một trường hợp sử dụng đầy đủ (full use test case),
+
+43
+00:01:57,000 --> 00:02:00,000
+nơi một lần nữa, bạn đang viết một bài kiểm tra
+
+44
+00:02:00,000 --> 00:02:04,000
+sẽ truy cập một URL của một điểm cuối API.
+
+45
+00:02:04,000 --> 00:02:07,000
+Bài kiểm tra giao diện người dùng tự động (automated UI test) đôi khi được gọi là
+
+46
+00:02:07,000 --> 00:02:12,000
+bài kiểm tra đầu cuối (end to end test), và nó mô phỏng hành vi người dùng
+
+47
+00:02:12,000 --> 00:02:15,000
+với một ứng dụng trong một môi trường hoàn chỉnh.
+
+48
+00:02:15,000 --> 00:02:18,000
+Vì vậy, một bài kiểm tra giao diện người dùng tự động
+
+49
+00:02:18,000 --> 00:02:20,000
+chỉ đơn giản là như tên gọi ở đây,
+
+50
+00:02:20,000 --> 00:02:24,000
+nơi nó tự động hóa, nó ghi lại các tương tác
+
+51
+00:02:24,000 --> 00:02:26,000
+của người dùng cuối với ứng dụng.
+
+52
+00:02:26,000 --> 00:02:30,000
+Vì vậy, nó cố gắng mô phỏng một quy trình làm việc điển hình của người dùng,
+
+53
+00:02:30,000 --> 00:02:32,000
+và nó có thể kiểm tra những thứ như hành vi,
+
+54
+00:02:32,000 --> 00:02:36,000
+như việc người dùng có thể đăng nhập vào một trang web hay không
+
+55
+00:02:36,000 --> 00:02:38,000
+hoặc đảm bảo rằng việc thanh toán hoàn tất,
+
+56
+00:02:38,000 --> 00:02:41,000
+hoặc thông báo email được gửi đi, những thứ tương tự.
+
+57
+00:02:41,000 --> 00:02:43,000
+Nhưng một lần nữa, tất cả đều được tự động hóa.
+
+58
+00:02:43,000 --> 00:02:44,000
+Bài kiểm tra thủ công (Manual tests) chỉ đơn giản là như vậy.
+
+59
+00:02:44,000 --> 00:02:46,000
+Chúng là các bài kiểm tra được viết thủ công,
+
+60
+00:02:46,000 --> 00:02:49,000
+và trong số các danh sách bạn đã thấy cho đến nay,
+
+61
+00:02:49,000 --> 00:02:53,000
+đây là những thứ tốn nhiều thời gian nhất để tạo,
+
+62
+00:02:53,000 --> 00:02:56,000
+và thường tốn nhiều thời gian nhất để chạy bài kiểm tra thực tế.
+
+63
+00:02:56,000 --> 00:02:59,000
+Vì vậy, trong số những thứ khác, bài kiểm tra thủ công đôi khi có thể
+
+64
+00:02:59,000 --> 00:03:02,000
+được sử dụng để mô phỏng các hành vi khác của người dùng
+
+65
+00:03:02,000 --> 00:03:06,000
+và cũng đo lường hiệu suất của hệ thống.
+
+66
+00:03:06,000 --> 00:03:09,000
+Vì vậy, nó đang kiểm tra xem các mục tiêu nhất định
+
+67
+00:03:09,000 --> 00:03:12,000
+của ứng dụng có được đáp ứng hay không.
+
+68
+00:03:12,000 --> 00:03:14,000
+Loại bài kiểm tra cuối cùng tôi muốn đề cập ở đây
+
+69
+00:03:14,000 --> 00:03:18,000
+là thứ có thể được gọi là bài kiểm tra hiệu suất (performance test).
+
+70
+00:03:18,000 --> 00:03:22,000
+Đây là một loại bài kiểm tra khác khám phá chức năng
+
+71
+00:03:22,000 --> 00:03:26,000
+của toàn bộ hệ thống và thường cố gắng gây áp lực cho hệ thống.
+
+72
+00:03:26,000 --> 00:03:28,000
+Vì vậy, bạn đôi khi có thể sử dụng bài kiểm tra hiệu suất
+
+73
+00:03:28,000 --> 00:03:31,000
+để xem giải pháp có khả năng mở rộng hay không,
+
+74
+00:03:31,000 --> 00:03:35,000
+để xem liệu nó có đáng tin cậy hay không, liệu nó có bị lỗi hay không
+
+75
+00:03:35,000 --> 00:03:37,000
+dưới một khối lượng công việc nhất định.
+
+76
+00:03:37,000 --> 00:03:39,000
+Vì vậy, nếu bạn đang phát triển một ứng dụng,
+
+77
+00:03:39,000 --> 00:03:43,000
+hoặc một trang web dự kiến sẽ chạy một chương trình khuyến mãi trong ngày,
+
+78
+00:03:43,000 --> 00:03:45,000
+hoặc một cái gì đó gần với mùa mua sắm,
+
+79
+00:03:45,000 --> 00:03:48,000
+bạn có thể nghĩ đến Amazon vào khoảng thời gian Giáng sinh,
+
+80
+00:03:48,000 --> 00:03:51,000
+hoặc vào Thứ Sáu Đen (Black Friday), bạn đang kiểm tra hiệu suất
+
+81
+00:03:51,000 --> 00:03:55,000
+của hệ thống đó để xem liệu nó có thể xử lý khối lượng công việc nặng hay không.
+
+82
+00:03:55,000 --> 00:03:56,000
+Vì vậy, đó chỉ là một ví dụ
+
+83
+00:03:56,000 --> 00:03:59,000
+về những gì bài kiểm tra hiệu suất có thể làm.
+
+84
+00:03:59,000 --> 00:04:00,000
+Vì vậy, như tôi đã đề cập,
+
+85
+00:04:00,000 --> 00:04:04,000
+đây là một chủ đề có thể gần như là một khóa học riêng biệt
+
+86
+00:04:04,000 --> 00:04:06,000
+về việc kiểm thử phần mềm,
+
+87
+00:04:06,000 --> 00:04:10,000
+và đó là lý do tại sao tôi đã để một tài liệu tham khảo nhanh đính kèm
+
+88
+00:04:10,000 --> 00:04:10,000
+với bài học này.
+
+89
+00:04:10,000 --> 00:04:12,000
+Nhưng trước khi kết thúc,
+
+90
+00:04:12,000 --> 00:04:16,000
+tôi cũng muốn đề cập đến một thứ được gọi là kim tự tháp kiểm thử (testing pyramid).
+
+91
+00:04:16,000 --> 00:04:19,000
+Vì vậy, khi bạn phát triển kế hoạch kiểm tra của mình
+
+92
+00:04:19,000 --> 00:04:21,000
+trong một quy trình làm việc DevOps,
+
+93
+00:04:21,000 --> 00:04:24,000
+các loại bài kiểm tra thủ công của bạn nên là
+
+94
+00:04:24,000 --> 00:04:28,000
+các loại bài kiểm tra ít được sử dụng nhất
+
+95
+00:04:28,000 --> 00:04:31,000
+vì chúng sẽ liên quan đến chi phí hoạt động đáng kể
+
+96
+00:04:31,000 --> 00:04:33,000
+để tạo và chạy các bài kiểm tra đó.
+
+97
+00:04:33,000 --> 00:04:36,000
+Cấp độ tiếp theo trên kim tự tháp kiểm thử điển hình này
+
+98
+00:04:36,000 --> 00:04:38,000
+sẽ là bài kiểm tra giao diện người dùng tự động.
+
+99
+00:04:38,000 --> 00:04:41,000
+Vì vậy, chúng được sử dụng thường xuyên hơn bài kiểm tra thủ công.
+
+100
+00:04:41,000 --> 00:04:45,000
+Bên dưới chúng sẽ là một loại bài kiểm tra tích hợp.
+
+101
+00:04:45,000 --> 00:04:47,000
+Và sau đó, cấp độ thấp hơn, được sử dụng thường xuyên nhất,
+
+102
+00:04:47,000 --> 00:04:51,000
+dễ cấu hình, chạy và tích hợp nhất
+
+103
+00:04:51,000 --> 00:04:55,000
+trong quy trình DevOps, sẽ là một bài kiểm thử đơn vị (unit test).
+
+104
+00:04:55,000 --> 00:04:57,000
+Vì vậy, đây là một số khái niệm
+
+105
+00:04:57,000 --> 00:05:00,000
+đi vào bất kỳ loại kế hoạch kiểm thử nào.
+
+106
+00:05:00,000 --> 00:05:03,000
+Và tất nhiên, chúng ta sẽ triển khai các kế hoạch kiểm thử của mình
+
+107
+00:05:03,000 --> 00:05:06,000
+trong Azure DevOps bằng cách sử dụng nút kế hoạch kiểm thử (test plan's node).
+
+108
+00:05:06,000 --> 00:05:08,000
+Nhưng kim tự tháp này chỉ cho bạn
+
+109
+00:05:08,000 --> 00:05:13,000
+sự hiểu biết khái niệm khá tốt về việc sử dụng các bài kiểm thử,
+
+110
+00:05:13,000 --> 00:05:15,000
+không chỉ để đảm bảo rằng mã
+
+111
+00:05:15,000 --> 00:05:18,000
+mà chúng ta viết là chính xác, rằng nó hoạt động,
+
+112
+00:05:18,000 --> 00:05:21,000
+mà còn là nó hoạt động trong các hoàn cảnh cụ thể,
+
+113
+00:05:21,000 --> 00:05:24,000
+khi chúng ta đưa dữ liệu xấu vào hệ thống,
+
+114
+00:05:24,000 --> 00:05:29,000
+hoặc khi chúng ta đặt một ứng dụng dưới khối lượng công việc rất nặng.
+
+115
+00:05:30,000 --> 00:05:34,000
+Cuối cùng, hãy nhớ rằng các bài kiểm thử này, chúng là mã (code).
+
+116
+00:05:34,000 --> 00:05:38,000
+Chúng là một phần của toàn bộ quy trình DevOps,
+
+117
+00:05:38,000 --> 00:05:41,000
+và do đó là một thành phần quan trọng
+
+118
+00:05:41,000 --> 00:05:43,000
+để đưa mã của bạn vào sản xuất.

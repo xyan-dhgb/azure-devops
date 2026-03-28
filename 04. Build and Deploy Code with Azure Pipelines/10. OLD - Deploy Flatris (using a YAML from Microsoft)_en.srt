@@ -1,0 +1,856 @@
+1
+00:00:04,000 --> 00:00:05,000
+-: Publishing a quick update to what
+
+2
+00:00:05,000 --> 00:00:09,000
+is essentially our capstone project of this course.
+
+3
+00:00:09,000 --> 00:00:11,000
+And this capstone of course
+
+4
+00:00:11,000 --> 00:00:14,000
+is taking the repository that we've been
+
+5
+00:00:14,000 --> 00:00:16,000
+working with and that we've been planning for
+
+6
+00:00:16,000 --> 00:00:19,000
+with azure DevOps ops boards, for example.
+
+7
+00:00:19,000 --> 00:00:23,000
+And now we are taking that thing at that ball of code
+
+8
+00:00:23,000 --> 00:00:27,000
+and we are publishing out to an Azure web app service.
+
+9
+00:00:27,000 --> 00:00:32,000
+So we're gonna do that right from within Azure DevOps.
+
+10
+00:00:32,000 --> 00:00:34,000
+And fortunately this is now a lot easier
+
+11
+00:00:34,000 --> 00:00:36,000
+than it was just a few months ago
+
+12
+00:00:36,000 --> 00:00:40,000
+because Microsoft is DevOpsing DevOps.
+
+13
+00:00:40,000 --> 00:00:42,000
+I think I just made up a word
+
+14
+00:00:42,000 --> 00:00:44,000
+I think I just made a gerund out of DevOps
+
+15
+00:00:44,000 --> 00:00:47,000
+which you can check my grammar on that one if you want to.
+
+16
+00:00:47,000 --> 00:00:49,000
+The bigger point is of course
+
+17
+00:00:49,000 --> 00:00:52,000
+that we could do this fairly straightforwardly
+
+18
+00:00:52,000 --> 00:00:54,000
+from the command line or
+
+19
+00:00:54,000 --> 00:00:57,000
+from the integrated development environment using VS Code.
+
+20
+00:00:57,000 --> 00:00:59,000
+But this is a much easier way
+
+21
+00:00:59,000 --> 00:01:01,000
+to do it but it hasn't been something that's been available
+
+22
+00:01:01,000 --> 00:01:04,000
+until just a couple of days ago.
+
+23
+00:01:04,000 --> 00:01:07,000
+So I wanted to quickly get this posted
+
+24
+00:01:07,000 --> 00:01:09,000
+and then answer any questions you had about it.
+
+25
+00:01:09,000 --> 00:01:11,000
+It has to do with symbolic links
+
+26
+00:01:11,000 --> 00:01:13,000
+but I will touch on that just a little bit more
+
+27
+00:01:13,000 --> 00:01:15,000
+as I wrap things up in this lesson.
+
+28
+00:01:15,000 --> 00:01:17,000
+So in order to do this
+
+29
+00:01:17,000 --> 00:01:19,000
+we're going to follow essentially three steps
+
+30
+00:01:19,000 --> 00:01:23,000
+but because you have made it this far in the course
+
+31
+00:01:23,000 --> 00:01:25,000
+we really don't need to go into too much detail
+
+32
+00:01:25,000 --> 00:01:28,000
+and give you a high level overview of these three stages
+
+33
+00:01:28,000 --> 00:01:32,000
+in order to create our CI/CD pipeline right
+
+34
+00:01:32,000 --> 00:01:33,000
+from within DevOps.
+
+35
+00:01:33,000 --> 00:01:36,000
+So first we're just gonna fork and import a new
+
+36
+00:01:36,000 --> 00:01:39,000
+and improved repository of this flat risk game
+
+37
+00:01:39,000 --> 00:01:41,000
+at least new and improved in terms of
+
+38
+00:01:41,000 --> 00:01:44,000
+getting it deployed into Microsoft Azure.
+
+39
+00:01:44,000 --> 00:01:46,000
+Second, we are going to check our service connection
+
+40
+00:01:46,000 --> 00:01:49,000
+and just make a couple of edits or just take some notes
+
+41
+00:01:49,000 --> 00:01:52,000
+so that third we can edit the YAML file,
+
+42
+00:01:52,000 --> 00:01:55,000
+the script that's going to be used to do the deployment.
+
+43
+00:01:55,000 --> 00:01:57,000
+So here we are in a Windows environment.
+
+44
+00:01:57,000 --> 00:01:59,000
+I've got Microsoft Edge open
+
+45
+00:01:59,000 --> 00:02:00,000
+and I've opened it up to Azure DevOps.
+
+46
+00:02:00,000 --> 00:02:03,000
+And here is the project that I'm working with.
+
+47
+00:02:03,000 --> 00:02:04,000
+So this first step
+
+48
+00:02:04,000 --> 00:02:07,000
+we are going to import or create a new repository.
+
+49
+00:02:07,000 --> 00:02:10,000
+So just from within files repository
+
+50
+00:02:10,000 --> 00:02:14,000
+you can go up here and import a repository.
+
+51
+00:02:14,000 --> 00:02:16,000
+So we should know how to do this by now.
+
+52
+00:02:16,000 --> 00:02:17,000
+Shouldn't take that much of a setup.
+
+53
+00:02:17,000 --> 00:02:19,000
+We just need to click on import
+
+54
+00:02:19,000 --> 00:02:22,000
+and then choose the clone url.
+
+55
+00:02:22,000 --> 00:02:25,000
+Where are we gonna get that clone URL from?
+
+56
+00:02:25,000 --> 00:02:27,000
+We're going to get it from here.
+
+57
+00:02:27,000 --> 00:02:31,000
+So over here in the Like A Boss Learning GitHub account
+
+58
+00:02:31,000 --> 00:02:35,000
+I've got a new flatter repository from Microsoft.
+
+59
+00:02:35,000 --> 00:02:38,000
+So I've been working with Microsoft Support
+
+60
+00:02:38,000 --> 00:02:41,000
+on this very issue and they made a couple of edits.
+
+61
+00:02:41,000 --> 00:02:43,000
+So we can use this repository
+
+62
+00:02:43,000 --> 00:02:46,000
+and use this as our deployment source.
+
+63
+00:02:46,000 --> 00:02:47,000
+So it should be straightforward.
+
+64
+00:02:47,000 --> 00:02:50,000
+Once again, we can just go to clone or download, copy this
+
+65
+00:02:50,000 --> 00:02:53,000
+and then use that as we use
+
+66
+00:02:53,000 --> 00:02:56,000
+or create a new repository in our project.
+
+67
+00:02:56,000 --> 00:02:58,000
+Now before I configure my Service Connection
+
+68
+00:02:58,000 --> 00:02:59,000
+I'm just gonna come over here
+
+69
+00:02:59,000 --> 00:03:04,000
+to the Azure portal and I'm gonna check on my app services.
+
+70
+00:03:04,000 --> 00:03:07,000
+And this is the app service that I want to use.
+
+71
+00:03:07,000 --> 00:03:09,000
+So this one Flatter Gen
+
+72
+00:03:09,000 --> 00:03:14,000
+and it is an app service plan that uses Linux hosting.
+
+73
+00:03:14,000 --> 00:03:17,000
+And so as I create my service connection
+
+74
+00:03:17,000 --> 00:03:19,000
+I just want to take note of some
+
+75
+00:03:19,000 --> 00:03:23,000
+of the parameters that are used in this app service.
+
+76
+00:03:23,000 --> 00:03:27,000
+So now I'm gonna come back over to my Azure DevOps project
+
+77
+00:03:27,000 --> 00:03:28,000
+and I'm gonna come down to the bottom
+
+78
+00:03:28,000 --> 00:03:32,000
+in my project settings and open up project settings.
+
+79
+00:03:32,000 --> 00:03:33,000
+And now I'm going to go
+
+80
+00:03:33,000 --> 00:03:37,000
+under pipelines to service connections.
+
+81
+00:03:37,000 --> 00:03:40,000
+So from here, if you don't have one configured already,
+
+82
+00:03:40,000 --> 00:03:42,000
+there's lots of ways to create a service connection.
+
+83
+00:03:42,000 --> 00:03:44,000
+This is just one of the ways.
+
+84
+00:03:44,000 --> 00:03:47,000
+I'm gonna create a new service connection
+
+85
+00:03:47,000 --> 00:03:48,000
+and then I'm going to connect it
+
+86
+00:03:48,000 --> 00:03:51,000
+to an Azure resource manager.
+
+87
+00:03:51,000 --> 00:03:53,000
+I'm gonna click on Next.
+
+88
+00:03:53,000 --> 00:03:55,000
+And then from here, I'm gonna choose this one.
+
+89
+00:03:55,000 --> 00:03:57,000
+Now again, there's no right or wrong way to set this up.
+
+90
+00:03:57,000 --> 00:04:00,000
+I'm gonna choose Service Principle Automatic
+
+91
+00:04:00,000 --> 00:04:04,000
+and then that is going to take my account credentials
+
+92
+00:04:04,000 --> 00:04:06,000
+and make some default choices for me.
+
+93
+00:04:06,000 --> 00:04:09,000
+So the subscription is this one
+
+94
+00:04:09,000 --> 00:04:12,000
+the resource group is going to be drop down.
+
+95
+00:04:12,000 --> 00:04:14,000
+So I'm gonna be able to connect
+
+96
+00:04:14,000 --> 00:04:16,000
+and of course yours is gonna look different than mine.
+
+97
+00:04:16,000 --> 00:04:19,000
+Then you're just gonna give the service connection a name
+
+98
+00:04:19,000 --> 00:04:20,000
+and description if you want to
+
+99
+00:04:20,000 --> 00:04:23,000
+and then you will save that service connection
+
+100
+00:04:23,000 --> 00:04:27,000
+to the resource that is going to host this application.
+
+101
+00:04:27,000 --> 00:04:29,000
+So I'm gonna click on close here.
+
+102
+00:04:29,000 --> 00:04:32,000
+Don't need this right now because I've already set it up.
+
+103
+00:04:32,000 --> 00:04:36,000
+This Linux service connection has already been created
+
+104
+00:04:36,000 --> 00:04:38,000
+and the reason why this is important is going
+
+105
+00:04:38,000 --> 00:04:41,000
+to become evident in the next step
+
+106
+00:04:41,000 --> 00:04:44,000
+which is this third one as I create the build pipeline.
+
+107
+00:04:44,000 --> 00:04:48,000
+So I'll click on pipelines builds.
+
+108
+00:04:48,000 --> 00:04:51,000
+Once you are in your build pipeline page here, you'll click
+
+109
+00:04:51,000 --> 00:04:54,000
+on new and then you'll create a new build pipeline.
+
+110
+00:04:54,000 --> 00:04:57,000
+Now the one that I want to use, I've already created here
+
+111
+00:04:57,000 --> 00:04:58,000
+but I'll walk you through the steps
+
+112
+00:04:58,000 --> 00:05:00,000
+of creating a new build pipeline
+
+113
+00:05:00,000 --> 00:05:04,000
+using the parameters that we have just configured,
+
+114
+00:05:04,000 --> 00:05:06,000
+the repo and the service connection.
+
+115
+00:05:06,000 --> 00:05:08,000
+So the code lives in Azure repos get
+
+116
+00:05:08,000 --> 00:05:10,000
+you're gonna select the repo that you've just
+
+117
+00:05:10,000 --> 00:05:13,000
+imported this new Microsoft update repo
+
+118
+00:05:13,000 --> 00:05:15,000
+for the Flatter game.
+
+119
+00:05:15,000 --> 00:05:19,000
+You'll select NodeJS, a general NodeJS project with npm
+
+120
+00:05:19,000 --> 00:05:22,000
+and then you're gonna review your pipeline YAML.
+
+121
+00:05:22,000 --> 00:05:24,000
+Here's the part where you're going
+
+122
+00:05:24,000 --> 00:05:28,000
+to edit the YAML that Microsoft DevOps is trying
+
+123
+00:05:28,000 --> 00:05:31,000
+to create for you with the YAML file,
+
+124
+00:05:31,000 --> 00:05:32,000
+the script that I'm going to provide
+
+125
+00:05:32,000 --> 00:05:35,000
+and I'm going to attach it to this lesson.
+
+126
+00:05:35,000 --> 00:05:38,000
+Really the only thing you have to know is you just
+
+127
+00:05:38,000 --> 00:05:43,000
+have to substitute the subscription name, the web app name,
+
+128
+00:05:43,000 --> 00:05:46,000
+the resource group, and the environment name.
+
+129
+00:05:46,000 --> 00:05:48,000
+All of that is going to be edited
+
+130
+00:05:48,000 --> 00:05:52,000
+when you cut and paste this information.
+
+131
+00:05:52,000 --> 00:05:53,000
+So if you want to,
+
+132
+00:05:53,000 --> 00:05:56,000
+you can just select all of this script file here
+
+133
+00:05:56,000 --> 00:06:00,000
+and then you can do a copy and paste.
+
+134
+00:06:00,000 --> 00:06:03,000
+So over here in the YAML file that's just been created
+
+135
+00:06:03,000 --> 00:06:07,000
+you will select and paste in the new information.
+
+136
+00:06:07,000 --> 00:06:11,000
+Now come up here and replace the subscription
+
+137
+00:06:11,000 --> 00:06:13,000
+the web app name, the resource group
+
+138
+00:06:13,000 --> 00:06:15,000
+and the environment name.
+
+139
+00:06:15,000 --> 00:06:19,000
+When you are done, it'll look something like this.
+
+140
+00:06:19,000 --> 00:06:21,000
+So I'll go back up here to the one that I previously
+
+141
+00:06:21,000 --> 00:06:24,000
+created, I will edit it and this will open
+
+142
+00:06:24,000 --> 00:06:29,000
+up the YAML file that is used to script the CI pipeline.
+
+143
+00:06:29,000 --> 00:06:33,000
+So the subscription is that Linux Service connection
+
+144
+00:06:33,000 --> 00:06:35,000
+that previously just took a look at,
+
+145
+00:06:35,000 --> 00:06:37,000
+the web app name is Flatter Gen.
+
+146
+00:06:37,000 --> 00:06:39,000
+The environment name is gonna be the same as well.
+
+147
+00:06:39,000 --> 00:06:42,000
+So you've got two birds with one stone there.
+
+148
+00:06:42,000 --> 00:06:45,000
+And the resource group is App Service, Linux, Central US.
+
+149
+00:06:45,000 --> 00:06:50,000
+All of that information I just took from my Azure Portal.
+
+150
+00:06:50,000 --> 00:06:53,000
+So as you can see, the resource group is this
+
+151
+00:06:53,000 --> 00:06:55,000
+and it matches what I put
+
+152
+00:06:55,000 --> 00:06:58,000
+in over here in the resource group.
+
+153
+00:06:58,000 --> 00:06:59,000
+So that's really all you need
+
+154
+00:06:59,000 --> 00:07:00,000
+to do, and then you need to run.
+
+155
+00:07:00,000 --> 00:07:05,000
+Now, what's kind of cool about this edited YAML file
+
+156
+00:07:05,000 --> 00:07:10,000
+is it's got the deploy staged already scripted into it.
+
+157
+00:07:10,000 --> 00:07:13,000
+So by running this build pipeline, we're also going
+
+158
+00:07:13,000 --> 00:07:15,000
+to be running the release pipeline.
+
+159
+00:07:15,000 --> 00:07:17,000
+So I'll go ahead and click on run.
+
+160
+00:07:17,000 --> 00:07:21,000
+And then again, I can just click on run once more
+
+161
+00:07:21,000 --> 00:07:22,000
+and it'll start the run,
+
+162
+00:07:22,000 --> 00:07:24,000
+take me to a page where it kind of gives me
+
+163
+00:07:24,000 --> 00:07:27,000
+some feedback about what's going
+
+164
+00:07:27,000 --> 00:07:31,000
+on with the deploy stage and the build stage.
+
+165
+00:07:31,000 --> 00:07:33,000
+-: Two hours later.
+
+166
+00:07:33,000 --> 00:07:35,000
+-: All right, so this took a little
+
+167
+00:07:35,000 --> 00:07:37,000
+over 11 minutes on my end this time.
+
+168
+00:07:37,000 --> 00:07:40,000
+I think most of it was because of this warning.
+
+169
+00:07:40,000 --> 00:07:42,000
+Shout out to Matt Cavallo from Microsoft,
+
+170
+00:07:42,000 --> 00:07:44,000
+by the way for helping me work through this issue
+
+171
+00:07:44,000 --> 00:07:47,000
+and kind of diagnose what was going on.
+
+172
+00:07:47,000 --> 00:07:49,000
+But the warning aside
+
+173
+00:07:49,000 --> 00:07:52,000
+the warning here is just saying it for whatever reason
+
+174
+00:07:52,000 --> 00:07:54,000
+it failed to update the deployment history.
+
+175
+00:07:54,000 --> 00:07:56,000
+But the moment of truth is here
+
+176
+00:07:56,000 --> 00:07:58,000
+we can follow the link with the control click
+
+177
+00:07:58,000 --> 00:08:02,000
+and then we should be able to open up the game.
+
+178
+00:08:02,000 --> 00:08:03,000
+So this is okay.
+
+179
+00:08:03,000 --> 00:08:06,000
+This just means there was just some kind of a startup here.
+
+180
+00:08:06,000 --> 00:08:08,000
+If I go home just means that the game is deployed.
+
+181
+00:08:08,000 --> 00:08:11,000
+So at the URL that we were hoping for,
+
+182
+00:08:11,000 --> 00:08:15,000
+we've got this Linux app service spun up
+
+183
+00:08:15,000 --> 00:08:18,000
+and we've got this code deployed.
+
+184
+00:08:18,000 --> 00:08:19,000
+We can play a new game
+
+185
+00:08:19,000 --> 00:08:22,000
+with our new website that's been deployed
+
+186
+00:08:22,000 --> 00:08:24,000
+on Microsoft Azure.
+
+187
+00:08:24,000 --> 00:08:26,000
+Now, as we wrap things up
+
+188
+00:08:26,000 --> 00:08:30,000
+the issue that was solved by this new YAML file
+
+189
+00:08:30,000 --> 00:08:33,000
+and this new repository was with
+
+190
+00:08:33,000 --> 00:08:38,000
+how DevOps at the time when it was moving the repository
+
+191
+00:08:38,000 --> 00:08:39,000
+from the DevOps environment
+
+192
+00:08:39,000 --> 00:08:42,000
+into the Azure app service environment
+
+193
+00:08:42,000 --> 00:08:45,000
+how it was handling something called symbolic links.
+
+194
+00:08:45,000 --> 00:08:50,000
+So again, this isn't a coding class and I myself had
+
+195
+00:08:50,000 --> 00:08:53,000
+to work with Microsoft in order to kind of get
+
+196
+00:08:53,000 --> 00:08:57,000
+to the root cause of why the deployment from within DevOps,
+
+197
+00:08:57,000 --> 00:09:01,000
+the creation of the pipelines was being a little cranky,
+
+198
+00:09:01,000 --> 00:09:02,000
+a little temperamental.
+
+199
+00:09:02,000 --> 00:09:03,000
+But that's gonna happen.
+
+200
+00:09:03,000 --> 00:09:05,000
+And remember, we're not really, you're not
+
+201
+00:09:05,000 --> 00:09:06,000
+This is an example, we're not
+
+202
+00:09:06,000 --> 00:09:10,000
+You're not gonna get paid to deploy a Flatter game.
+
+203
+00:09:10,000 --> 00:09:12,000
+You're gonna get paid
+
+204
+00:09:12,000 --> 00:09:14,000
+to deploy something that your company makes
+
+205
+00:09:14,000 --> 00:09:17,000
+and maintains and you're gonna work in teams.
+
+206
+00:09:17,000 --> 00:09:19,000
+And hopefully in that collaboration
+
+207
+00:09:19,000 --> 00:09:21,000
+you'll quickly be able to identify
+
+208
+00:09:21,000 --> 00:09:23,000
+and then resolve these kinds of issues.
+
+209
+00:09:23,000 --> 00:09:26,000
+That's what DevOps is all about.
+
+210
+00:09:26,000 --> 00:09:28,000
+And if you run into any snags yourself
+
+211
+00:09:28,000 --> 00:09:30,000
+with this particular deployment
+
+212
+00:09:30,000 --> 00:09:32,000
+feel free to hit us up with an email
+
+213
+00:09:32,000 --> 00:09:35,000
+and we are always here to answer student questions.
+
+214
+00:09:35,000 --> 00:09:35,000
+Take care.
+

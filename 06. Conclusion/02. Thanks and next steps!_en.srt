@@ -1,0 +1,172 @@
+1
+00:00:00,000 --> 00:00:02,000
+Instructor: Congratulations on reaching
+
+2
+00:00:02,000 --> 00:00:03,000
+the end of this course.
+
+3
+00:00:03,000 --> 00:00:06,000
+Please take some time to celebrate your accomplishments
+
+4
+00:00:06,000 --> 00:00:09,000
+in whatever way that means for you.
+
+5
+00:00:09,000 --> 00:00:12,000
+We've covered a lot of ground, enough to manage
+
+6
+00:00:12,000 --> 00:00:15,000
+and deploy applications within the DevOps environment,
+
+7
+00:00:15,000 --> 00:00:19,000
+and yet we've just scratched the surface of what's possible.
+
+8
+00:00:19,000 --> 00:00:22,000
+We've learned, you've learned, about boards, repos,
+
+9
+00:00:22,000 --> 00:00:25,000
+pipelines and test plans, but as you go,
+
+10
+00:00:25,000 --> 00:00:28,000
+remember that DevOps is a framework,
+
+11
+00:00:28,000 --> 00:00:30,000
+and it can utilize lots of tools.
+
+12
+00:00:30,000 --> 00:00:33,000
+As you leverage DevOps for your teams,
+
+13
+00:00:33,000 --> 00:00:37,000
+you may encounter tools and terms like Docker,
+
+14
+00:00:37,000 --> 00:00:42,000
+Jenkins, Maven, Kubernetes, NuGet, Node.js,
+
+15
+00:00:42,000 --> 00:00:46,000
+Terraform, Salt, Chef, Ansible, Puppet.
+
+16
+00:00:46,000 --> 00:00:47,000
+You get the idea.
+
+17
+00:00:47,000 --> 00:00:49,000
+The list literally goes on and on.
+
+18
+00:00:49,000 --> 00:00:52,000
+It can be overwhelming, but the good news is
+
+19
+00:00:52,000 --> 00:00:54,000
+that you now have the foundation
+
+20
+00:00:54,000 --> 00:00:56,000
+on which to further your learning.
+
+21
+00:00:56,000 --> 00:00:59,000
+So you could use this foundation to add tools
+
+22
+00:00:59,000 --> 00:01:03,000
+to the tool belt, to read documentation on Docker,
+
+23
+00:01:03,000 --> 00:01:06,000
+for example, and understand how it might fit
+
+24
+00:01:06,000 --> 00:01:08,000
+into the DevOps ecosystem.
+
+25
+00:01:08,000 --> 00:01:10,000
+You may even want to use this foundation
+
+26
+00:01:10,000 --> 00:01:14,000
+to pursue a certification on Azure DevOps.
+
+27
+00:01:14,000 --> 00:01:16,000
+I've left one more resource attached
+
+28
+00:01:16,000 --> 00:01:18,000
+to this lesson that contains info
+
+29
+00:01:18,000 --> 00:01:20,000
+about where and how to get started.
+
+30
+00:01:20,000 --> 00:01:25,000
+As I record this, there are 60,000 open DevOps jobs posted
+
+31
+00:01:25,000 --> 00:01:28,000
+on LinkedIn, and as I mentioned in the course intro,
+
+32
+00:01:28,000 --> 00:01:31,000
+companies all over the world are moving toward DevOps,
+
+33
+00:01:31,000 --> 00:01:32,000
+and there's a shortage of people
+
+34
+00:01:32,000 --> 00:01:34,000
+who understand these tools and concepts.
+
+35
+00:01:34,000 --> 00:01:38,000
+On that note, if I can answer any questions you have,
+
+36
+00:01:38,000 --> 00:01:40,000
+I'm always here to support the courses I teach.
+
+37
+00:01:40,000 --> 00:01:42,000
+You can post a question to the Q and A section
+
+38
+00:01:42,000 --> 00:01:45,000
+of the course, and you could always shoot me an email
+
+39
+00:01:45,000 --> 00:01:48,000
+at the address shown on the screen.
+
+40
+00:01:48,000 --> 00:01:51,000
+Finally, remember that sharing a review is always
+
+41
+00:01:51,000 --> 00:01:53,000
+the best thanks an author can get.
+
+42
+00:01:53,000 --> 00:01:55,000
+So thanks for watching and best wishes
+
+43
+00:01:55,000 --> 00:01:57,000
+as you continue your DevOps journey.
+

@@ -1,0 +1,328 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: So now that we have done some button clicking
+
+2
+00:00:04,000 --> 00:00:06,000
+and set up our environment,
+
+3
+00:00:06,000 --> 00:00:10,000
+let's turn to some more conceptual items here in this lesson
+
+4
+00:00:10,000 --> 00:00:14,000
+and answer this fundamental question, what is DevOps anyway?
+
+5
+00:00:14,000 --> 00:00:17,000
+DevOps, as I mentioned right from the get go,
+
+6
+00:00:17,000 --> 00:00:20,000
+is more of a framework than anything else.
+
+7
+00:00:20,000 --> 00:00:23,000
+It also includes a standardized vocabulary
+
+8
+00:00:23,000 --> 00:00:26,000
+and a standardized set of practices.
+
+9
+00:00:26,000 --> 00:00:28,000
+That framework, that vocabulary,
+
+10
+00:00:28,000 --> 00:00:32,000
+those practices are designed to reduce the time
+
+11
+00:00:32,000 --> 00:00:34,000
+between committing a software change
+
+12
+00:00:34,000 --> 00:00:36,000
+and the time that change is placed
+
+13
+00:00:36,000 --> 00:00:37,000
+into the production environment,
+
+14
+00:00:37,000 --> 00:00:41,000
+while at the same time ensuring high quality.
+
+15
+00:00:41,000 --> 00:00:44,000
+So that's what DevOps is.
+
+16
+00:00:44,000 --> 00:00:47,000
+Now let's answer, let's further define what DevOps is
+
+17
+00:00:47,000 --> 00:00:49,000
+by defining what it is not.
+
+18
+00:00:49,000 --> 00:00:53,000
+And to do that, let's look at a typical workflow
+
+19
+00:00:53,000 --> 00:00:55,000
+for getting code into production
+
+20
+00:00:55,000 --> 00:01:00,000
+prior to the evolution of the DevOps framework.
+
+21
+00:01:00,000 --> 00:01:03,000
+So in the thing that proceeded DevOps,
+
+22
+00:01:03,000 --> 00:01:06,000
+developers would typically create code
+
+23
+00:01:06,000 --> 00:01:10,000
+and then put that code into something called source control.
+
+24
+00:01:10,000 --> 00:01:12,000
+The QA department,
+
+25
+00:01:12,000 --> 00:01:16,000
+QA people would then test that new source code.
+
+26
+00:01:16,000 --> 00:01:19,000
+They would log bugs and then they would push those bugs
+
+27
+00:01:19,000 --> 00:01:20,000
+back to the development team.
+
+28
+00:01:20,000 --> 00:01:23,000
+And then you rinse and repeat this process
+
+29
+00:01:23,000 --> 00:01:28,000
+until that code is placed into the operations queue.
+
+30
+00:01:28,000 --> 00:01:32,000
+Now, operations releases that code into production,
+
+31
+00:01:32,000 --> 00:01:34,000
+and if a problem is encountered,
+
+32
+00:01:34,000 --> 00:01:37,000
+then we roll back that pushed code, that newly pushed code,
+
+33
+00:01:37,000 --> 00:01:39,000
+and the code is sent back to the development team
+
+34
+00:01:39,000 --> 00:01:43,000
+for any kind of improvements and bug fixes and so on.
+
+35
+00:01:43,000 --> 00:01:48,000
+So the bottom line is that prior to DevOps,
+
+36
+00:01:48,000 --> 00:01:53,000
+development and operations were two separate things.
+
+37
+00:01:53,000 --> 00:01:55,000
+So that's what isn't DevOps.
+
+38
+00:01:55,000 --> 00:01:59,000
+So now let's redefine what is DevOps.
+
+39
+00:01:59,000 --> 00:02:04,000
+With DevOps, as the name implies, the two silos become one.
+
+40
+00:02:04,000 --> 00:02:07,000
+Development and operations are combined
+
+41
+00:02:07,000 --> 00:02:11,000
+into an entity that can do continuous deployment
+
+42
+00:02:11,000 --> 00:02:13,000
+and continuous improving of the software.
+
+43
+00:02:13,000 --> 00:02:16,000
+So the benefits of DevOps organizations
+
+44
+00:02:16,000 --> 00:02:18,000
+are that the time to market
+
+45
+00:02:18,000 --> 00:02:22,000
+for the code and features of products is reduced.
+
+46
+00:02:22,000 --> 00:02:25,000
+The quality of that code is improved
+
+47
+00:02:25,000 --> 00:02:28,000
+because a lot of problems are caught early on
+
+48
+00:02:28,000 --> 00:02:30,000
+in the development pipeline.
+
+49
+00:02:30,000 --> 00:02:32,000
+And then as a result of those two things,
+
+50
+00:02:32,000 --> 00:02:33,000
+you have a better culture at work.
+
+51
+00:02:33,000 --> 00:02:36,000
+You have less friction between departments,
+
+52
+00:02:36,000 --> 00:02:39,000
+you have less burnout, you're not constantly fighting fires,
+
+53
+00:02:39,000 --> 00:02:41,000
+and you have a much better chance
+
+54
+00:02:41,000 --> 00:02:44,000
+of forming a collaborative environment
+
+55
+00:02:44,000 --> 00:02:46,000
+rather than a culture of blame.
+
+56
+00:02:46,000 --> 00:02:50,000
+So, in short, DevOps is a set of practices.
+
+57
+00:02:50,000 --> 00:02:52,000
+It's not one particular thing.
+
+58
+00:02:52,000 --> 00:02:54,000
+There are lots of tools that can be used
+
+59
+00:02:54,000 --> 00:02:57,000
+to implement DevOps successfully,
+
+60
+00:02:57,000 --> 00:02:58,000
+and we're going to be looking at
+
+61
+00:02:58,000 --> 00:03:01,000
+one set of those tools in an Azure environment.
+
+62
+00:03:01,000 --> 00:03:03,000
+But as the graphic indicates here,
+
+63
+00:03:03,000 --> 00:03:06,000
+it is a continuous integrated set of features
+
+64
+00:03:06,000 --> 00:03:09,000
+that helps organizations plan, work, collaborate
+
+65
+00:03:09,000 --> 00:03:14,000
+on code development, and then build and deploy applications.
+
+66
+00:03:14,000 --> 00:03:17,000
+So in the Azure environment here,
+
+67
+00:03:17,000 --> 00:03:22,000
+we are going to be encountering a specific set of tools
+
+68
+00:03:22,000 --> 00:03:26,000
+that represents one way of creating a DevOps organization.
+
+69
+00:03:26,000 --> 00:03:31,000
+And those tools are Azure boards, repos, pipelines,
+
+70
+00:03:31,000 --> 00:03:33,000
+test plans, and artifacts.
+
+71
+00:03:33,000 --> 00:03:35,000
+And really, this sets up the outline
+
+72
+00:03:35,000 --> 00:03:38,000
+for the rest of the course and what we'll be doing.
+
+73
+00:03:38,000 --> 00:03:40,000
+We'll be using a board to plan.
+
+74
+00:03:40,000 --> 00:03:41,000
+We'll be using a repo.
+
+75
+00:03:41,000 --> 00:03:44,000
+We'll be using all of these Azure tools
+
+76
+00:03:44,000 --> 00:03:47,000
+to deliver on the promise of DevOps.
+
+77
+00:03:47,000 --> 00:03:49,000
+Now, as I wrap things up, I'll mention
+
+78
+00:03:49,000 --> 00:03:52,000
+that this lesson has set a conceptual framework
+
+79
+00:03:52,000 --> 00:03:55,000
+for what DevOps is and the benefits it provides
+
+80
+00:03:55,000 --> 00:03:58,000
+to those organizations that use DevOps.
+
+81
+00:03:58,000 --> 00:04:01,000
+In terms of how DevOps can impact you,
+
+82
+00:04:01,000 --> 00:04:03,000
+I'll tackle that in the next lesson.
+

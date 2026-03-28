@@ -1,0 +1,183 @@
+1
+00:00:02,000 --> 00:00:08,000
+Chúng ta sẽ có một bài học ở đây để đảm bảo rằng chúng ta có nền tảng khái niệm vững chắc trước khi bắt đầu mở
+
+2
+00:00:08,000 --> 00:00:11,000
+các pipeline Azure DevOps và thực hiện các thao tác nhấp chuột.
+
+3
+00:00:11,000 --> 00:00:19,000
+Bởi vì như bạn sẽ sớm thấy, có hàng nghìn cách kết hợp khác nhau để bạn có thể thực hiện triển khai
+
+4
+00:00:19,000 --> 00:00:21,000
+với một pipeline Azure.
+
+5
+00:00:22,000 --> 00:00:28,000
+Và vì vậy, các chi tiết cụ thể sẽ rất đặc trưng cho môi trường triển khai của bạn, loại
+
+6
+00:00:28,000 --> 00:00:34,000
+công cụ mà các nhà phát triển của bạn sử dụng và loại nền tảng mà mã của bạn được triển khai lên.
+
+7
+00:00:34,000 --> 00:00:40,000
+Vì vậy, một lần nữa, chúng ta chỉ muốn kết nối nhiều khái niệm mà chúng ta đã tiếp xúc cho đến nay về mặt
+
+8
+00:00:40,000 --> 00:00:47,000
+hiểu cách một kho lưu trữ Azure hoạt động để quản lý mã của chúng ta, hiểu một số thuật ngữ đi kèm
+
+9
+00:00:47,000 --> 00:00:53,000
+với một pipeline Azure và hiểu tất cả những điều này nhằm mục đích gì.
+
+10
+00:00:53,000 --> 00:00:57,000
+Vì vậy, tôi có một slide ở đây tóm tắt khung triển khai DevOps.
+
+11
+00:00:57,000 --> 00:01:04,000
+Và nó bắt đầu với việc tạo một nhánh, kết nối với kho lưu trữ, sao chép kho lưu trữ
+
+12
+00:01:04,000 --> 00:01:05,000
+trong hầu hết các trường hợp.
+
+13
+00:01:05,000 --> 00:01:07,000
+Tạo một yêu cầu kéo nhánh.
+
+14
+00:01:07,000 --> 00:01:08,000
+Hợp nhất nhánh.
+
+15
+00:01:08,000 --> 00:01:13,000
+Chúng ta đã dành toàn bộ một phần để làm điều này trong môi trường Azure DevOps.
+
+16
+00:01:13,000 --> 00:01:15,000
+Bây giờ, về cơ bản, chúng ta đang ở đây.
+
+17
+00:01:15,000 --> 00:01:23,000
+Chúng ta đang ở mũi tên này khởi động khi có một lần hợp nhất vào nhánh master của mã của chúng ta trong kho lưu trữ.
+
+18
+00:01:23,000 --> 00:01:26,000
+Đó là lúc pipeline Azure bắt đầu.
+
+19
+00:01:26,000 --> 00:01:33,000
+Và nó lấy mã đó và chịu trách nhiệm chạy các tác vụ để triển khai mã đó.
+
+20
+00:01:33,000 --> 00:01:38,000
+Nói cách khác, bạn có thể coi tác nhân build và công việc bạn sẽ làm trong pipeline là
+
+21
+00:01:38,000 --> 00:01:39,000
+cách thực hiện.
+
+22
+00:01:39,000 --> 00:01:40,000
+Đây là những gì.
+
+23
+00:01:40,000 --> 00:01:41,000
+Đây là kho lưu trữ.
+
+24
+00:01:41,000 --> 00:01:42,000
+Đây là mã của bạn.
+
+25
+00:01:42,000 --> 00:01:43,000
+Đây là cách thực hiện.
+
+26
+00:01:43,000 --> 00:01:48,000
+Đây là cách nó đến với người dùng cuối của bạn và cách nó mang lại giá trị.
+
+27
+00:01:48,000 --> 00:01:55,000
+Vì vậy, một lần nữa, trong phần còn lại của phần này, chúng ta sẽ sử dụng Azure Pipelines để tạo tác nhân build này
+
+28
+00:01:55,000 --> 00:01:58,000
+sẽ thực hiện việc build, kiểm thử và triển khai.
+
+29
+00:01:58,000 --> 00:02:03,000
+Và nó sẽ chạy các tác vụ mà chúng ta định nghĩa trong định nghĩa build.
+
+30
+00:02:03,000 --> 00:02:04,000
+Đó là những gì nó làm.
+
+31
+00:02:04,000 --> 00:02:08,000
+Nó chỉ đơn giản là xem xét kho lưu trữ của bạn và xem xét nhánh master đó.
+
+32
+00:02:08,000 --> 00:02:13,000
+Và sau đó, một khi điều đó được cập nhật, nó sẽ bắt đầu thực hiện triển khai liên tục.
+
+33
+00:02:13,000 --> 00:02:16,000
+Đây là việc triển khai triển khai liên tục.
+
+34
+00:02:16,000 --> 00:02:23,000
+Khi điều này xảy ra, các nhà phát triển có niềm tin vào bản build đã được kiểm thử và họ biết
+
+35
+00:02:23,000 --> 00:02:26,000
+nó sẽ không làm hỏng mọi thứ sau khi được triển khai.
+
+36
+00:02:26,000 --> 00:02:27,000
+Nếu có sự cố.
+
+37
+00:02:27,000 --> 00:02:35,000
+Tuy nhiên, điều hay khác về những gì tác nhân build làm là nó có thể xác định một commit có thể
+
+38
+00:02:35,000 --> 00:02:38,000
+là nguồn gốc của một vấn đề.
+
+39
+00:02:38,000 --> 00:02:45,000
+Vì vậy, về mặt khái niệm, đây là các thành phần quan trọng của một pipeline để hiểu, bởi vì bạn có thể sử dụng
+
+40
+00:02:45,000 --> 00:02:49,000
+nhiều công cụ khác nhau để triển khai DevOps.
+
+41
+00:02:49,000 --> 00:02:54,000
+Ưu điểm của Azure DevOps, hoặc một trong những ưu điểm là bạn có tất cả những điều này ở một nơi.
+
+42
+00:02:54,000 --> 00:02:54,000
+Đó là một môi trường tích hợp để quản lý công việc của bạn và phát triển chức năng mới, và sau đó triển khai
+
+43
+00:02:54,000 --> 00:03:02,000
+mã đó vào đám mây.
+
+44
+00:03:02,000 --> 00:03:04,000
+Trong bài học tiếp theo, chúng ta sẽ tiếp tục khám phá khái niệm so sánh bản build và bản phát hành, và
+
+45
+00:03:04,000 --> 00:03:10,000
+sau đó chúng ta sẽ đi vào các thao tác nhấp chuột và tạo pipeline build đầu tiên của mình.
+
+46
+00:03:10,000 --> 00:03:13,000
+Kết thúc.

@@ -1,0 +1,408 @@
+1
+00:00:02,000 --> 00:00:05,000
+-: Azure Boards supports linking your project with GitHub
+
+2
+00:00:05,000 --> 00:00:09,000
+which allows you to link a GitHub commit
+
+3
+00:00:09,000 --> 00:00:13,000
+and pull request to an Azure work item.
+
+4
+00:00:13,000 --> 00:00:15,000
+So what this means is that you can use GitHub
+
+5
+00:00:15,000 --> 00:00:17,000
+for your software development,
+
+6
+00:00:17,000 --> 00:00:19,000
+specifically the management
+
+7
+00:00:19,000 --> 00:00:23,000
+of your code while you use Azure Boards to plan
+
+8
+00:00:23,000 --> 00:00:26,000
+and track the entire project.
+
+9
+00:00:26,000 --> 00:00:29,000
+If you're already using GitHub, that's great,
+
+10
+00:00:29,000 --> 00:00:31,000
+and you know exactly the significance
+
+11
+00:00:31,000 --> 00:00:33,000
+of what I'm talking about here.
+
+12
+00:00:33,000 --> 00:00:36,000
+If you're unfamiliar with GitHub and repos and some
+
+13
+00:00:36,000 --> 00:00:38,000
+of those concepts,
+
+14
+00:00:38,000 --> 00:00:40,000
+then I recommend watching the sections
+
+15
+00:00:40,000 --> 00:00:44,000
+on Azure repos and then coming back here
+
+16
+00:00:44,000 --> 00:00:45,000
+if and when you decide that
+
+17
+00:00:45,000 --> 00:00:47,000
+that's the workflow you want to go with,
+
+18
+00:00:47,000 --> 00:00:51,000
+linking your GitHub and your Azure boards.
+
+19
+00:00:51,000 --> 00:00:52,000
+So in terms of the button clicking,
+
+20
+00:00:52,000 --> 00:00:54,000
+it's very straightforward.
+
+21
+00:00:54,000 --> 00:00:56,000
+I've got the feature-rich EPICS project here
+
+22
+00:00:56,000 --> 00:00:59,000
+and I just need to go to project settings.
+
+23
+00:00:59,000 --> 00:01:02,000
+So in any of the project settings that you are working
+
+24
+00:01:02,000 --> 00:01:03,000
+with under Boards,
+
+25
+00:01:03,000 --> 00:01:06,000
+go to GitHub Connections.
+
+26
+00:01:06,000 --> 00:01:07,000
+When you are setting this up,
+
+27
+00:01:07,000 --> 00:01:09,000
+you will connect your GitHub account,
+
+28
+00:01:09,000 --> 00:01:12,000
+and from there you have a couple of options.
+
+29
+00:01:12,000 --> 00:01:15,000
+But the most straightforward way is that you are just going
+
+30
+00:01:15,000 --> 00:01:18,000
+to do username and password
+
+31
+00:01:18,000 --> 00:01:21,000
+and then you're going to authorize Azure Boards.
+
+32
+00:01:21,000 --> 00:01:24,000
+So I'll enter this in, let's confirm.
+
+33
+00:01:25,000 --> 00:01:25,000
+And then finally,
+
+34
+00:01:25,000 --> 00:01:28,000
+you just add your GitHub repository.
+
+35
+00:01:28,000 --> 00:01:29,000
+So any of the repositories,
+
+36
+00:01:29,000 --> 00:01:30,000
+you see four
+
+37
+00:01:30,000 --> 00:01:33,000
+that I've got stored up in my GitHub account.
+
+38
+00:01:33,000 --> 00:01:37,000
+So depending on what I want to connect,
+
+39
+00:01:37,000 --> 00:01:38,000
+all I have to do is either select
+
+40
+00:01:38,000 --> 00:01:43,000
+or deselect the appropriate GitHub repositories
+
+41
+00:01:43,000 --> 00:01:45,000
+that I want to track with my Azure boards.
+
+42
+00:01:45,000 --> 00:01:47,000
+So I'll just choose this one, Hello world,
+
+43
+00:01:47,000 --> 00:01:50,000
+the very first one we created in this demo environment.
+
+44
+00:01:50,000 --> 00:01:53,000
+And then your last page will just summarize your choices
+
+45
+00:01:53,000 --> 00:01:56,000
+and then you'll approve, install, and authorize.
+
+46
+00:01:56,000 --> 00:01:58,000
+Now to show you what this might look like
+
+47
+00:01:58,000 --> 00:01:59,000
+once we have the link
+
+48
+00:01:59,000 --> 00:02:03,000
+between Azure Boards and your GitHub repository,
+
+49
+00:02:03,000 --> 00:02:05,000
+I can go back to my work items here on our boards
+
+50
+00:02:05,000 --> 00:02:07,000
+and let's take this user story,
+
+51
+00:02:07,000 --> 00:02:09,000
+add a mobile shopping cart.
+
+52
+00:02:09,000 --> 00:02:10,000
+I'll go ahead and look at the details.
+
+53
+00:02:10,000 --> 00:02:12,000
+And I've done this already.
+
+54
+00:02:12,000 --> 00:02:16,000
+I have made a change to the repo in GitHub
+
+55
+00:02:16,000 --> 00:02:20,000
+and then I've added a link to the work item.
+
+56
+00:02:20,000 --> 00:02:21,000
+So this work item,
+
+57
+00:02:21,000 --> 00:02:22,000
+add Mobile Shopping cart,
+
+58
+00:02:22,000 --> 00:02:25,000
+in the development area over here,
+
+59
+00:02:25,000 --> 00:02:27,000
+you'll be able to add a link.
+
+60
+00:02:27,000 --> 00:02:28,000
+And then when you click on that,
+
+61
+00:02:28,000 --> 00:02:31,000
+you can choose from the link type.
+
+62
+00:02:31,000 --> 00:02:32,000
+And the first time you visit this,
+
+63
+00:02:32,000 --> 00:02:34,000
+you might see some different hyperlinks over here.
+
+64
+00:02:34,000 --> 00:02:37,000
+Again, it's very, very self-explanatory
+
+65
+00:02:37,000 --> 00:02:41,000
+but you can change the link type if you mess up.
+
+66
+00:02:41,000 --> 00:02:44,000
+It's almost impossible to mess up if you use the hyperlink
+
+67
+00:02:44,000 --> 00:02:46,000
+but you are linking it to a GitHub commit
+
+68
+00:02:46,000 --> 00:02:48,000
+or a GitHub pull request that will have a URL.
+
+69
+00:02:49,000 --> 00:02:51,000
+And then you enter the URL there.
+
+70
+00:02:51,000 --> 00:02:54,000
+You can copy and paste it from your GitHub repository.
+
+71
+00:02:54,000 --> 00:02:55,000
+But when you're done,
+
+72
+00:02:55,000 --> 00:02:57,000
+you will have something like this
+
+73
+00:02:57,000 --> 00:03:01,000
+where you'll be able to click on the hyperlink
+
+74
+00:03:01,000 --> 00:03:05,000
+and the hyperlink will open up your GitHub repository.
+
+75
+00:03:05,000 --> 00:03:06,000
+And not only that,
+
+76
+00:03:06,000 --> 00:03:09,000
+it opens up the commit in this case that it's linked to.
+
+77
+00:03:09,000 --> 00:03:13,000
+So this is a just a quick little update of the Read Me file
+
+78
+00:03:13,000 --> 00:03:15,000
+in this repository,
+
+79
+00:03:15,000 --> 00:03:17,000
+we have described the project that was the original
+
+80
+00:03:17,000 --> 00:03:19,000
+and then that is the commit.
+
+81
+00:03:19,000 --> 00:03:21,000
+Now if all of this is a little bit fuzzy,
+
+82
+00:03:21,000 --> 00:03:22,000
+it will make more sense
+
+83
+00:03:22,000 --> 00:03:26,000
+once you explore the section on repos.
+
+84
+00:03:26,000 --> 00:03:28,000
+If you're already storing code in GitHub,
+
+85
+00:03:28,000 --> 00:03:31,000
+this probably already makes perfect sense.
+
+86
+00:03:31,000 --> 00:03:32,000
+And just to drive the point home,
+
+87
+00:03:32,000 --> 00:03:35,000
+we'll go back to work items here,
+
+88
+00:03:35,000 --> 00:03:37,000
+and we will try this
+
+89
+00:03:37,000 --> 00:03:40,000
+on another work item or an EPIC or a feature here.
+
+90
+00:03:40,000 --> 00:03:42,000
+Open it up.
+
+91
+00:03:42,000 --> 00:03:44,000
+And then on the right hand side,
+
+92
+00:03:44,000 --> 00:03:48,000
+you should be able to link a GitHub commit or pull request
+
+93
+00:03:48,000 --> 00:03:51,000
+to the work item that you've opened up.
+
+94
+00:03:51,000 --> 00:03:53,000
+For more specific use cases,
+
+95
+00:03:53,000 --> 00:03:56,000
+such as doing your GitHub commits
+
+96
+00:03:56,000 --> 00:04:00,000
+and pull request from an integrated development environment,
+
+97
+00:04:00,000 --> 00:04:03,000
+see the Azure DevOps documentation.
+
+98
+00:04:03,000 --> 00:04:05,000
+I'll leave a link on the screen
+
+99
+00:04:05,000 --> 00:04:08,000
+so you can look up those specific types of use cases
+
+100
+00:04:08,000 --> 00:04:10,000
+and you can always drop me a line
+
+101
+00:04:10,000 --> 00:04:12,000
+using the email address that I will leave you with
+
+102
+00:04:12,000 --> 00:04:15,000
+at the conclusion of the course.
+

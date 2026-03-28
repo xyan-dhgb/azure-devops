@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:03,000
+-: Now that we've used Azure DevOps to define
+
+2
+00:00:03,000 --> 00:00:05,000
+the development work and have managed that work
+
+3
+00:00:05,000 --> 00:00:06,000
+in an Azure repo,
+
+4
+00:00:06,000 --> 00:00:09,000
+we're ready for what's typically the next phase,
+
+5
+00:00:09,000 --> 00:00:12,000
+deploying the code using Azure Pipelines.
+
+6
+00:00:12,000 --> 00:00:14,000
+As you'll soon see, there are two different kinds of
+
+7
+00:00:14,000 --> 00:00:18,000
+pipelines used to get code into production,
+
+8
+00:00:18,000 --> 00:00:21,000
+a build pipeline and a release pipeline.
+
+9
+00:00:21,000 --> 00:00:25,000
+In a nutshell, the build pipeline manages what gets built,
+
+10
+00:00:25,000 --> 00:00:28,000
+and the release pipeline manages where.
+
+11
+00:00:28,000 --> 00:00:31,000
+Of course, we'll explore in more detail as we continue on.
+

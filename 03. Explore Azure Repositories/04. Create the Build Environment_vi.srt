@@ -1,0 +1,367 @@
+1
+00:00:00,000 --> 00:00:02,000
+(tiếng không khí vo vo)
+
+2
+00:00:02,000 --> 00:00:04,000
+Giảng viên: Vậy nếu mục tiêu của bạn là theo dõi
+
+3
+00:00:04,000 --> 00:00:07,000
+từng bài tập trong khóa học này,
+
+4
+00:00:07,000 --> 00:00:09,000
+đây là một bài học rất quan trọng và trong bài học này,
+
+5
+00:00:09,000 --> 00:00:11,000
+chúng ta sẽ tạo môi trường build,
+
+6
+00:00:11,000 --> 00:00:14,000
+và việc này sẽ chỉ mất vài khoảnh khắc
+
+7
+00:00:14,000 --> 00:00:16,000
+thời gian của tôi để thiết lập,
+
+8
+00:00:16,000 --> 00:00:19,000
+nhưng sẽ mất vài phút thời gian của bạn để phát triển
+
+9
+00:00:19,000 --> 00:00:21,000
+hoặc tạo môi trường build này.
+
+10
+00:00:21,000 --> 00:00:25,000
+Vì vậy, về cơ bản, bài học này chỉ bao gồm một danh sách kiểm tra,
+
+11
+00:00:25,000 --> 00:00:27,000
+khi chúng ta xây dựng môi trường build.
+
+12
+00:00:27,000 --> 00:00:31,000
+Chúng ta muốn cài đặt Node.js trước.
+
+13
+00:00:31,000 --> 00:00:33,000
+Chúng ta muốn cài đặt Git.
+
+14
+00:00:33,000 --> 00:00:37,000
+Sau đó, chúng ta muốn cài đặt một IDE như Visual Studio,
+
+15
+00:00:37,000 --> 00:00:39,000
+và sau đó cuối cùng chúng ta muốn tạo tài khoản GitHub của mình.
+
+16
+00:00:39,000 --> 00:00:42,000
+Bây giờ, tôi nói cuối cùng, như thể đây là một trình tự,
+
+17
+00:00:42,000 --> 00:00:46,000
+nhưng nó không nhất thiết phải diễn ra theo bất kỳ thứ tự cụ thể nào.
+
+18
+00:00:46,000 --> 00:00:49,000
+Bây giờ, về việc thực hiện các tác vụ này,
+
+19
+00:00:49,000 --> 00:00:52,000
+bạn có thể bắt đầu bằng một tìm kiếm trên Google
+
+20
+00:00:52,000 --> 00:00:55,000
+hoặc tương tự như cài đặt Node.js, cài đặt Git.
+
+21
+00:00:55,000 --> 00:00:57,000
+Vì vậy, có lý do tại sao tôi để những từ đó ở đây
+
+22
+00:00:57,000 --> 00:01:00,000
+trên slide, và sau đó tạo tài khoản GitHub,
+
+23
+00:01:00,000 --> 00:01:01,000
+bạn chỉ cần điều hướng đến GitHub.
+
+24
+00:01:01,000 --> 00:01:04,000
+Như bạn có thể thấy, tôi đã mở Microsoft Edge,
+
+25
+00:01:04,000 --> 00:01:06,000
+và tôi đã mở bốn tab,
+
+26
+00:01:06,000 --> 00:01:09,000
+và chúng đại diện cho bốn tác vụ mà chúng ta cần
+
+27
+00:01:09,000 --> 00:01:11,000
+thực hiện để chuẩn bị cho một số
+
+28
+00:01:11,000 --> 00:01:15,000
+bài tập khác khi chúng ta xây dựng pipeline Azure của mình.
+
+29
+00:01:15,000 --> 00:01:18,000
+Vì vậy, đầu tiên, chúng ta muốn tải xuống Node.js
+
+30
+00:01:18,000 --> 00:01:21,000
+và một lần nữa, chỉ cần tìm kiếm Node.js,
+
+31
+00:01:21,000 --> 00:01:24,000
+và bạn sẽ nhanh chóng đến trang này.
+
+32
+00:01:24,000 --> 00:01:27,000
+Đó là một trang sẽ cung cấp cho bạn các tùy chọn
+
+33
+00:01:27,000 --> 00:01:28,000
+cho các nền tảng khác nhau.
+
+34
+00:01:28,000 --> 00:01:30,000
+Vì vậy, có trình cài đặt Windows.
+
+35
+00:01:30,000 --> 00:01:31,000
+Có trình cài đặt Mac,
+
+36
+00:01:31,000 --> 00:01:34,000
+và sau đó bạn có thể lấy mã nguồn Node.js,
+
+37
+00:01:34,000 --> 00:01:36,000
+nếu bạn muốn và cài đặt theo cách đó.
+
+38
+00:01:36,000 --> 00:01:38,000
+Chỉ để cung cấp cho bạn một vài khoảnh khắc ngữ cảnh ở đây,
+
+39
+00:01:38,000 --> 00:01:42,000
+môi trường Node.js bao gồm mọi thứ bạn cần
+
+40
+00:01:42,000 --> 00:01:45,000
+để thực thi một chương trình được viết bằng JavaScript,
+
+41
+00:01:45,000 --> 00:01:48,000
+và chúng ta sẽ làm việc với một chương trình JavaScript.
+
+42
+00:01:48,000 --> 00:01:50,000
+Bây giờ, một lần nữa, nếu bạn muốn làm việc
+
+43
+00:01:50,000 --> 00:01:52,000
+với một cái gì đó khác, điều đó hoàn toàn ổn.
+
+44
+00:01:52,000 --> 00:01:54,000
+Đây chỉ là thứ mà
+
+45
+00:01:54,000 --> 00:01:57,000
+nếu bạn muốn làm theo bài tập chính xác
+
+46
+00:01:57,000 --> 00:01:59,000
+như tôi đã có chúng ở đây trong khóa học này, bạn có thể làm điều đó,
+
+47
+00:01:59,000 --> 00:02:03,000
+nhưng nó sẽ tương đối dễ dàng để xem xung quanh
+
+48
+00:02:03,000 --> 00:02:07,000
+một chút và sử dụng các ứng dụng của riêng bạn
+
+49
+00:02:07,000 --> 00:02:09,000
+và sử dụng ngôn ngữ của riêng bạn,
+
+50
+00:02:09,000 --> 00:02:11,000
+bất kể ngôn ngữ ưa thích của bạn là gì.
+
+51
+00:02:11,000 --> 00:02:13,000
+Về việc cài đặt Git,
+
+52
+00:02:13,000 --> 00:02:16,000
+điều đó lẽ ra đã tự giải thích được.
+
+53
+00:02:16,000 --> 00:02:19,000
+Tôi đã dành một bài học khác để giải thích Git là gì.
+
+54
+00:02:19,000 --> 00:02:21,000
+Vì vậy, đây là nơi bạn có thể cài đặt,
+
+55
+00:02:21,000 --> 00:02:22,000
+và có rất nhiều cách khác nhau.
+
+56
+00:02:22,000 --> 00:02:25,000
+Không có cách nào đúng hay sai để cài đặt Git.
+
+57
+00:02:25,000 --> 00:02:27,000
+Vì vậy, bạn sẽ đến một trang như thế này,
+
+58
+00:02:27,000 --> 00:02:28,000
+và sau đó bạn có thể cài đặt từ Linux,
+
+59
+00:02:28,000 --> 00:02:31,000
+ngay từ dòng lệnh.
+
+60
+00:02:31,000 --> 00:02:34,000
+Bạn có thể thực hiện, cài đặt từ terminal, trên macOS.
+
+61
+00:02:34,000 --> 00:02:37,000
+Vì vậy, một lần nữa, bạn có thể đọc tài liệu ở đây
+
+62
+00:02:37,000 --> 00:02:40,000
+và thực hiện cài đặt Git.
+
+63
+00:02:40,000 --> 00:02:43,000
+Khi nói đến việc thực hiện các thay đổi đối với mã,
+
+64
+00:02:43,000 --> 00:02:45,000
+chúng ta sẽ cần một IDE.
+
+65
+00:02:45,000 --> 00:02:48,000
+IDE là viết tắt của
+
+66
+00:02:48,000 --> 00:02:50,000
+Môi trường Phát triển Tích hợp.
+
+67
+00:02:50,000 --> 00:02:53,000
+Trên thực tế, nó ở đây trên trang Visual Studio.
+
+68
+00:02:53,000 --> 00:02:55,000
+Bây giờ, nếu bạn điều hướng đến Tải xuống,
+
+69
+00:02:55,000 --> 00:02:58,000
+bạn sẽ thấy Visual Studio 2019.
+
+70
+00:02:58,000 --> 00:03:01,000
+Cái mà chúng ta muốn làm việc với.
+
+71
+00:03:01,000 --> 00:03:03,000
+Chà, bạn có thể làm việc với cái này nếu bạn muốn.
+
+72
+00:03:03,000 --> 00:03:06,000
+Bạn có thể làm việc với bất kỳ IDE nào mà bạn cảm thấy thoải mái,
+
+73
+00:03:06,000 --> 00:03:08,000
+nhưng cái mà tôi sẽ sử dụng là cái này,
+
+74
+00:03:08,000 --> 00:03:10,000
+Visual Studio Code.
+
+75
+00:03:10,000 --> 00:03:13,000
+Đó là trình soạn thảo mã nguồn mở
+
+76
+00:03:13,000 --> 00:03:14,000
+có sẵn từ Microsoft.
+
+77
+00:03:14,000 --> 00:03:16,000
+Vì vậy, bạn không nhất thiết cần
+
+78
+00:03:16,000 --> 00:03:21,000
+IDE đầy đủ tính năng của Visual Studio 2019,
+
+79
+00:03:22,000 --> 00:03:25,000
+nhưng ngay cả khi bạn chọn một trong số này, chúng có các bản dùng thử miễn phí.
+
+80
+00:03:25,000 --> 00:03:28,000
+Sự khác biệt ở đây là những thứ này chỉ là tải xuống miễn phí.
+
+81
+00:03:28,000 --> 00:03:31,000
+Vì vậy, điều đó đưa chúng ta đến GitHub, và khi bạn tham gia GitHub,
+
+82
+00:03:31,000 --> 00:03:34,000
+bạn có thể truy cập github.com và bắt đầu từ đó,
+
+83
+00:03:34,000 --> 00:03:37,000
+hoặc nếu bạn truy cập github.com/join,
+
+84
+00:03:37,000 --> 00:03:40,000
+bạn sẽ có thể tạo một tài khoản cá nhân,
+
+85
+00:03:40,000 --> 00:03:42,000
+và sau đó như bạn sẽ thấy sắp tới,
+
+86
+00:03:42,000 --> 00:03:45,000
+chúng ta sẽ kết nối với một kho lưu trữ hiện có,
+
+87
+00:03:45,000 --> 00:03:49,000
+tạo một bản sao của kho lưu trữ đó, một bản fork của kho lưu trữ đó,
+
+88
+00:03:49,000 --> 00:03:52,000
+và sau đó làm việc với kho lưu trữ đó cục bộ,
+
+89
+00:03:52,000 --> 00:03:56,000
+khi chúng ta làm việc với một ứng dụng rất đơn giản trong trình duyệt web.
+
+90
+00:03:56,000 --> 00:03:59,000
+Vì vậy, đó là danh sách kiểm tra của bạn cho bài học này.
+
+91
+00:03:59,000 --> 00:04:00,000
+Điều này sẽ chuẩn bị
+
+92
+00:04:00,000 --> 00:04:02,000
+cho công việc tiếp tục của chúng ta với Azure DevOps.

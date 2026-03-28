@@ -1,0 +1,271 @@
+1
+00:00:00,000 --> 00:00:02,000
+(tiếng gió rít)
+
+2
+00:00:02,000 --> 00:00:04,000
+Giảng viên: Khi bạn hợp nhất các nhánh
+
+3
+00:00:04,000 --> 00:00:06,000
+vào master, thì việc xóa
+
+4
+00:00:06,000 --> 00:00:09,000
+các nhánh đó khi bạn thực hiện
+
+5
+00:00:09,000 --> 00:00:11,000
+yêu cầu pull (pull request) luôn là một thông lệ tốt, và chúng ta sẽ
+
+6
+00:00:11,000 --> 00:00:13,000
+đi qua quy trình làm việc đó ngay tại đây.
+
+7
+00:00:13,000 --> 00:00:17,000
+Tôi sẽ sử dụng kho lưu trữ MacGuffin trong ví dụ này.
+
+8
+00:00:17,000 --> 00:00:20,000
+Đây là kho lưu trữ được lược bỏ, cơ bản của chúng tôi, (cười khúc khích)
+
+9
+00:00:20,000 --> 00:00:23,000
+không có gì trong đó, và tôi sẽ làm
+
+10
+00:00:23,000 --> 00:00:27,000
+với master là tạo một nhánh dev.
+
+11
+00:00:27,000 --> 00:00:29,000
+Vì vậy, tôi sẽ nhấp vào trình đơn thả xuống ở đây.
+
+12
+00:00:29,000 --> 00:00:31,000
+Tôi sẽ tạo một nhánh mới,
+
+13
+00:00:31,000 --> 00:00:33,000
+và tôi sẽ đặt tên là Dev vì đây là nhánh
+
+14
+00:00:33,000 --> 00:00:36,000
+tôi sẽ sử dụng để thêm các tệp và tính năng mới.
+
+15
+00:00:36,000 --> 00:00:39,000
+Vì vậy, macguffin/vcdev.
+
+16
+00:00:39,000 --> 00:00:41,000
+Không sao, dựa trên master,
+
+17
+00:00:41,000 --> 00:00:43,000
+và tôi sẽ tạo nhánh.
+
+18
+00:00:43,000 --> 00:00:46,000
+Vì vậy, tôi đang thử nghiệm trên nhánh mới này,
+
+19
+00:00:46,000 --> 00:00:50,000
+và tôi sẽ thêm một tệp mới vào nhánh này,
+
+20
+00:00:50,000 --> 00:00:53,000
+và tôi sẽ thêm một tệp Markdown khác.
+
+21
+00:00:54,000 --> 00:00:56,000
+Vì vậy, tôi đã có tên tệp mới ở đây
+
+22
+00:00:56,000 --> 00:00:59,000
+newfeatures.md và Create (Tạo),
+
+23
+00:00:59,000 --> 00:01:02,000
+và đây là tệp mà tôi có thể chỉnh sửa trong trình duyệt.
+
+24
+00:01:02,000 --> 00:01:03,000
+Vì vậy, đó là nội dung,
+
+25
+00:01:03,000 --> 00:01:05,000
+và tôi có thể thêm một tiêu đề.
+
+26
+00:01:07,000 --> 00:01:09,000
+Đây là tệp mới của tôi. Đây là mã mới của tôi.
+
+27
+00:01:09,000 --> 00:01:11,000
+Bạn có thể, tất nhiên, dừng phát lại
+
+28
+00:01:11,000 --> 00:01:14,000
+và nhập bất cứ thứ gì bạn muốn vào tệp.
+
+29
+00:01:14,000 --> 00:01:17,000
+Tôi đang mượn ý tưởng từ "Silicon Valley",
+
+30
+00:01:17,000 --> 00:01:22,000
+bộ phim, cố gắng tạo một ứng dụng xác định xúc xích.
+
+31
+00:01:22,000 --> 00:01:25,000
+Trong mọi trường hợp, chúng ta đã sẵn sàng để thực hiện commit,
+
+32
+00:01:25,000 --> 00:01:27,000
+và chúng ta đã thêm một số tính năng mới.
+
+33
+00:01:27,000 --> 00:01:29,000
+Tên nhánh là đây.
+
+34
+00:01:29,000 --> 00:01:30,000
+Chúng ta sẽ thực hiện commit.
+
+35
+00:01:31,000 --> 00:01:34,000
+Sau commit, chúng ta sẵn sàng tạo yêu cầu pull.
+
+36
+00:01:34,000 --> 00:01:37,000
+Vì vậy, chúng ta chuyển sang Yêu cầu Pull (Poll Requests),
+
+37
+00:01:37,000 --> 00:01:39,000
+và tôi đã sẵn sàng tạo yêu cầu pull này.
+
+38
+00:01:39,000 --> 00:01:40,000
+Vì vậy, đó là tệp.
+
+39
+00:01:40,000 --> 00:01:42,000
+Đó là những thay đổi đối với tệp,
+
+40
+00:01:42,000 --> 00:01:45,000
+và như bạn đã thấy trước đây, bạn có thể thêm người xem,
+
+41
+00:01:45,000 --> 00:01:48,000
+đính kèm nó vào một mục công việc và sau đó ở đây,
+
+42
+00:01:48,000 --> 00:01:49,000
+bạn có thể tạo bản nháp nếu muốn,
+
+43
+00:01:49,000 --> 00:01:51,000
+hoặc bạn có thể tiếp tục và nhấp vào Create (Tạo)
+
+44
+00:01:51,000 --> 00:01:53,000
+để tạo yêu cầu pull.
+
+45
+00:01:53,000 --> 00:01:55,000
+Vì vậy, bây giờ từ trang Yêu cầu Pull,
+
+46
+00:01:55,000 --> 00:01:57,000
+chúng ta hãy thực hiện một chút quản lý dự án,
+
+47
+00:01:57,000 --> 00:02:00,000
+và lần này chúng ta thậm chí có thể quay lại đây.
+
+48
+00:02:00,000 --> 00:02:03,000
+Nó không nhất thiết phải được thực hiện ngay tại thời điểm
+
+49
+00:02:03,000 --> 00:02:06,000
+nó được tạo ra, nhưng bạn có thể đính kèm nó
+
+50
+00:02:06,000 --> 00:02:09,000
+hoặc liên kết nó với một mục công việc cụ thể ở đây,
+
+51
+00:02:09,000 --> 00:02:13,000
+và đó sẽ là một ví dụ rất thực tế.
+
+52
+00:02:13,000 --> 00:02:14,000
+Vì vậy, chúng ta đã đính kèm nó vào mục công việc này,
+
+53
+00:02:14,000 --> 00:02:18,000
+sau đó khi tôi nhấp vào Complete (Hoàn thành) và thực hiện merge,
+
+54
+00:02:18,000 --> 00:02:21,000
+tôi có thể hoàn thành mục công việc được liên kết sau khi merge,
+
+55
+00:02:21,000 --> 00:02:23,000
+và điều này cũng quan trọng,
+
+56
+00:02:23,000 --> 00:02:26,000
+xóa nhánh này sau khi merge.
+
+57
+00:02:26,000 --> 00:02:30,000
+Vì vậy, khi tôi làm điều đó, nó sẽ giữ cho kho lưu trữ của tôi gọn gàng
+
+58
+00:02:30,000 --> 00:02:35,000
+và ngăn nắp, sẵn sàng cho lần tạo nhánh tiếp theo.
+
+59
+00:02:35,000 --> 00:02:40,000
+Trên thực tế, nếu bạn để ý, nếu tôi quay lại Tệp (Files) ở đây
+
+60
+00:02:40,000 --> 00:02:43,000
+và sau đó trong Tệp, tôi nhấp vào trình đơn thả xuống master,
+
+61
+00:02:43,000 --> 00:02:47,000
+hãy lưu ý rằng tôi không có một danh sách dài
+
+62
+00:02:47,000 --> 00:02:50,000
+các nhánh có thể gây nhầm lẫn cho tôi.
+
+63
+00:02:50,000 --> 00:02:51,000
+Tôi chỉ có master.
+
+64
+00:02:51,000 --> 00:02:54,000
+Tôi có tệp mới này đã được thêm
+
+65
+00:02:54,000 --> 00:02:56,000
+vào kho lưu trữ master của tôi và một lần nữa,
+
+66
+00:02:56,000 --> 00:02:59,000
+tôi đã sẵn sàng cho thay đổi tiếp theo đối với kho lưu trữ của mình.
+
+67
+00:02:59,000 --> 00:03:01,000
+Azure DevOps thậm chí còn nhắc nhở chúng ta
+
+68
+00:03:01,000 --> 00:03:04,000
+bằng một thông báo lớn ở đầu trang này.

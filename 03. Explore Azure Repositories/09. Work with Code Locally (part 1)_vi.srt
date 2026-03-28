@@ -1,0 +1,515 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Vì vậy, chúng ta đã thấy trước đây
+
+2
+00:00:04,000 --> 00:00:07,000
+cách chúng ta có thể lấy một repo rất đơn giản
+
+3
+00:00:07,000 --> 00:00:10,000
+và thực hiện một thay đổi ngay từ trình duyệt web
+
+4
+00:00:10,000 --> 00:00:14,000
+đối với mã trong một tệp và sau đó tạo một commit
+
+5
+00:00:14,000 --> 00:00:18,000
+và sau đó thực hiện yêu cầu kéo để hợp nhất mã của chúng ta.
+
+6
+00:00:18,000 --> 00:00:21,000
+Nhưng đó sẽ không phải là một kịch bản phổ biến.
+
+7
+00:00:21,000 --> 00:00:24,000
+Điều gì sẽ là một kịch bản phổ biến hơn nhiều
+
+8
+00:00:24,000 --> 00:00:25,000
+là chúng ta sẽ làm việc
+
+9
+00:00:25,000 --> 00:00:27,000
+với một mã làm được điều gì đó
+
+10
+00:00:27,000 --> 00:00:30,000
+như triển khai một trò chơi lên trình duyệt web
+
+11
+00:00:30,000 --> 00:00:35,000
+và chúng ta sẽ tạo một bản sao cục bộ của mã đó,
+
+12
+00:00:35,000 --> 00:00:36,000
+làm việc với mã đó trong
+
+13
+00:00:36,000 --> 00:00:38,000
+môi trường phát triển tích hợp của chúng ta
+
+14
+00:00:38,000 --> 00:00:42,000
+và sau đó thực hiện các thao tác hợp nhất và commit từ đó.
+
+15
+00:00:42,000 --> 00:00:46,000
+Vì vậy, trong bài học này, chúng ta sẽ mô phỏng loại kịch bản đó.
+
+16
+00:00:46,000 --> 00:00:49,000
+Vì vậy, nếu bạn chưa thực hiện, hãy chuyển sang
+
+17
+00:00:49,000 --> 00:00:54,000
+trò chơi Flatris của bạn và kho lưu trữ đó trong Azure DevOps.
+
+18
+00:00:54,000 --> 00:00:56,000
+Vì vậy, bạn có thể nhấp vào menu thả xuống ở đây
+
+19
+00:00:56,000 --> 00:00:58,000
+đảm bảo rằng nó được chọn.
+
+20
+00:00:58,000 --> 00:01:03,000
+Và bây giờ trong kho lưu trữ này, tôi sẽ tạo một bản sao
+
+21
+00:01:03,000 --> 00:01:06,000
+của kho lưu trữ này và tôi sẽ làm điều đó cục bộ.
+
+22
+00:01:06,000 --> 00:01:10,000
+Để làm điều đó, tôi sẽ đi sang phía bên phải
+
+23
+00:01:10,000 --> 00:01:13,000
+và bên cạnh fork, chúng ta sẽ tạo một bản sao.
+
+24
+00:01:13,000 --> 00:01:15,000
+Và bạn có thể thấy biểu tượng ở đây
+
+25
+00:01:15,000 --> 00:01:18,000
+cho biết chúng ta sẽ tải xuống cái này
+
+26
+00:01:18,000 --> 00:01:20,000
+và làm việc với nó cục bộ.
+
+27
+00:01:20,000 --> 00:01:21,000
+Vì vậy, nếu tôi nhấp vào đây
+
+28
+00:01:21,000 --> 00:01:24,000
+bạn sẽ thấy rằng tôi có một vài tùy chọn ở đây.
+
+29
+00:01:24,000 --> 00:01:27,000
+Và vì vậy, bạn có thể sao chép kho lưu trữ Git này
+
+30
+00:01:27,000 --> 00:01:30,000
+bằng cách sử dụng dòng lệnh hoặc IDE.
+
+31
+00:01:30,000 --> 00:01:32,000
+Vì vậy, nếu chúng ta đang sử dụng dòng lệnh
+
+32
+00:01:32,000 --> 00:01:36,000
+bạn có thể sử dụng địa chỉ http này
+
+33
+00:01:36,000 --> 00:01:39,000
+URL này là địa chỉ
+
+34
+00:01:39,000 --> 00:01:43,000
+trỏ đến kho lưu trữ này được lưu trữ trong Azure DevOps.
+
+35
+00:01:43,000 --> 00:01:47,000
+Hoặc có một tùy chọn ở đây cho phép chúng ta sao chép
+
+36
+00:01:47,000 --> 00:01:51,000
+trong một môi trường IDE đã chọn.
+
+37
+00:01:51,000 --> 00:01:53,000
+Vì vậy, bạn có thể đã thấy từ trước đó
+
+38
+00:01:53,000 --> 00:01:57,000
+để thiết lập môi trường demo mà tôi đang sử dụng
+
+39
+00:01:57,000 --> 00:02:01,000
+Tôi đã lấy VS Code và tôi khuyên bạn nên làm điều tương tự
+
+40
+00:02:01,000 --> 00:02:04,000
+nếu bạn mới làm quen với Azure DevOps, và đặc biệt nếu bạn mới làm quen
+
+41
+00:02:04,000 --> 00:02:07,000
+với bất kỳ loại công việc phát triển nào, nếu bạn không mới
+
+42
+00:02:07,000 --> 00:02:09,000
+với công việc phát triển, bạn có thể có bộ công cụ riêng
+
+43
+00:02:09,000 --> 00:02:12,000
+đã được cài đặt và bạn thích.
+
+44
+00:02:12,000 --> 00:02:15,000
+Và bạn có thể làm điều tương tự bằng cách nhấp vào menu thả xuống này
+
+45
+00:02:15,000 --> 00:02:19,000
+và bạn sẽ có thể tìm thấy công cụ bạn chọn.
+
+46
+00:02:19,000 --> 00:02:22,000
+Vì vậy, nếu tôi nhấp vào tùy chọn này ở đây
+
+47
+00:02:22,000 --> 00:02:25,000
+nó sẽ hiển thị giao diện đồ họa cho tôi.
+
+48
+00:02:25,000 --> 00:02:27,000
+Thậm chí, nó sẽ chuyển sang.
+
+49
+00:02:27,000 --> 00:02:30,000
+Edge sẽ mở Visual Studio Code.
+
+50
+00:02:30,000 --> 00:02:34,000
+Tôi sẽ nói có ở đây, và bây giờ VS Code
+
+51
+00:02:34,000 --> 00:02:37,000
+trong trường hợp này sẽ hỏi tôi nơi
+
+52
+00:02:37,000 --> 00:02:41,000
+là nơi bạn muốn lưu trữ kho lưu trữ cục bộ này?
+
+53
+00:02:41,000 --> 00:02:43,000
+Vì vậy, trong trường hợp này
+
+54
+00:02:43,000 --> 00:02:45,000
+tôi sẽ tạo một thư mục trên máy tính để bàn của mình.
+
+55
+00:02:45,000 --> 00:02:47,000
+Tôi sẽ đặt tên nó là Flatris Game
+
+56
+00:02:47,000 --> 00:02:50,000
+và tôi sẽ chọn vị trí kho lưu trữ.
+
+57
+00:02:50,000 --> 00:02:54,000
+Vì vậy, sau khi bạn sao chép xong kho lưu trữ của mình
+
+58
+00:02:54,000 --> 00:02:56,000
+bạn sẽ có thể thấy nó trong IDE của mình.
+
+59
+00:02:56,000 --> 00:03:00,000
+Vì vậy, nếu không, bạn luôn có thể mở thư mục
+
+60
+00:03:00,000 --> 00:03:03,000
+và sau đó chỉ cần đi đến nơi kho lưu trữ đó nằm.
+
+61
+00:03:03,000 --> 00:03:06,000
+Vì vậy, trong trường hợp này, Flatris game,
+
+62
+00:03:06,000 --> 00:03:08,000
+và sau đó Flatris Like A Boss
+
+63
+00:03:08,000 --> 00:03:09,000
+và sau đó tôi sẽ chọn thư mục đó.
+
+64
+00:03:09,000 --> 00:03:13,000
+Vì vậy, bạn thấy rằng bên dưới thư mục này,
+
+65
+00:03:13,000 --> 00:03:16,000
+đây là tất cả các tệp khớp với các tệp
+
+66
+00:03:16,000 --> 00:03:19,000
+trong kho lưu trữ Flatris Like A Boss của tôi.
+
+67
+00:03:19,000 --> 00:03:22,000
+Vì vậy, tôi vừa chỉ cho bạn cách sử dụng giao diện đồ họa
+
+68
+00:03:22,000 --> 00:03:24,000
+nhưng bạn cũng có thể làm điều này
+
+69
+00:03:24,000 --> 00:03:28,000
+và nó có thể phổ biến hơn một chút trong cửa sổ lệnh
+
+70
+00:03:28,000 --> 00:03:31,000
+hoặc IDE với thiết bị đầu cuối tích hợp để sử dụng URL đó.
+
+71
+00:03:31,000 --> 00:03:33,000
+Vì vậy, nếu tôi sao chép cái này vào bảng nhớ tạm
+
+72
+00:03:33,000 --> 00:03:36,000
+tôi có thể mở một cửa sổ lệnh ở đây.
+
+73
+00:03:36,000 --> 00:03:40,000
+Vì vậy, tôi sẽ vào menu bắt đầu, mở một cửa sổ lệnh
+
+74
+00:03:40,000 --> 00:03:42,000
+và sau đó tôi sẽ sử dụng lệnh git
+
+75
+00:03:43,000 --> 00:03:47,000
+và sau đó gõ và dán URL đó.
+
+76
+00:03:47,000 --> 00:03:51,000
+Vì vậy, bây giờ điều này sẽ tạo ra một bản sao
+
+77
+00:03:51,000 --> 00:03:55,000
+của thư mục này trong các tệp này vào, trong trường hợp này,
+
+78
+00:03:55,000 --> 00:03:58,000
+Tôi có thể đã thay đổi thư mục, nhưng nó sẽ đi
+
+79
+00:03:58,000 --> 00:04:02,000
+đến thư mục Brian của tôi dưới người dùng trên ổ cứng của tôi.
+
+80
+00:04:02,000 --> 00:04:04,000
+Được rồi, tôi vừa chỉ cho bạn hai cách
+
+81
+00:04:04,000 --> 00:04:07,000
+để tạo một bản sao cục bộ của một kho lưu trữ
+
+82
+00:04:07,000 --> 00:04:10,000
+mà bạn đã lưu trữ trong Azure DevOps.
+
+83
+00:04:10,000 --> 00:04:13,000
+Bây giờ, đây là nơi bạn sẽ bắt đầu tạo một nhánh
+
+84
+00:04:13,000 --> 00:04:16,000
+để bắt đầu thay đổi mã
+
+85
+00:04:16,000 --> 00:04:18,000
+có trong một kho lưu trữ trong IDE của bạn.
+
+86
+00:04:19,000 --> 00:04:21,000
+Bây giờ, tùy thuộc vào việc bạn đang sử dụng cái nào
+
+87
+00:04:21,000 --> 00:04:23,000
+bạn, kinh nghiệm của bạn có thể khác nhau.
+
+88
+00:04:23,000 --> 00:04:25,000
+Vì vậy, tôi đang cho bạn một ví dụ
+
+89
+00:04:25,000 --> 00:04:27,000
+với Visual Studio Code, nhưng một lần nữa
+
+90
+00:04:27,000 --> 00:04:30,000
+nó có thể không phải là môi trường phát triển yêu thích của bạn.
+
+91
+00:04:30,000 --> 00:04:33,000
+Nó có thể không phải là môi trường phát triển được yêu thích
+
+92
+00:04:33,000 --> 00:04:36,000
+của các nhóm mà bạn có thể đang quản lý
+
+93
+00:04:36,000 --> 00:04:39,000
+hoặc đang bắt kịp để tích hợp.
+
+94
+00:04:39,000 --> 00:04:42,000
+Vì vậy, hãy nhớ rằng đây là một ví dụ.
+
+95
+00:04:42,000 --> 00:04:43,000
+Đầu tiên, tôi muốn đảm bảo
+
+96
+00:04:43,000 --> 00:04:47,000
+và mở thư mục nơi mã của tôi được lưu trữ,
+
+97
+00:04:47,000 --> 00:04:48,000
+kho lưu trữ được lưu trữ cục bộ,
+
+98
+00:04:48,000 --> 00:04:52,000
+và tôi thực hiện điều đó bằng cách trong trường hợp này là tệp mở thư mục.
+
+99
+00:04:52,000 --> 00:04:53,000
+Tôi đã làm điều đó rồi.
+
+100
+00:04:53,000 --> 00:04:58,000
+Vì vậy, đây là kho lưu trữ mà tôi đang sử dụng bây giờ để tạo một nhánh
+
+101
+00:04:58,000 --> 00:05:01,000
+Tôi có thể mở một cửa sổ terminal.
+
+102
+00:05:01,000 --> 00:05:04,000
+Phím tắt cho việc này là control shift và dấu nháy đơn
+
+103
+00:05:04,000 --> 00:05:07,000
+hoặc có các phím tắt khác khả dụng.
+
+104
+00:05:07,000 --> 00:05:09,000
+Nếu tôi nhấn control shift và P,
+
+105
+00:05:09,000 --> 00:05:12,000
+giờ tôi sẽ nhận được cửa sổ phím tắt nhỏ này sẽ
+
+106
+00:05:12,000 --> 00:05:17,000
+gửi lệnh vào cửa sổ terminal của Visual Studio Code.
+
+107
+00:05:17,000 --> 00:05:19,000
+Vì vậy, trong trường hợp này, tôi có thể bắt đầu gõ
+
+108
+00:05:19,000 --> 00:05:22,000
+git và sau đó tôi muốn, tôi muốn làm gì?
+
+109
+00:05:22,000 --> 00:05:25,000
+Tôi muốn tạo, tôi muốn tạo một nhánh.
+
+110
+00:05:25,000 --> 00:05:27,000
+Đây rồi.
+
+111
+00:05:27,000 --> 00:05:28,000
+Vì vậy, nếu tôi bắt đầu gõ
+
+112
+00:05:28,000 --> 00:05:33,000
+tôi có tìm kiếm ký tự đại diện này và tôi có thể tạo một nhánh.
+
+113
+00:05:33,000 --> 00:05:36,000
+Bây giờ nó đang hỏi tôi tên nhánh.
+
+114
+00:05:36,000 --> 00:05:38,000
+Vì vậy, tôi sẽ đặt tên cho nhánh này.
+
+115
+00:05:40,000 --> 00:05:42,000
+Vì vậy, trong trường hợp này, tôi sẽ sử dụng quy ước đặt tên
+
+116
+00:05:42,000 --> 00:05:44,000
+chỉ là tên của trò chơi, Brian,
+
+117
+00:05:44,000 --> 00:05:48,000
+và sau đó thay đổi một là những gì tôi sẽ đặt tên cho lần thay đổi này.
+
+118
+00:05:48,000 --> 00:05:51,000
+Vì vậy, bây giờ bạn có thể thấy ở phía dưới bên trái
+
+119
+00:05:51,000 --> 00:05:52,000
+rằng tôi đang làm việc với nhánh này
+
+120
+00:05:52,000 --> 00:05:55,000
+Tôi không còn làm việc với nhánh master nữa.
+
+121
+00:05:56,000 --> 00:05:57,000
+Vì vậy, với VS Code
+
+122
+00:05:57,000 --> 00:05:59,000
+tôi có thể nhấp vào đây và nhanh chóng điều hướng quay lại
+
+123
+00:05:59,000 --> 00:06:02,000
+và tiến giữa nhánh master
+
+124
+00:06:02,000 --> 00:06:06,000
+và nhánh mà tôi vừa tạo.
+
+125
+00:06:06,000 --> 00:06:10,000
+Và bạn sẽ thấy rằng VS Code hiển thị cho tôi một chỉ báo nhỏ ở đây
+
+126
+00:06:10,000 --> 00:06:12,000
+rằng tôi đang làm việc với nhánh này.
+
+127
+00:06:12,000 --> 00:06:15,000
+Nhánh Brian thay đổi một của mã.
+
+128
+00:06:15,000 --> 00:06:17,000
+Chúng ta sẽ tiếp tục làm việc với bản sao cục bộ
+
+129
+00:06:17,000 --> 00:06:19,000
+mã của chúng ta trong IDE sau đây.

@@ -1,0 +1,855 @@
+1
+00:00:04,000 --> 00:00:05,000
+: Xuất bản một bản cập nhật nhanh về điều
+
+2
+00:00:05,000 --> 00:00:09,000
+về cơ bản là dự án đỉnh cao của khóa học này.
+
+3
+00:00:09,000 --> 00:00:11,000
+Và dự án đỉnh cao này tất nhiên
+
+4
+00:00:11,000 --> 00:00:14,000
+là lấy kho lưu trữ mà chúng ta đã
+
+5
+00:00:14,000 --> 00:00:16,000
+làm việc và đã lên kế hoạch cho
+
+6
+00:00:16,000 --> 00:00:19,000
+bằng các bảng Azure DevOps ops, chẳng hạn.
+
+7
+00:00:19,000 --> 00:00:23,000
+Và bây giờ chúng ta đang lấy thứ đó, khối mã đó
+
+8
+00:00:23,000 --> 00:00:27,000
+và chúng ta đang xuất bản ra dịch vụ ứng dụng web Azure.
+
+9
+00:00:27,000 --> 00:00:32,000
+Vì vậy, chúng ta sẽ làm điều đó ngay trong Azure DevOps.
+
+10
+00:00:32,000 --> 00:00:34,000
+Và may mắn thay, điều này giờ đây dễ dàng hơn nhiều
+
+11
+00:00:34,000 --> 00:00:36,000
+so với chỉ vài tháng trước
+
+12
+00:00:36,000 --> 00:00:40,000
+vì Microsoft đang DevOps hóa DevOps.
+
+13
+00:00:40,000 --> 00:00:42,000
+Tôi nghĩ mình vừa tạo ra một từ mới
+
+14
+00:00:42,000 --> 00:00:44,000
+Tôi nghĩ mình vừa biến DevOps thành một danh động từ
+
+15
+00:00:44,000 --> 00:00:47,000
+bạn có thể kiểm tra ngữ pháp của tôi về điều đó nếu muốn.
+
+16
+00:00:47,000 --> 00:00:49,000
+Điểm lớn hơn, tất nhiên,
+
+17
+00:00:49,000 --> 00:00:52,000
+là chúng ta có thể làm điều này khá đơn giản
+
+18
+00:00:52,000 --> 00:00:54,000
+từ dòng lệnh hoặc
+
+19
+00:00:54,000 --> 00:00:57,000
+từ môi trường phát triển tích hợp sử dụng VS Code.
+
+20
+00:00:57,000 --> 00:00:59,000
+Nhưng đây là một cách dễ dàng hơn nhiều
+
+21
+00:00:59,000 --> 00:01:01,000
+để làm điều đó nhưng nó chưa từng có sẵn
+
+22
+00:01:01,000 --> 00:01:04,000
+cho đến chỉ vài ngày trước.
+
+23
+00:01:04,000 --> 00:01:07,000
+Vì vậy, tôi muốn nhanh chóng đăng bài này lên
+
+24
+00:01:07,000 --> 00:01:09,000
+và sau đó trả lời bất kỳ câu hỏi nào bạn có về nó.
+
+25
+00:01:09,000 --> 00:01:11,000
+Nó liên quan đến các liên kết tượng trưng
+
+26
+00:01:11,000 --> 00:01:13,000
+nhưng tôi sẽ đề cập đến điều đó một chút nữa
+
+27
+00:01:13,000 --> 00:01:15,000
+khi tôi kết thúc bài học này.
+
+28
+00:01:15,000 --> 00:01:17,000
+Vì vậy, để làm điều này,
+
+29
+00:01:17,000 --> 00:01:19,000
+chúng ta sẽ thực hiện về cơ bản ba bước
+
+30
+00:01:19,000 --> 00:01:23,000
+nhưng vì bạn đã đi đến đây trong khóa học
+
+31
+00:01:23,000 --> 00:01:25,000
+chúng ta thực sự không cần đi vào quá nhiều chi tiết
+
+32
+00:01:25,000 --> 00:01:28,000
+và cung cấp cho bạn một cái nhìn tổng quan cấp cao về ba giai đoạn này
+
+33
+00:01:28,000 --> 00:01:32,000
+để tạo pipeline CI/CD của chúng ta, đúng không
+
+34
+00:01:32,000 --> 00:01:33,000
+ngay trong DevOps.
+
+35
+00:01:33,000 --> 00:01:36,000
+Vì vậy, đầu tiên, chúng ta sẽ fork và nhập một cái mới
+
+36
+00:01:36,000 --> 00:01:39,000
+và cải tiến kho lưu trữ của trò chơi rủi ro phẳng này
+
+37
+00:01:39,000 --> 00:01:41,000
+ít nhất là mới và cải tiến về mặt
+
+38
+00:01:41,000 --> 00:01:44,000
+triển khai nó vào Microsoft Azure.
+
+39
+00:01:44,000 --> 00:01:46,000
+Thứ hai, chúng ta sẽ kiểm tra kết nối dịch vụ của mình
+
+40
+00:01:46,000 --> 00:01:49,000
+và chỉ thực hiện một vài chỉnh sửa hoặc chỉ ghi chú lại
+
+41
+00:01:49,000 --> 00:01:52,000
+để thứ ba chúng ta có thể chỉnh sửa tệp YAML,
+
+42
+00:01:52,000 --> 00:01:55,000
+tập lệnh sẽ được sử dụng để thực hiện triển khai.
+
+43
+00:01:55,000 --> 00:01:57,000
+Vì vậy, đây là chúng ta trong môi trường Windows.
+
+44
+00:01:57,000 --> 00:01:59,000
+Tôi đã mở Microsoft Edge
+
+45
+00:01:59,000 --> 00:02:00,000
+và tôi đã mở nó đến Azure DevOps.
+
+46
+00:02:00,000 --> 00:02:03,000
+Và đây là dự án tôi đang làm việc.
+
+47
+00:02:03,000 --> 00:02:04,000
+Vì vậy, bước đầu tiên này
+
+48
+00:02:04,000 --> 00:02:07,000
+chúng ta sẽ nhập hoặc tạo một kho lưu trữ mới.
+
+49
+00:02:07,000 --> 00:02:10,000
+Vì vậy, ngay trong tệp kho lưu trữ
+
+50
+00:02:10,000 --> 00:02:14,000
+bạn có thể lên đây và nhập một kho lưu trữ.
+
+51
+00:02:14,000 --> 00:02:16,000
+Vì vậy, chúng ta nên biết cách làm điều này rồi.
+
+52
+00:02:16,000 --> 00:02:17,000
+Sẽ không mất nhiều thời gian thiết lập.
+
+53
+00:02:17,000 --> 00:02:19,000
+Chúng ta chỉ cần nhấp vào nhập
+
+54
+00:02:19,000 --> 00:02:22,000
+và sau đó chọn URL clone.
+
+55
+00:02:22,000 --> 00:02:25,000
+Chúng ta sẽ lấy URL clone đó từ đâu?
+
+56
+00:02:25,000 --> 00:02:27,000
+Chúng ta sẽ lấy nó từ đây.
+
+57
+00:02:27,000 --> 00:02:31,000
+Vì vậy, ở đây trong tài khoản GitHub Like A Boss Learning
+
+58
+00:02:31,000 --> 00:02:35,000
+tôi có một kho lưu trữ flatter mới từ Microsoft.
+
+59
+00:02:35,000 --> 00:02:38,000
+Vì vậy, tôi đã làm việc với Bộ phận Hỗ trợ của Microsoft
+
+60
+00:02:38,000 --> 00:02:41,000
+về vấn đề này và họ đã thực hiện một vài chỉnh sửa.
+
+61
+00:02:41,000 --> 00:02:43,000
+Vì vậy, chúng ta có thể sử dụng kho lưu trữ này
+
+62
+00:02:43,000 --> 00:02:46,000
+và sử dụng nó làm nguồn triển khai của chúng ta.
+
+63
+00:02:46,000 --> 00:02:47,000
+Vì vậy, nó sẽ khá đơn giản.
+
+64
+00:02:47,000 --> 00:02:50,000
+Một lần nữa, chúng ta chỉ cần đi đến clone hoặc tải xuống, sao chép cái này
+
+65
+00:02:50,000 --> 00:02:53,000
+và sau đó sử dụng nó khi chúng ta sử dụng
+
+66
+00:02:53,000 --> 00:02:56,000
+hoặc tạo một kho lưu trữ mới trong dự án của chúng ta.
+
+67
+00:02:56,000 --> 00:02:58,000
+Bây giờ, trước khi tôi cấu hình Kết nối Dịch vụ của mình
+
+68
+00:02:58,000 --> 00:02:59,000
+tôi sẽ đến đây
+
+69
+00:02:59,000 --> 00:03:04,000
+đến cổng Azure và tôi sẽ kiểm tra các dịch vụ ứng dụng của mình.
+
+70
+00:03:04,000 --> 00:03:07,000
+Và đây là dịch vụ ứng dụng tôi muốn sử dụng.
+
+71
+00:03:07,000 --> 00:03:09,000
+Vì vậy, cái này Flatter Gen
+
+72
+00:03:09,000 --> 00:03:14,000
+và nó là một kế hoạch dịch vụ ứng dụng sử dụng lưu trữ Linux.
+
+73
+00:03:14,000 --> 00:03:17,000
+Và vì vậy, khi tôi tạo kết nối dịch vụ của mình
+
+74
+00:03:17,000 --> 00:03:19,000
+tôi chỉ muốn ghi lại một số
+
+75
+00:03:19,000 --> 00:03:23,000
+các tham số được sử dụng trong dịch vụ ứng dụng này.
+
+76
+00:03:23,000 --> 00:03:27,000
+Vì vậy, bây giờ tôi sẽ quay lại dự án Azure DevOps của mình
+
+77
+00:03:27,000 --> 00:03:28,000
+và tôi sẽ đi xuống dưới cùng
+
+78
+00:03:28,000 --> 00:03:32,000
+trong cài đặt dự án của tôi và mở cài đặt dự án.
+
+79
+00:03:32,000 --> 00:03:33,000
+Và bây giờ tôi sẽ đi
+
+80
+00:03:33,000 --> 00:03:37,000
+dưới pipeline đến kết nối dịch vụ.
+
+81
+00:03:37,000 --> 00:03:40,000
+Vì vậy, từ đây, nếu bạn chưa cấu hình kết nối nào,
+
+82
+00:03:40,000 --> 00:03:42,000
+có nhiều cách để tạo kết nối dịch vụ.
+
+83
+00:03:42,000 --> 00:03:44,000
+Đây chỉ là một trong những cách.
+
+84
+00:03:44,000 --> 00:03:47,000
+Tôi sẽ tạo một kết nối dịch vụ mới
+
+85
+00:03:47,000 --> 00:03:48,000
+và sau đó tôi sẽ kết nối nó
+
+86
+00:03:48,000 --> 00:03:51,000
+với trình quản lý tài nguyên Azure.
+
+87
+00:03:51,000 --> 00:03:53,000
+Tôi sẽ nhấp vào Tiếp theo.
+
+88
+00:03:53,000 --> 00:03:55,000
+Và sau đó từ đây, tôi sẽ chọn cái này.
+
+89
+00:03:55,000 --> 00:03:57,000
+Một lần nữa, không có cách đúng hay sai để thiết lập cái này.
+
+90
+00:03:57,000 --> 00:04:00,000
+Tôi sẽ chọn Service Principal Automatic
+
+91
+00:04:00,000 --> 00:04:04,000
+và sau đó nó sẽ lấy thông tin xác thực tài khoản của tôi
+
+92
+00:04:04,000 --> 00:04:06,000
+và đưa ra một số lựa chọn mặc định cho tôi.
+
+93
+00:04:06,000 --> 00:04:09,000
+Vì vậy, đăng ký là cái này
+
+94
+00:04:09,000 --> 00:04:12,000
+nhóm tài nguyên sẽ là thả xuống.
+
+95
+00:04:12,000 --> 00:04:14,000
+Vì vậy, tôi sẽ có thể kết nối
+
+96
+00:04:14,000 --> 00:04:16,000
+và tất nhiên của bạn sẽ trông khác với của tôi.
+
+97
+00:04:16,000 --> 00:04:19,000
+Sau đó, bạn sẽ đặt tên cho kết nối dịch vụ
+
+98
+00:04:19,000 --> 00:04:20,000
+và mô tả nếu bạn muốn
+
+99
+00:04:20,000 --> 00:04:23,000
+và sau đó bạn sẽ lưu kết nối dịch vụ đó
+
+100
+00:04:23,000 --> 00:04:27,000
+vào tài nguyên sẽ lưu trữ ứng dụng này.
+
+101
+00:04:27,000 --> 00:04:29,000
+Vậy tôi sẽ nhấp vào đóng ở đây.
+
+102
+00:04:29,000 --> 00:04:32,000
+Hiện tại tôi không cần cái này vì tôi đã thiết lập rồi.
+
+103
+00:04:32,000 --> 00:04:36,000
+Kết nối dịch vụ Linux này đã được tạo
+
+104
+00:04:36,000 --> 00:04:38,000
+và lý do tại sao điều này quan trọng sẽ
+
+105
+00:04:38,000 --> 00:04:41,000
+trở nên rõ ràng ở bước tiếp theo
+
+106
+00:04:41,000 --> 00:04:44,000
+đó là bước thứ ba này khi tôi tạo pipeline build.
+
+107
+00:04:44,000 --> 00:04:48,000
+Vì vậy, tôi sẽ nhấp vào pipelines builds.
+
+108
+00:04:48,000 --> 00:04:51,000
+Khi bạn vào trang pipeline build của mình ở đây, bạn sẽ nhấp
+
+109
+00:04:51,000 --> 00:04:54,000
+vào new và sau đó bạn sẽ tạo một pipeline build mới.
+
+110
+00:04:54,000 --> 00:04:57,000
+Bây giờ, cái tôi muốn sử dụng, tôi đã tạo ở đây
+
+111
+00:04:57,000 --> 00:04:58,000
+nhưng tôi sẽ hướng dẫn bạn các bước
+
+112
+00:04:58,000 --> 00:05:00,000
+để tạo một pipeline build mới
+
+113
+00:05:00,000 --> 00:05:04,000
+sử dụng các tham số mà chúng ta vừa cấu hình,
+
+114
+00:05:04,000 --> 00:05:06,000
+kho lưu trữ và kết nối dịch vụ.
+
+115
+00:05:06,000 --> 00:05:08,000
+Vì vậy, mã nằm trong Azure repos get
+
+116
+00:05:08,000 --> 00:05:10,000
+bạn sẽ chọn kho lưu trữ mà bạn vừa
+
+117
+00:05:10,000 --> 00:05:13,000
+nhập kho lưu trữ Microsoft update mới này
+
+118
+00:05:13,000 --> 00:05:15,000
+cho trò chơi Flatter.
+
+119
+00:05:15,000 --> 00:05:19,000
+Bạn sẽ chọn NodeJS, một dự án NodeJS chung với npm
+
+120
+00:05:19,000 --> 00:05:22,000
+và sau đó bạn sẽ xem lại YAML pipeline của mình.
+
+121
+00:05:22,000 --> 00:05:24,000
+Đây là phần bạn sẽ
+
+122
+00:05:24,000 --> 00:05:28,000
+chỉnh sửa YAML mà Microsoft DevOps đang cố gắng
+
+123
+00:05:28,000 --> 00:05:31,000
+tạo cho bạn với tệp YAML,
+
+124
+00:05:31,000 --> 00:05:32,000
+tệp script mà tôi sẽ cung cấp
+
+125
+00:05:32,000 --> 00:05:35,000
+và tôi sẽ đính kèm nó vào bài học này.
+
+126
+00:05:35,000 --> 00:05:38,000
+Thực sự điều duy nhất bạn cần biết là bạn chỉ cần
+
+127
+00:05:38,000 --> 00:05:43,000
+thay thế tên subscription, tên web app,
+
+128
+00:05:43,000 --> 00:05:46,000
+resource group và tên môi trường.
+
+129
+00:05:46,000 --> 00:05:48,000
+Tất cả những điều đó sẽ được chỉnh sửa
+
+130
+00:05:48,000 --> 00:05:52,000
+khi bạn cắt và dán thông tin này.
+
+131
+00:05:52,000 --> 00:05:53,000
+Vì vậy, nếu bạn muốn,
+
+132
+00:05:53,000 --> 00:05:56,000
+bạn có thể chỉ cần chọn tất cả tệp script này ở đây
+
+133
+00:05:56,000 --> 00:06:00,000
+và sau đó bạn có thể cắt và dán.
+
+134
+00:06:00,000 --> 00:06:03,000
+Vì vậy, ở đây trong tệp YAML vừa được tạo
+
+135
+00:06:03,000 --> 00:06:07,000
+bạn sẽ chọn và dán thông tin mới.
+
+136
+00:06:07,000 --> 00:06:11,000
+Bây giờ hãy lên trên này và thay thế subscription
+
+137
+00:06:11,000 --> 00:06:13,000
+tên web app, resource group
+
+138
+00:06:13,000 --> 00:06:15,000
+và tên môi trường.
+
+139
+00:06:15,000 --> 00:06:19,000
+Khi bạn hoàn tất, nó sẽ trông giống như thế này.
+
+140
+00:06:19,000 --> 00:06:21,000
+Vì vậy, tôi sẽ quay lại đây để cái mà tôi đã
+
+141
+00:06:21,000 --> 00:06:24,000
+tạo trước đó, tôi sẽ chỉnh sửa nó và điều này sẽ mở
+
+142
+00:06:24,000 --> 00:06:29,000
+tệp YAML được sử dụng để viết script cho pipeline CI.
+
+143
+00:06:29,000 --> 00:06:33,000
+Vì vậy, subscription là kết nối Dịch vụ Linux đó
+
+144
+00:06:33,000 --> 00:06:35,000
+mà trước đó tôi vừa xem qua,
+
+145
+00:06:35,000 --> 00:06:37,000
+tên web app là Flatter Gen.
+
+146
+00:06:37,000 --> 00:06:39,000
+Tên môi trường cũng sẽ giống nhau.
+
+147
+00:06:39,000 --> 00:06:42,000
+Vì vậy, bạn có hai công đôi việc ở đó.
+
+148
+00:06:42,000 --> 00:06:45,000
+Và resource group là App Service, Linux, Central US.
+
+149
+00:06:45,000 --> 00:06:50,000
+Tất cả thông tin đó tôi vừa lấy từ Cổng Azure của mình.
+
+150
+00:06:50,000 --> 00:06:53,000
+Vì vậy, như bạn có thể thấy, resource group là cái này
+
+151
+00:06:53,000 --> 00:06:55,000
+và nó khớp với những gì tôi đã đặt
+
+152
+00:06:55,000 --> 00:06:58,000
+ở đây trong resource group.
+
+153
+00:06:58,000 --> 00:06:59,000
+Vì vậy, đó thực sự là tất cả những gì bạn cần
+
+154
+00:06:59,000 --> 00:07:00,000
+làm, và sau đó bạn cần chạy.
+
+155
+00:07:00,000 --> 00:07:05,000
+Bây giờ, điều thú vị về tệp YAML đã chỉnh sửa này là
+
+156
+00:07:05,000 --> 00:07:10,000
+nó đã có giai đoạn triển khai được viết script vào đó.
+
+157
+00:07:10,000 --> 00:07:13,000
+Vì vậy, bằng cách chạy pipeline build này, chúng ta cũng sẽ
+
+158
+00:07:13,000 --> 00:07:15,000
+chạy pipeline release.
+
+159
+00:07:15,000 --> 00:07:17,000
+Vì vậy, tôi sẽ nhấp vào run.
+
+160
+00:07:17,000 --> 00:07:21,000
+Và sau đó một lần nữa, tôi có thể nhấp vào run một lần nữa
+
+161
+00:07:21,000 --> 00:07:22,000
+và nó sẽ bắt đầu chạy,
+
+162
+00:07:22,000 --> 00:07:24,000
+đưa tôi đến một trang nơi nó cho tôi
+
+163
+00:07:24,000 --> 00:07:27,000
+một số phản hồi về những gì đang diễn ra
+
+164
+00:07:27,000 --> 00:07:31,000
+với giai đoạn triển khai và giai đoạn build.
+
+165
+00:07:31,000 --> 00:07:33,000
+: Hai giờ sau.
+
+166
+00:07:33,000 --> 00:07:35,000
+: Được rồi, lần này mất hơn 11 phút.
+
+167
+00:07:35,000 --> 00:07:37,000
+Lần này mất hơn 11 phút.
+
+168
+00:07:37,000 --> 00:07:40,000
+Tôi nghĩ phần lớn là do cảnh báo này.
+
+169
+00:07:40,000 --> 00:07:42,000
+Gửi lời cảm ơn tới Matt Cavallo từ Microsoft,
+
+170
+00:07:42,000 --> 00:07:44,000
+nhân tiện đã giúp tôi giải quyết vấn đề này
+
+171
+00:07:44,000 --> 00:07:47,000
+và chẩn đoán những gì đang xảy ra.
+
+172
+00:07:47,000 --> 00:07:49,000
+Nhưng bỏ qua cảnh báo
+
+173
+00:07:49,000 --> 00:07:52,000
+cảnh báo ở đây chỉ nói rằng vì lý do nào đó
+
+174
+00:07:52,000 --> 00:07:54,000
+nó đã không cập nhật được lịch sử triển khai.
+
+175
+00:07:54,000 --> 00:07:56,000
+Nhưng khoảnh khắc sự thật đã đến
+
+176
+00:07:56,000 --> 00:07:58,000
+chúng ta có thể nhấp vào liên kết này để
+
+177
+00:07:58,000 --> 00:08:02,000
+mở trò chơi.
+
+178
+00:08:02,000 --> 00:08:03,000
+Vậy thì không sao.
+
+179
+00:08:03,000 --> 00:08:06,000
+Điều này chỉ có nghĩa là có một số loại khởi động ở đây.
+
+180
+00:08:06,000 --> 00:08:08,000
+Nếu tôi về trang chủ, điều đó có nghĩa là trò chơi đã được triển khai.
+
+181
+00:08:08,000 --> 00:08:11,000
+Vì vậy, tại URL mà chúng ta mong đợi,
+
+182
+00:08:11,000 --> 00:08:15,000
+chúng ta có dịch vụ ứng dụng Linux này được khởi động
+
+183
+00:08:15,000 --> 00:08:18,000
+và chúng ta đã triển khai mã này.
+
+184
+00:08:18,000 --> 00:08:19,000
+Chúng ta có thể chơi một trò chơi mới
+
+185
+00:08:19,000 --> 00:08:22,000
+với trang web mới của chúng ta đã được triển khai
+
+186
+00:08:22,000 --> 00:08:24,000
+trên Microsoft Azure.
+
+187
+00:08:24,000 --> 00:08:26,000
+Bây giờ, khi chúng ta kết thúc,
+
+188
+00:08:26,000 --> 00:08:30,000
+vấn đề đã được giải quyết bởi tệp YAML mới này
+
+189
+00:08:30,000 --> 00:08:33,000
+và kho lưu trữ mới này là với
+
+190
+00:08:33,000 --> 00:08:38,000
+cách DevOps tại thời điểm đó khi nó di chuyển kho lưu trữ
+
+191
+00:08:38,000 --> 00:08:39,000
+từ môi trường DevOps
+
+192
+00:08:39,000 --> 00:08:42,000
+sang môi trường Azure app service
+
+193
+00:08:42,000 --> 00:08:45,000
+cách nó xử lý một thứ gọi là symbolic links.
+
+194
+00:08:45,000 --> 00:08:50,000
+Vì vậy, một lần nữa, đây không phải là lớp học lập trình và bản thân tôi cũng
+
+195
+00:08:50,000 --> 00:08:53,000
+phải làm việc với Microsoft để
+
+196
+00:08:53,000 --> 00:08:57,000
+đi đến nguyên nhân gốc rễ tại sao việc triển khai từ trong DevOps,
+
+197
+00:08:57,000 --> 00:09:01,000
+việc tạo các pipeline lại hơi khó chịu,
+
+198
+00:09:01,000 --> 00:09:02,000
+hơi thất thường.
+
+199
+00:09:02,000 --> 00:09:03,000
+Nhưng điều đó sẽ xảy ra.
+
+200
+00:09:03,000 --> 00:09:05,000
+Và hãy nhớ, chúng ta không thực sự, bạn không
+
+201
+00:09:05,000 --> 00:09:06,000
+Đây là một ví dụ, chúng tôi không
+
+202
+00:09:06,000 --> 00:09:10,000
+Bạn sẽ không được trả tiền để triển khai một trò chơi Flatter.
+
+203
+00:09:10,000 --> 00:09:12,000
+Bạn sẽ được trả tiền
+
+204
+00:09:12,000 --> 00:09:14,000
+để triển khai thứ mà công ty bạn tạo ra
+
+205
+00:09:14,000 --> 00:09:17,000
+và duy trì, và bạn sẽ làm việc theo nhóm.
+
+206
+00:09:17,000 --> 00:09:19,000
+Và hy vọng trong quá trình hợp tác đó
+
+207
+00:09:19,000 --> 00:09:21,000
+bạn sẽ nhanh chóng có thể xác định
+
+208
+00:09:21,000 --> 00:09:23,000
+và sau đó giải quyết các loại vấn đề này.
+
+209
+00:09:23,000 --> 00:09:26,000
+Đó là tất cả những gì DevOps hướng tới.
+
+210
+00:09:26,000 --> 00:09:28,000
+Và nếu bạn gặp bất kỳ trở ngại nào
+
+211
+00:09:28,000 --> 00:09:30,000
+với việc triển khai cụ thể này
+
+212
+00:09:30,000 --> 00:09:32,000
+cứ thoải mái gửi email cho chúng tôi
+
+213
+00:09:32,000 --> 00:09:35,000
+và chúng tôi luôn sẵn sàng trả lời các câu hỏi của sinh viên.
+
+214
+00:09:35,000 --> 00:09:35,000
+Chăm sóc.

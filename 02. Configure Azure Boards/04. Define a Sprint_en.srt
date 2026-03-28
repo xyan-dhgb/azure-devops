@@ -1,0 +1,576 @@
+1
+00:00:00,000 --> 00:00:02,000
+(graphics swishing)
+
+2
+00:00:02,000 --> 00:00:04,000
+-: One of the interesting things
+
+3
+00:00:04,000 --> 00:00:08,000
+about Azure DevOps is that it represents an intersection
+
+4
+00:00:08,000 --> 00:00:10,000
+of several different disciplines.
+
+5
+00:00:10,000 --> 00:00:13,000
+It's where operations and software development,
+
+6
+00:00:13,000 --> 00:00:15,000
+and project management all come together.
+
+7
+00:00:15,000 --> 00:00:17,000
+At least that's what's interesting about,
+
+8
+00:00:17,000 --> 00:00:18,000
+and one of the things that's interesting
+
+9
+00:00:18,000 --> 00:00:20,000
+about it to me, you may disagree,
+
+10
+00:00:20,000 --> 00:00:22,000
+you may think it's overwhelming or confusing,
+
+11
+00:00:22,000 --> 00:00:25,000
+and I certainly understand that perspective.
+
+12
+00:00:25,000 --> 00:00:27,000
+When we are working with the Azure Boards,
+
+13
+00:00:27,000 --> 00:00:31,000
+we are most definitely working with the project management
+
+14
+00:00:31,000 --> 00:00:33,000
+discipline of software development.
+
+15
+00:00:33,000 --> 00:00:35,000
+What is going to get done?
+
+16
+00:00:35,000 --> 00:00:36,000
+How long is it gonna take?
+
+17
+00:00:36,000 --> 00:00:38,000
+What's going to be the deliverable?
+
+18
+00:00:38,000 --> 00:00:40,000
+These are the kinds of things that are asked,
+
+19
+00:00:40,000 --> 00:00:42,000
+the kinds of questions that are asked, and the kinds
+
+20
+00:00:42,000 --> 00:00:47,000
+of work that are tracked with the Azure DevOps Board.
+
+21
+00:00:47,000 --> 00:00:50,000
+And in this lesson, we will define a sprint.
+
+22
+00:00:50,000 --> 00:00:52,000
+So if you come from a project management background,
+
+23
+00:00:52,000 --> 00:00:54,000
+you most certainly know what a sprint is.
+
+24
+00:00:54,000 --> 00:00:56,000
+But for those of you who are unfamiliar
+
+25
+00:00:56,000 --> 00:00:58,000
+with the term, or might be coming to DevOps
+
+26
+00:00:58,000 --> 00:01:01,000
+for the first time, a sprint is
+
+27
+00:01:01,000 --> 00:01:04,000
+a time boxed period
+
+28
+00:01:04,000 --> 00:01:07,000
+when a team completes a planned amount of work.
+
+29
+00:01:07,000 --> 00:01:10,000
+So, as we define the tasks that we're working on,
+
+30
+00:01:10,000 --> 00:01:14,000
+or the issues that we are going to be writing code
+
+31
+00:01:14,000 --> 00:01:18,000
+to address, the sprint just kind of is an organizational
+
+32
+00:01:18,000 --> 00:01:20,000
+entity that says, all right, let's collect
+
+33
+00:01:20,000 --> 00:01:23,000
+all these things together, and let's work on these things
+
+34
+00:01:23,000 --> 00:01:24,000
+in a short amount of time.
+
+35
+00:01:24,000 --> 00:01:26,000
+So usually that amount of time, depending on the company
+
+36
+00:01:26,000 --> 00:01:30,000
+or organization, is a week, two weeks, three weeks.
+
+37
+00:01:30,000 --> 00:01:34,000
+Most commonly, I'd say is about two weeks for most sprints.
+
+38
+00:01:34,000 --> 00:01:38,000
+So the thing that project managers like about sprints
+
+39
+00:01:38,000 --> 00:01:41,000
+is that, it is a way of identifying this is the work
+
+40
+00:01:41,000 --> 00:01:42,000
+that's gonna be done.
+
+41
+00:01:42,000 --> 00:01:45,000
+It's a way of breaking up large projects
+
+42
+00:01:45,000 --> 00:01:49,000
+into smaller chunks of work, and then you have deadlines
+
+43
+00:01:49,000 --> 00:01:52,000
+or deliverables within those smaller chunks of work.
+
+44
+00:01:52,000 --> 00:01:54,000
+So, we don't have to get the whole project.
+
+45
+00:01:54,000 --> 00:01:56,000
+The whole project might take several months
+
+46
+00:01:56,000 --> 00:01:58,000
+or several years sometimes,
+
+47
+00:01:59,000 --> 00:02:01,000
+but we have a defined set of things,
+
+48
+00:02:01,000 --> 00:02:03,000
+a defined set of deliverables that are gonna be done
+
+49
+00:02:03,000 --> 00:02:05,000
+in a fixed amount of time.
+
+50
+00:02:05,000 --> 00:02:07,000
+Now, why are we talking about it now?
+
+51
+00:02:07,000 --> 00:02:09,000
+The reason is because you can plan sprints
+
+52
+00:02:09,000 --> 00:02:11,000
+using Azure DevOps Board.
+
+53
+00:02:11,000 --> 00:02:13,000
+So, let's take a look at that right now.
+
+54
+00:02:13,000 --> 00:02:16,000
+Now, even if we are using a basic work process,
+
+55
+00:02:16,000 --> 00:02:19,000
+which is what we selected when we set up the organization,
+
+56
+00:02:19,000 --> 00:02:21,000
+remember, and as you'll see in just a moment, this is done
+
+57
+00:02:21,000 --> 00:02:25,000
+at the organizational level, not at the project level.
+
+58
+00:02:25,000 --> 00:02:27,000
+Even though we're dealing with a project board,
+
+59
+00:02:27,000 --> 00:02:30,000
+each project will have its own board.
+
+60
+00:02:30,000 --> 00:02:33,000
+If you enable that feature, you don't have to enable it.
+
+61
+00:02:33,000 --> 00:02:37,000
+But even if you do the most basic board imaginable,
+
+62
+00:02:37,000 --> 00:02:39,000
+like the one I've set up here,
+
+63
+00:02:39,000 --> 00:02:43,000
+with one item that's gone from to do, to doing, to done,
+
+64
+00:02:43,000 --> 00:02:46,000
+you still have that work organized
+
+65
+00:02:46,000 --> 00:02:49,000
+in an organizational container of the sprint.
+
+66
+00:02:49,000 --> 00:02:52,000
+And if I click on sprint, I can see those work items.
+
+67
+00:02:52,000 --> 00:02:55,000
+Here is the work item organized in a task board.
+
+68
+00:02:55,000 --> 00:02:58,000
+But in terms of where the sprint is, you're looking
+
+69
+00:02:58,000 --> 00:03:01,000
+at the sprint, even though you might not see it right away,
+
+70
+00:03:01,000 --> 00:03:03,000
+it's over here on the right hand side.
+
+71
+00:03:03,000 --> 00:03:08,000
+So as this project spans multiple weeks and multiple months,
+
+72
+00:03:08,000 --> 00:03:11,000
+we may want to organize the work that needs to be done
+
+73
+00:03:11,000 --> 00:03:14,000
+by continuing to add sprints.
+
+74
+00:03:14,000 --> 00:03:17,000
+Or in the case of sprint one, you might want to rename it.
+
+75
+00:03:17,000 --> 00:03:21,000
+So even if you want to plan your sprint,
+
+76
+00:03:21,000 --> 00:03:23,000
+and the sprint's not gonna happen for another two months,
+
+77
+00:03:23,000 --> 00:03:24,000
+you can still plan for it
+
+78
+00:03:24,000 --> 00:03:26,000
+and just create the empty container
+
+79
+00:03:26,000 --> 00:03:29,000
+of the sprint, and just give the sprint a name,
+
+80
+00:03:29,000 --> 00:03:32,000
+start and end date, and then the location,
+
+81
+00:03:32,000 --> 00:03:35,000
+which project is this sprint going to be a part of?
+
+82
+00:03:35,000 --> 00:03:37,000
+So, it's very, very straightforward to create
+
+83
+00:03:37,000 --> 00:03:41,000
+this new organizational container for your work items.
+
+84
+00:03:41,000 --> 00:03:43,000
+Now, the other thing you should know
+
+85
+00:03:43,000 --> 00:03:46,000
+about a sprint is that it's most commonly used
+
+86
+00:03:46,000 --> 00:03:51,000
+by project managers or product owners when they are talking
+
+87
+00:03:51,000 --> 00:03:54,000
+about the Agile software development process,
+
+88
+00:03:54,000 --> 00:03:56,000
+or they're referring to Scrum teams.
+
+89
+00:03:56,000 --> 00:03:59,000
+Now, this introduces a topic that we could go down
+
+90
+00:03:59,000 --> 00:04:02,000
+a rabbit hole, and we could be here another hour.
+
+91
+00:04:02,000 --> 00:04:04,000
+And if you're a project manager right now,
+
+92
+00:04:04,000 --> 00:04:05,000
+you're going, yeah, yeah, I get it,
+
+93
+00:04:05,000 --> 00:04:07,000
+I live and breathe this stuff every day.
+
+94
+00:04:07,000 --> 00:04:10,000
+In terms of defining your sprints
+
+95
+00:04:10,000 --> 00:04:15,000
+in an Agile or Scrum workflow, I just want to reiterate
+
+96
+00:04:15,000 --> 00:04:18,000
+that you can change your mind about using basic
+
+97
+00:04:18,000 --> 00:04:22,000
+or Agile, or Scrum by going to the organization settings,
+
+98
+00:04:22,000 --> 00:04:25,000
+this is one way to do it so you can investigate the settings
+
+99
+00:04:25,000 --> 00:04:28,000
+of your board, the project configuration.
+
+100
+00:04:28,000 --> 00:04:31,000
+And this is another way to look at the sprints
+
+101
+00:04:31,000 --> 00:04:33,000
+and expand the different sprints that have been done.
+
+102
+00:04:33,000 --> 00:04:35,000
+But you'll notice here that the projects, usually
+
+103
+00:04:35,000 --> 00:04:38,000
+the basic process to customize your work item types
+
+104
+00:04:38,000 --> 00:04:40,000
+go to the process customization page.
+
+105
+00:04:40,000 --> 00:04:41,000
+If you click that,
+
+106
+00:04:41,000 --> 00:04:45,000
+it'll take you to the organization settings.
+
+107
+00:04:45,000 --> 00:04:46,000
+And as I just mentioned,
+
+108
+00:04:46,000 --> 00:04:51,000
+this is where we define the work item types, boards process,
+
+109
+00:04:52,000 --> 00:04:55,000
+and if I click on process here,
+
+110
+00:04:55,000 --> 00:04:59,000
+now I can change from basic to Agile,
+
+111
+00:04:59,000 --> 00:05:02,000
+to Scrum and have different work item types appear
+
+112
+00:05:02,000 --> 00:05:04,000
+as I'm creating my work items.
+
+113
+00:05:04,000 --> 00:05:08,000
+Now, I will also point out that technically,
+
+114
+00:05:08,000 --> 00:05:12,000
+Agile isn't a process, it's more of a philosophy.
+
+115
+00:05:12,000 --> 00:05:17,000
+Scrum is the framework that maps closely to the Agile
+
+116
+00:05:17,000 --> 00:05:19,000
+software development philosophy
+
+117
+00:05:19,000 --> 00:05:21,000
+of quickly iterating on software.
+
+118
+00:05:21,000 --> 00:05:23,000
+But of course, the difference
+
+119
+00:05:23,000 --> 00:05:26,000
+especially when we're dealing with DevOps, is academic.
+
+120
+00:05:26,000 --> 00:05:30,000
+What I recommend is that with this firmly in your mind,
+
+121
+00:05:30,000 --> 00:05:33,000
+you can switch to Scrum.
+
+122
+00:05:33,000 --> 00:05:34,000
+And you can see the work
+
+123
+00:05:34,000 --> 00:05:39,000
+item types that are creatable when you're using the Scrum
+
+124
+00:05:39,000 --> 00:05:41,000
+as a work process in Azure DevOps.
+
+125
+00:05:41,000 --> 00:05:43,000
+So, that's a quick look
+
+126
+00:05:43,000 --> 00:05:46,000
+at the different processes you can use,
+
+127
+00:05:46,000 --> 00:05:47,000
+and the different items you can create.
+
+128
+00:05:47,000 --> 00:05:50,000
+And if you're someone whose job title is Scrum Master,
+
+129
+00:05:50,000 --> 00:05:52,000
+you're nodding your head going, oh, perfect,
+
+130
+00:05:52,000 --> 00:05:55,000
+now I can add blockers, I can log these items.
+
+131
+00:05:55,000 --> 00:05:58,000
+Then, we can get to work on them as a team.
+
+132
+00:05:58,000 --> 00:06:00,000
+In terms of creating a new project,
+
+133
+00:06:00,000 --> 00:06:02,000
+all you have to do is come here.
+
+134
+00:06:02,000 --> 00:06:05,000
+So even if you've got, this is the default, just click on
+
+135
+00:06:05,000 --> 00:06:08,000
+the ellipsis, create a new team project, give it a name,
+
+136
+00:06:08,000 --> 00:06:11,000
+and then you'll see that the work item process is Scrum.
+
+137
+00:06:11,000 --> 00:06:12,000
+Now, we won't turn this
+
+138
+00:06:12,000 --> 00:06:15,000
+into a class on project management frameworks.
+
+139
+00:06:15,000 --> 00:06:19,000
+There are other courses in the library that go into Agile
+
+140
+00:06:19,000 --> 00:06:22,000
+and Scrum in much greater detail.
+
+141
+00:06:22,000 --> 00:06:23,000
+But I do wanna take a moment
+
+142
+00:06:23,000 --> 00:06:25,000
+and do some of the button clicking associated
+
+143
+00:06:25,000 --> 00:06:28,000
+with defining your features and epics,
+
+144
+00:06:28,000 --> 00:06:30,000
+and we'll do that in the next lesson.
+

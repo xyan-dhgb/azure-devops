@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:06,000
+Vì vậy, đây chỉ là một ghi chú nhanh để mở rộng một vài điều chúng ta đang thảo luận khi nói về
+
+2
+00:00:06,000 --> 00:00:08,000
+Azure DevOps boards.
+
+3
+00:00:08,000 --> 00:00:14,000
+Khi chúng ta nói về boards và chúng ta nói về việc theo dõi và lập kế hoạch công việc trong Azure DevOps
+
+4
+00:00:14,000 --> 00:00:22,000
+board, chúng ta đang nói về nơi mà cuộc thảo luận về DevOps giao thoa với cuộc thảo luận
+
+5
+00:00:22,000 --> 00:00:27,000
+về quản lý dự án và sản phẩm, và quản lý sản phẩm nhiều hơn.
+
+6
+00:00:28,000 --> 00:00:33,000
+Kể từ khi tôi lần đầu ghi lại khóa học này, tôi không chỉ để tóc và râu dài ra một chút
+
+7
+00:00:33,000 --> 00:00:39,000
+mà tôi còn được chứng nhận scrum và scrum là một khuôn khổ agile.
+
+8
+00:00:39,000 --> 00:00:45,000
+Vì vậy, tôi chỉ muốn dành một chút thời gian và chỉ ra rằng khi bạn sử dụng những thứ này lần đầu tiên,
+
+9
+00:00:45,000 --> 00:00:48,000
+nó có thể trở nên rất khó hiểu.
+
+10
+00:00:48,000 --> 00:00:57,000
+Nhưng để làm rõ hoàn toàn agile là gì, chẳng hạn, cần một khóa học riêng biệt hoàn toàn khác.
+
+11
+00:00:57,000 --> 00:01:01,000
+Vì vậy, để định nghĩa epic, feature, task là gì.
+
+12
+00:01:01,000 --> 00:01:05,000
+Và sau đó, mục này đặc biệt thú vị: user story.
+
+13
+00:01:05,000 --> 00:01:12,000
+Bạn nghe thấy điều đó mọi lúc trong thế giới phát triển và thế giới quản lý sản phẩm và thế giới dự án
+
+14
+00:01:12,000 --> 00:01:18,000
+quản lý, đặc biệt là trong các bộ phận IT hoặc trong các tổ chức công nghệ.
+
+15
+00:01:18,000 --> 00:01:22,000
+Người châu Á, làm rõ và định nghĩa đầy đủ tất cả các mục này xuất hiện ở đây.
+
+16
+00:01:22,000 --> 00:01:28,000
+Theo quy trình agile, các loại mục công việc sẽ là một khóa học riêng.
+
+17
+00:01:28,000 --> 00:01:29,000
+Và thực tế là có.
+
+18
+00:01:29,000 --> 00:01:38,000
+Vì vậy, điểm mấu chốt của bài học ngắn gọn này chỉ là chỉ ra điều này và đề cập rằng tôi đã có
+
+19
+00:01:38,000 --> 00:01:44,000
+cùng đồng nghiệp Guy Larkin, một khóa học riêng biệt định nghĩa agile là gì.
+
+20
+00:01:44,000 --> 00:01:48,000
+Và agile thực sự là một triết lý.
+
+21
+00:01:48,000 --> 00:01:50,000
+Tôi thậm chí sẽ không gọi nó là một quy trình.
+
+22
+00:01:50,000 --> 00:01:56,000
+Scrum ít giống một quy trình hơn là một khung làm việc.
+
+23
+00:01:57,000 --> 00:02:02,000
+Và vì vậy, trong khung làm việc, bạn có thể có những gì được gọi là bảng Kanban.
+
+24
+00:02:02,000 --> 00:02:06,000
+Hoặc bạn có thể có một bảng scrum, trông giống như một bảng Kanban.
+
+25
+00:02:06,000 --> 00:02:12,000
+Dù sao đi nữa, nếu bạn mới làm quen với những thứ này, thì chắc chắn không bắt buộc, mặc dù thực sự không có khóa đào tạo
+
+26
+00:02:12,000 --> 00:02:14,000
+nào là bắt buộc.
+
+27
+00:02:14,000 --> 00:02:22,000
+Nhưng để có thể hiểu về vốn từ vựng rất khó hiểu này của agile, scrum, stories, features, impediments,
+
+28
+00:02:22,000 --> 00:02:29,000
+backlogs, tôi thực sự khuyên bạn nên đầu tư ba giờ để hoàn thành khóa học đó,
+
+29
+00:02:29,000 --> 00:02:36,000
+và tôi sẽ để lại một liên kết đến khóa học đó mà bạn có thể dễ dàng đăng ký trong phần ghi chú của bài học này.

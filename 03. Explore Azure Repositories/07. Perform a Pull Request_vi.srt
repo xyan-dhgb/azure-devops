@@ -1,0 +1,371 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Chúng ta sẽ tiếp tục nơi chúng ta đã dừng lại
+
+2
+00:00:04,000 --> 00:00:06,000
+và tạo pull request đó trong bài học này.
+
+3
+00:00:06,000 --> 00:00:08,000
+Bây giờ khi thay đổi đã được thực hiện
+
+4
+00:00:08,000 --> 00:00:10,000
+bạn có thể xem trước nếu muốn.
+
+5
+00:00:10,000 --> 00:00:13,000
+Vì vậy, bạn có thể thấy tiêu đề mới và văn bản mới.
+
+6
+00:00:13,000 --> 00:00:16,000
+Quay lại mục lục và tôi sẵn sàng commit thay đổi của mình.
+
+7
+00:00:16,000 --> 00:00:18,000
+Có biểu tượng lưu nhỏ đó, một lần nữa,
+
+8
+00:00:18,000 --> 00:00:22,000
+rất giống về mặt khái niệm với việc làm việc với tài liệu Office.
+
+9
+00:00:22,000 --> 00:00:24,000
+Vì vậy, tôi thực hiện commit.
+
+10
+00:00:24,000 --> 00:00:25,000
+Sự khác biệt ở đây là
+
+11
+00:00:25,000 --> 00:00:28,000
+bạn có thể thêm một số bình luận về,
+
+12
+00:00:28,000 --> 00:00:29,000
+"Này, đây là những gì tôi đang làm."
+
+13
+00:00:29,000 --> 00:00:33,000
+Điều này rất tốt để giao tiếp với một nhóm các nhà phát triển,
+
+14
+00:00:33,000 --> 00:00:34,000
+nhưng đây là những gì tôi đã làm.
+
+15
+00:00:34,000 --> 00:00:36,000
+Tôi đã cập nhật tệp README.
+
+16
+00:00:36,000 --> 00:00:38,000
+Tôi sẵn sàng commit thay đổi của mình.
+
+17
+00:00:38,000 --> 00:00:41,000
+Vì vậy, bây giờ bạn thấy rằng thay đổi đã được commit,
+
+18
+00:00:41,000 --> 00:00:43,000
+và bạn thấy một chỉ báo ngay tại đây.
+
+19
+00:00:43,000 --> 00:00:46,000
+Vì vậy, đây là chi tiết commit mà bạn có thể liên kết đến,
+
+20
+00:00:46,000 --> 00:00:50,000
+và bạn có một lịch sử nơi bạn có thể thấy,
+
+21
+00:00:50,000 --> 00:00:54,000
+này đây là dấu thời gian cho thay đổi đã commit.
+
+22
+00:00:54,000 --> 00:00:57,000
+Vì vậy, bây giờ những gì bạn sẽ thấy trong Azure DevOps là
+
+23
+00:00:57,000 --> 00:01:01,000
+hệ thống khá thông minh thay mặt bạn.
+
+24
+00:01:01,000 --> 00:01:03,000
+Vì vậy, nó biết rằng bạn đã tạo một thay đổi
+
+25
+00:01:03,000 --> 00:01:05,000
+và bạn đã sẵn sàng tạo pull request.
+
+26
+00:01:05,000 --> 00:01:08,000
+Tất nhiên, bạn có thể điều hướng đến Repos,
+
+27
+00:01:08,000 --> 00:01:12,000
+bạn thấy nút nhỏ này mà bạn có thể nhấp vào.
+
+28
+00:01:12,000 --> 00:01:15,000
+Và một lần nữa, pull request ở ngay đây.
+
+29
+00:01:15,000 --> 00:01:19,000
+Hoặc bạn có thể tạo một pull request thủ công mới
+
+30
+00:01:19,000 --> 00:01:21,000
+bằng cách sử dụng nút này ngay tại đây.
+
+31
+00:01:21,000 --> 00:01:25,000
+Tôi sẽ sử dụng liên kết này đã được tạo.
+
+32
+00:01:25,000 --> 00:01:29,000
+Và bây giờ bạn chỉ cần đặt tiêu đề cho pull request,
+
+33
+00:01:29,000 --> 00:01:32,000
+một mô tả, và sau đó bạn có thể thấy các tệp ở đây.
+
+34
+00:01:32,000 --> 00:01:35,000
+Và sau đó nó đã làm nổi bật phần
+
+35
+00:01:35,000 --> 00:01:36,000
+đã bị thay đổi.
+
+36
+00:01:36,000 --> 00:01:39,000
+Vì vậy, tôi sẽ không thực sự thực hiện bất kỳ thay đổi nào ở đây
+
+37
+00:01:39,000 --> 00:01:41,000
+vì tiêu đề đủ mô tả
+
+38
+00:01:41,000 --> 00:01:43,000
+trong ví dụ rất đơn giản này.
+
+39
+00:01:43,000 --> 00:01:45,000
+Và sau đó trong môi trường nhóm,
+
+40
+00:01:45,000 --> 00:01:47,000
+điều này sẽ rất quan trọng.
+
+41
+00:01:47,000 --> 00:01:49,000
+Vì vậy, bạn có thể nhấp vào menu thả xuống
+
+42
+00:01:49,000 --> 00:01:52,000
+và thêm những người dùng khác sẽ
+
+43
+00:01:52,000 --> 00:01:54,000
+xem xét các thay đổi mà bạn đã thực hiện.
+
+44
+00:01:54,000 --> 00:01:57,000
+Vì vậy, khi bạn tạo pull request này,
+
+45
+00:01:57,000 --> 00:01:59,000
+pull request đó sẽ được tải
+
+46
+00:01:59,000 --> 00:02:01,000
+vào trang pull request tại đây.
+
+47
+00:02:01,000 --> 00:02:03,000
+Vì vậy, bây giờ khi bạn làm việc
+
+48
+00:02:03,000 --> 00:02:06,000
+với điều này trong một môi trường thực tế hơn
+
+49
+00:02:06,000 --> 00:02:09,000
+bạn có thể thấy rằng có thể có năm, 10
+
+50
+00:02:09,000 --> 00:02:12,000
+hoặc hàng chục pull request xếp hàng ở đây
+
+51
+00:02:12,000 --> 00:02:16,000
+để xem xét và phê duyệt cuối cùng.
+
+52
+00:02:16,000 --> 00:02:18,000
+Vì vậy, trong trường hợp này, bạn có thể thấy ở trên cùng
+
+53
+00:02:18,000 --> 00:02:21,000
+bạn có một pull request rằng chỉnh sửa này sẽ
+
+54
+00:02:21,000 --> 00:02:26,000
+được hợp nhất vào nhánh chính khi nó được phê duyệt.
+
+55
+00:02:27,000 --> 00:02:30,000
+Và sau đó từ đây, tùy thuộc vào người xem xét là ai,
+
+56
+00:02:30,000 --> 00:02:31,000
+bạn có thể nhấp vào Tệp
+
+57
+00:02:31,000 --> 00:02:34,000
+và bạn có thể xem tệp gốc.
+
+58
+00:02:34,000 --> 00:02:36,000
+Và sau đó đây là các thay đổi,
+
+59
+00:02:36,000 --> 00:02:40,000
+họ có thể, bạn có sự khác biệt so sánh hai bên.
+
+60
+00:02:40,000 --> 00:02:42,000
+Bạn có thể xem trước những điều này
+
+61
+00:02:42,000 --> 00:02:44,000
+và xem các thay đổi sẽ trông như thế nào.
+
+62
+00:02:44,000 --> 00:02:45,000
+Bạn có thể nhấp vào biểu tượng nhỏ này
+
+63
+00:02:45,000 --> 00:02:48,000
+để quay lại nội dung thô.
+
+64
+00:02:48,000 --> 00:02:51,000
+Vì vậy, bây giờ người phê duyệt có khả năng thực hiện một
+
+65
+00:02:51,000 --> 00:02:53,000
+trong số nhiều hành động trên các thay đổi
+
+66
+00:02:53,000 --> 00:02:55,000
+đã được thực hiện cho nhánh này.
+
+67
+00:02:55,000 --> 00:02:58,000
+Họ có thể phê duyệt, họ có thể nhấp vào menu thả xuống
+
+68
+00:02:58,000 --> 00:02:59,000
+và phê duyệt với các đề xuất,
+
+69
+00:02:59,000 --> 00:03:00,000
+họ có thể từ chối,
+
+70
+00:03:00,000 --> 00:03:02,000
+họ có thể đặt lại phản hồi của họ,
+
+71
+00:03:02,000 --> 00:03:05,000
+họ có thể quay lại tổng quan,
+
+72
+00:03:05,000 --> 00:03:07,000
+và họ có thể thêm bình luận.
+
+73
+00:03:07,000 --> 00:03:09,000
+Vì vậy, ở đây, chúng tôi chỉ nói, "Trông ổn."
+
+74
+00:03:09,000 --> 00:03:12,000
+Và nếu nó thực sự trông ổn,
+
+75
+00:03:12,000 --> 00:03:15,000
+và chúng ta sẵn sàng hoàn thành pull request này,
+
+76
+00:03:15,000 --> 00:03:17,000
+chúng ta có thể nhấp vào Hoàn thành.
+
+77
+00:03:17,000 --> 00:03:20,000
+Vì vậy, bây giờ bạn sẽ hoàn thành pull request tại đây
+
+78
+00:03:20,000 --> 00:03:25,000
+và chúng ta sẽ hợp nhất nó vào nhánh chính của mã.
+
+79
+00:03:25,000 --> 00:03:28,000
+Vì vậy, chỉ báo trực quan ở đây cho chúng ta thấy về cơ bản
+
+80
+00:03:28,000 --> 00:03:29,000
+những gì chúng ta đang làm. Chúng ta đang lấy những thay đổi này
+
+81
+00:03:29,000 --> 00:03:34,000
+và chúng ta đang hợp nhất chúng vào nhánh chính của mình.
+
+82
+00:03:34,000 --> 00:03:37,000
+Vì vậy, khi tôi xong, tôi sẽ nhấp vào Hoàn thành Hợp nhất.
+
+83
+00:03:37,000 --> 00:03:39,000
+Và trong bảng điều khiển pull request của bạn tại đây
+
+84
+00:03:39,000 --> 00:03:41,000
+bạn có khả năng, trên pull request này,
+
+85
+00:03:41,000 --> 00:03:45,000
+để hoàn tác pull request đó ngay lập tức.
+
+86
+00:03:45,000 --> 00:03:47,000
+Nhưng bây giờ, hãy khép lại vấn đề ở đây
+
+87
+00:03:47,000 --> 00:03:51,000
+bằng cách quay lại Tệp và chúng ta sẽ đảm bảo
+
+88
+00:03:51,000 --> 00:03:52,000
+rằng chúng ta đang xử lý nhánh chính.
+
+89
+00:03:52,000 --> 00:03:56,000
+Chúng ta đang làm, chúng ta có thể thấy README, tệp README này.
+
+90
+00:03:56,000 --> 00:03:57,000
+Và trong bản xem trước tại đây,
+
+91
+00:03:57,000 --> 00:04:00,000
+đây là phần mới mà chúng ta vừa thêm,
+
+92
+00:04:00,000 --> 00:04:03,000
+bằng cách tạo một nhánh, thực hiện commit,
+
+93
+00:04:03,000 --> 00:04:06,000
+và sau đó hoàn thành mọi thứ với pull request.

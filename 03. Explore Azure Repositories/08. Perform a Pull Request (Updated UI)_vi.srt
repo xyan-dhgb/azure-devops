@@ -1,0 +1,263 @@
+1
+00:00:00,000 --> 00:00:03,000
+: Hiện tại, kể từ khi tôi ghi lại bài học về yêu cầu pull
+
+2
+00:00:03,000 --> 00:00:05,000
+đã có một bản cập nhật, một hoặc hai bản cập nhật nhỏ
+
+3
+00:00:05,000 --> 00:00:06,000
+cho giao diện người dùng.
+
+4
+00:00:06,000 --> 00:00:09,000
+Vì vậy, nếu bạn đã làm theo thành công
+
+5
+00:00:09,000 --> 00:00:13,000
+với bất cứ điều gì bạn thấy trên trang web của mình trong Azure DevOps,
+
+6
+00:00:13,000 --> 00:00:16,000
+thì ổn, bạn có thể bỏ qua bài học này.
+
+7
+00:00:16,000 --> 00:00:18,000
+Nếu bạn thấy mình hơi bị mắc kẹt
+
+8
+00:00:18,000 --> 00:00:21,000
+ở một số thao tác nhấp nút,
+
+9
+00:00:21,000 --> 00:00:24,000
+thì có lẽ bài học này đáng xem lại.
+
+10
+00:00:24,000 --> 00:00:25,000
+Nhưng sẽ không tốn nhiều thời gian đâu.
+
+11
+00:00:25,000 --> 00:00:28,000
+Vì vậy, chúng ta lại làm việc với kho MacGuffin.
+
+12
+00:00:28,000 --> 00:00:32,000
+Và đầu tiên tôi muốn đảm bảo rằng tôi sử dụng một nhánh mới ở đây.
+
+13
+00:00:32,000 --> 00:00:34,000
+Vì vậy, tôi sẽ tạo một nhánh mới
+
+14
+00:00:34,000 --> 00:00:39,000
+mà tôi sẽ tạo cho các thay đổi đối với nhánh master này.
+
+15
+00:00:39,000 --> 00:00:41,000
+Và một lần nữa, nó thậm chí có thể không được gọi là Master
+
+16
+00:00:41,000 --> 00:00:44,000
+với phiên bản DevOps bạn đang sử dụng.
+
+17
+00:00:44,000 --> 00:00:46,000
+Nó có lẽ đã được gọi là Main vào lúc này.
+
+18
+00:00:46,000 --> 00:00:49,000
+Vì vậy, tôi sẽ nhanh chóng tạo một tên mới cho nhánh này.
+
+19
+00:00:49,000 --> 00:00:52,000
+Vì vậy, chỉnh sửa, hoặc tôi chỉ làm mới
+
+20
+00:00:54,000 --> 00:00:56,000
+UIBC
+
+21
+00:00:56,000 --> 00:00:58,000
+và nó dựa trên Master, và điều đó ổn.
+
+22
+00:00:58,000 --> 00:01:00,000
+Tôi sẽ tiến hành nhấp vào Tạo.
+
+23
+00:01:00,000 --> 00:01:05,000
+Và bây giờ tôi đang ở nhánh này và tôi sẽ chỉnh sửa
+
+24
+00:01:05,000 --> 00:01:07,000
+tệp Read Me này. Đừng lo lắng về hai tệp này.
+
+25
+00:01:07,000 --> 00:01:09,000
+Đây là những thứ bạn sẽ tạo ra
+
+26
+00:01:09,000 --> 00:01:12,000
+sau này khi bạn làm theo các bài tập.
+
+27
+00:01:12,000 --> 00:01:14,000
+Vì vậy, tôi sẽ nhanh chóng thêm một tiêu đề mới ở đây
+
+28
+00:01:14,000 --> 00:01:16,000
+với một chút văn bản bổ sung.
+
+29
+00:01:17,000 --> 00:01:19,000
+Vì vậy, không có gì phức tạp ở đây, chỉ là một tiêu đề mới
+
+30
+00:01:19,000 --> 00:01:22,000
+và một số văn bản bao gồm điều chỉnh PR mới.
+
+31
+00:01:22,000 --> 00:01:23,000
+Vì vậy, khi tôi sẵn sàng
+
+32
+00:01:23,000 --> 00:01:26,000
+Tôi có thể nhấp vào Commit để cam kết các thay đổi này
+
+33
+00:01:26,000 --> 00:01:29,000
+và sau đó tôi có thể thêm một bình luận nếu muốn.
+
+34
+00:01:29,000 --> 00:01:32,000
+Nhưng tôi sẽ chỉ lấy văn bản có sẵn
+
+35
+00:01:32,000 --> 00:01:33,000
+và nhấp vào Commit.
+
+36
+00:01:33,000 --> 00:01:37,000
+Và bây giờ, tương tự như trước đây, bạn có thể tạo yêu cầu pull của mình
+
+37
+00:01:37,000 --> 00:01:41,000
+mà không cần rời khỏi tab tệp của trang điều hướng.
+
+38
+00:01:41,000 --> 00:01:43,000
+Hoặc bạn có thể đi tới yêu cầu pull.
+
+39
+00:01:43,000 --> 00:01:45,000
+Vì vậy, bạn có thể bắt đầu ở đây
+
+40
+00:01:45,000 --> 00:01:48,000
+hoặc bạn có thể tạo yêu cầu pull ở đây.
+
+41
+00:01:48,000 --> 00:01:50,000
+Và bạn sẽ thấy rằng các thay đổi
+
+42
+00:01:50,000 --> 00:01:53,000
+trong nhánh này, New UI_BC,
+
+43
+00:01:53,000 --> 00:01:56,000
+đang được hợp nhất vào nhánh master.
+
+44
+00:01:56,000 --> 00:01:59,000
+Và một lần nữa, nó chỉ được gọi là Master bởi vì
+
+45
+00:01:59,000 --> 00:02:02,000
+nó được gọi là Master khi tôi ban đầu tạo kho này.
+
+46
+00:02:02,000 --> 00:02:05,000
+Vì vậy, bây giờ bạn có thể đặt tiêu đề cho yêu cầu pull đó
+
+47
+00:02:05,000 --> 00:02:09,000
+và một mô tả, bạn có thể thêm những người xem được yêu cầu
+
+48
+00:02:09,000 --> 00:02:13,000
+và sau đó thêm những người dùng bổ sung mà bạn muốn
+
+49
+00:02:13,000 --> 00:02:15,000
+xem xét yêu cầu pull của bạn.
+
+50
+00:02:15,000 --> 00:02:16,000
+Hiện tại tôi sẽ không làm điều đó.
+
+51
+00:02:16,000 --> 00:02:20,000
+Thẻ và mục công việc, khá tự giải thích.
+
+52
+00:02:20,000 --> 00:02:22,000
+Đã đề cập đến điều đó trong bài học trước.
+
+53
+00:02:22,000 --> 00:02:24,000
+Vì vậy, tôi sẽ tiến hành nhấp vào Tạo,
+
+54
+00:02:25,000 --> 00:02:27,000
+và đây là nơi bạn sẽ tìm thấy nhiều hơn một chút
+
+55
+00:02:27,000 --> 00:02:30,000
+về giao diện hợp lý hóa cho bất kỳ xung đột hợp nhất nào
+
+56
+00:02:30,000 --> 00:02:34,000
+có thể xảy ra và bất kỳ bình luận nào đã được thêm vào.
+
+57
+00:02:34,000 --> 00:02:36,000
+Nếu bạn muốn chuyển sang tệp hoặc cập nhật,
+
+58
+00:02:36,000 --> 00:02:39,000
+bạn có thể xem các tệp cạnh nhau.
+
+59
+00:02:39,000 --> 00:02:42,000
+Tương tự như những gì chúng ta đã xem trong bài học ban đầu.
+
+60
+00:02:42,000 --> 00:02:46,000
+Ngoài bản cập nhật nhỏ này, tôi sẽ để lại một liên kết
+
+61
+00:02:46,000 --> 00:02:49,000
+đến một số tài nguyên bổ sung mà bạn có thể
+
+62
+00:02:49,000 --> 00:02:53,000
+tham khảo nếu bạn gặp khó khăn khi tạo yêu cầu pull.
+
+63
+00:02:53,000 --> 00:02:55,000
+Nhưng, nếu bạn hiểu các khái niệm,
+
+64
+00:02:55,000 --> 00:02:58,000
+thì việc nhấp nút của tất cả những điều này
+
+65
+00:02:58,000 --> 00:03:00,000
+thực sự khá tự giải thích.
+
+66
+00:03:00,000 --> 00:03:01,000
+Và đó thực sự là toàn bộ ý tưởng.

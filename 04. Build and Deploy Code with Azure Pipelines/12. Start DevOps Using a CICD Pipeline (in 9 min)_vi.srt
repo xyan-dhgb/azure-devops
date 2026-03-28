@@ -1,0 +1,739 @@
+1
+00:00:02,000 --> 00:00:07,000
+: Nếu bạn có gói đăng ký Azure và tài khoản DevOps,
+
+2
+00:00:07,000 --> 00:00:10,000
+bạn có thể tạo một quy trình tích hợp liên tục,
+
+3
+00:00:10,000 --> 00:00:14,000
+triển khai liên tục trong khoảng năm phút.
+
+4
+00:00:14,000 --> 00:00:18,000
+Tất cả những gì bạn cần làm là bắt đầu từ tài khoản Azure của bạn
+
+5
+00:00:18,000 --> 00:00:20,000
+và truy cập trang chủ của Azure.
+
+6
+00:00:20,000 --> 00:00:23,000
+Vì vậy, chỉ cần truy cập portal.azure.com, đăng nhập,
+
+7
+00:00:23,000 --> 00:00:25,000
+và sau đó bạn sẽ tạo một tài nguyên mới.
+
+8
+00:00:25,000 --> 00:00:27,000
+Khi bạn tạo tài nguyên mới đó,
+
+9
+00:00:27,000 --> 00:00:30,000
+trong danh sách các tài nguyên bạn có thể tạo,
+
+10
+00:00:30,000 --> 00:00:32,000
+chọn DevOps từ danh sách ở đây,
+
+11
+00:00:32,000 --> 00:00:36,000
+và sau đó bạn có thể tạo một dự án DevOps và bắt đầu.
+
+12
+00:00:36,000 --> 00:00:38,000
+Và sau đó, nếu bạn muốn, bạn có thể sử dụng điều này
+
+13
+00:00:38,000 --> 00:00:42,000
+làm môi trường học tập hoặc bạn có thể sử dụng điều này làm mẫu
+
+14
+00:00:42,000 --> 00:00:44,000
+và sau đó chỉ cần thay thế nội dung
+
+15
+00:00:44,000 --> 00:00:49,000
+của dự án DevOps này bằng mã của riêng bạn.
+
+16
+00:00:49,000 --> 00:00:51,000
+Vì vậy, trong trường hợp này, chúng ta sẽ tạo
+
+17
+00:00:51,000 --> 00:00:54,000
+một ứng dụng MVC rất đơn giản,
+
+18
+00:00:54,000 --> 00:00:57,000
+là viết tắt của model-view-controller (mô hình-giao diện-bộ điều khiển),
+
+19
+00:00:57,000 --> 00:01:00,000
+sử dụng .NET làm framework của chúng ta.
+
+20
+00:01:00,000 --> 00:01:02,000
+Vì vậy, để tạo ứng dụng giữ chỗ đó,
+
+21
+00:01:02,000 --> 00:01:06,000
+tôi sẽ bắt đầu với .NET và sau đó nhấp vào tiếp theo.
+
+22
+00:01:06,000 --> 00:01:07,000
+Và sau đó từ framework ứng dụng,
+
+23
+00:01:07,000 --> 00:01:11,000
+tôi sẽ chọn cái ở giữa ở đây, ASP.NET Core,
+
+24
+00:01:11,000 --> 00:01:14,000
+và sau đó tôi sẽ thêm cơ sở dữ liệu SQL.
+
+25
+00:01:14,000 --> 00:01:17,000
+Vì vậy, nếu bạn không chắc chắn hoàn toàn về các ý nghĩa
+
+26
+00:01:17,000 --> 00:01:20,000
+của tất cả các lựa chọn này cho đến nay, thì không sao cả.
+
+27
+00:01:20,000 --> 00:01:22,000
+Thảo luận đầy đủ nằm ngoài phạm vi của bài học này.
+
+28
+00:01:22,000 --> 00:01:25,000
+Chúng ta chỉ muốn nhanh chóng thiết lập và chạy.
+
+29
+00:01:25,000 --> 00:01:27,000
+Vì vậy, tôi sẽ nhấp vào tiếp theo.
+
+30
+00:01:27,000 --> 00:01:30,000
+Và sau đó cho dịch vụ Azure để triển khai ứng dụng,
+
+31
+00:01:30,000 --> 00:01:31,000
+một ứng dụng web Windows.
+
+32
+00:01:31,000 --> 00:01:33,000
+Tôi có thể triển khai lên máy ảo,
+
+33
+00:01:33,000 --> 00:01:35,000
+nhưng tôi muốn chọn cái này.
+
+34
+00:01:35,000 --> 00:01:37,000
+Đây là cái đơn giản và trực tiếp nhất.
+
+35
+00:01:37,000 --> 00:01:39,000
+Với máy ảo, tôi sẽ phải cấu hình
+
+36
+00:01:39,000 --> 00:01:42,000
+hệ điều hành của máy ảo và thực hiện nhiều
+
+37
+00:01:42,000 --> 00:01:47,000
+bước không cần thiết chỉ để lưu trữ một ứng dụng web.
+
+38
+00:01:47,000 --> 00:01:50,000
+Vì vậy, tôi sẽ nhấp vào tiếp theo, và sau đó chỉ là vấn đề
+
+39
+00:01:50,000 --> 00:01:53,000
+điền thêm một số thông tin,
+
+40
+00:01:53,000 --> 00:01:55,000
+như tên dự án và vị trí.
+
+41
+00:01:55,000 --> 00:01:58,000
+Vì vậy, tôi khuyên bạn nên sử dụng một vị trí
+
+42
+00:01:58,000 --> 00:02:01,000
+gần với cài đặt địa lý của bạn hơn.
+
+43
+00:02:01,000 --> 00:02:03,000
+Khi bạn nhấp vào cài đặt bổ sung,
+
+44
+00:02:03,000 --> 00:02:06,000
+bạn sẽ làm tương tự cho cơ sở dữ liệu của mình.
+
+45
+00:02:06,000 --> 00:02:09,000
+Vì vậy, tôi sẽ dành một chút thời gian để đặt tên cho dự án
+
+46
+00:02:09,000 --> 00:02:13,000
+và quyết định vị trí cho các tài nguyên của mình.
+
+47
+00:02:13,000 --> 00:02:14,000
+Vì vậy, tôi sẽ chuyển sang đây,
+
+48
+00:02:14,000 --> 00:02:17,000
+và tôi không muốn tạo một tổ chức mới.
+
+49
+00:02:17,000 --> 00:02:20,000
+Như tôi đã đề cập, bạn có thể truy cập dev.azure.com
+
+50
+00:02:20,000 --> 00:02:24,000
+để tạo tài khoản Azure DevOps miễn phí của bạn.
+
+51
+00:02:24,000 --> 00:02:25,000
+Tôi đã có một tài khoản ở đây rồi.
+
+52
+00:02:25,000 --> 00:02:28,000
+Vì vậy, bây giờ tôi đã điền tên nhóm tài nguyên
+
+53
+00:02:28,000 --> 00:02:30,000
+và tên máy chủ và tên cơ sở dữ liệu.
+
+54
+00:02:30,000 --> 00:02:34,000
+Và lưu ý rằng đây là những tên mà Microsoft đang lấy
+
+55
+00:02:34,000 --> 00:02:35,000
+từ tên dự án
+
+56
+00:02:35,000 --> 00:02:39,000
+và chỉ thêm RG hoặc DB.
+
+57
+00:02:39,000 --> 00:02:43,000
+Và tôi không muốn tạo một tổ chức DevOps mới
+
+58
+00:02:43,000 --> 00:02:48,000
+trong trường hợp này vì bạn có thể truy cập dev.azure.com,
+
+59
+00:02:48,000 --> 00:02:51,000
+như tôi đã làm, và tạo một tổ chức.
+
+60
+00:02:51,000 --> 00:02:53,000
+Bạn có thể chọn tạo một tổ chức mới nếu bạn muốn.
+
+61
+00:02:53,000 --> 00:02:57,000
+Nhưng ở đây, tôi sẽ chỉ tạo một dự án DevOps mới
+
+62
+00:02:57,000 --> 00:03:00,000
+với một pipeline xây dựng và phát hành mới.
+
+63
+00:03:00,000 --> 00:03:03,000
+Vì vậy, sau khi tôi địa phương hóa điều này cụ thể hơn một chút
+
+64
+00:03:03,000 --> 00:03:06,000
+cho vị trí của tôi, tôi đã sẵn sàng nhấp vào OK ở đây.
+
+65
+00:03:06,000 --> 00:03:09,000
+Và tôi sẽ làm điều tương tự ở vị trí này.
+
+66
+00:03:09,000 --> 00:03:13,000
+Bây giờ, sau khi nhấp vào xong, việc triển khai sẽ tiếp tục.
+
+67
+00:03:13,000 --> 00:03:16,000
+Bạn sẽ nhận được trang này sau một hoặc hai phút,
+
+68
+00:03:16,000 --> 00:03:17,000
+và sau đó bạn sẽ có thể truy cập
+
+69
+00:03:17,000 --> 00:03:20,000
+tài nguyên mà bạn đã tạo.
+
+70
+00:03:20,000 --> 00:03:22,000
+Bây giờ, sau khi bạn đã khởi chạy dự án DevOps của mình,
+
+71
+00:03:22,000 --> 00:03:27,000
+bạn sẽ có thể thấy pipeline CI/CD ở đây, mã,
+
+72
+00:03:27,000 --> 00:03:32,000
+và pipeline, pipeline xây dựng ở phía bên trái,
+
+73
+00:03:32,000 --> 00:03:35,000
+và ở phía bên phải, nó có thể không xuất hiện ngay lập tức
+
+74
+00:03:35,000 --> 00:03:39,000
+vì nó vẫn đang trong quá trình khởi chạy,
+
+75
+00:03:39,000 --> 00:03:41,000
+nhưng bạn có thể truy cập điểm cuối ứng dụng
+
+76
+00:03:41,000 --> 00:03:43,000
+bằng cách cắt và dán nó vào trình duyệt
+
+77
+00:03:43,000 --> 00:03:46,000
+hoặc sao chép, dán nó vào trình duyệt hoặc nhấp chuột phải
+
+78
+00:03:46,000 --> 00:03:50,000
+và mở nó trong một tab mới hoặc chỉ cần nhấp vào đó.
+
+79
+00:03:50,000 --> 00:03:52,000
+Và đây là trang web bạn nên thấy.
+
+80
+00:03:52,000 --> 00:03:54,000
+Một lần nữa, nếu bạn không thấy điều đó ngay lập tức,
+
+81
+00:03:54,000 --> 00:03:55,000
+chỉ cần cho nó một chút thời gian.
+
+82
+00:03:55,000 --> 00:03:57,000
+Hãy nhớ rằng Microsoft Azure Cloud
+
+83
+00:03:57,000 --> 00:04:02,000
+đang triển khai các tài nguyên mà bạn vừa khởi chạy.
+
+84
+00:04:02,000 --> 00:04:04,000
+Bây giờ, hãy ghi lại nội dung của trang này
+
+85
+00:04:04,000 --> 00:04:06,000
+vì chúng ta sẽ thực hiện một thay đổi mã rất đơn giản,
+
+86
+00:04:06,000 --> 00:04:09,000
+và chúng ta sẽ thay đổi một số nội dung
+
+87
+00:04:09,000 --> 00:04:11,000
+xuất hiện trong các tiêu đề này.
+
+88
+00:04:11,000 --> 00:04:15,000
+Vì vậy, hãy điều hướng trở lại dự án DevOps mẫu của bạn,
+
+89
+00:04:15,000 --> 00:04:18,000
+và các liên kết này ở đầu trang sẽ đưa bạn
+
+90
+00:04:18,000 --> 00:04:22,000
+thẳng vào các pipeline xây dựng hoặc kho lưu trữ
+
+91
+00:04:22,000 --> 00:04:26,000
+được lưu trữ trong tài khoản Azure DevOps của bạn.
+
+92
+00:04:26,000 --> 00:04:29,000
+Vì vậy, trong trường hợp này, đây là dự án
+
+93
+00:04:29,000 --> 00:04:32,000
+vừa được khởi chạy, sample like a boss,
+
+94
+00:04:32,000 --> 00:04:33,000
+và vì tôi đã nhấp vào pipelines,
+
+95
+00:04:33,000 --> 00:04:36,000
+nó đưa tôi đến pipeline xây dựng.
+
+96
+00:04:36,000 --> 00:04:39,000
+Và như tôi đã đề cập trước đó, bạn có thể sử dụng mẫu này
+
+97
+00:04:39,000 --> 00:04:41,000
+chỉ như một cách để làm quen
+
+98
+00:04:41,000 --> 00:04:45,000
+với những gì đang diễn ra hoặc những loại công việc hoặc tác vụ
+
+99
+00:04:45,000 --> 00:04:49,000
+đi vào việc tạo một pipeline xây dựng.
+
+100
+00:04:49,000 --> 00:04:51,000
+Vì vậy, bạn có thể xem xét lại điều này
+
+101
+00:04:51,000 --> 00:04:54,000
+cho các lượt triển khai mã của riêng bạn.
+
+102
+00:04:54,000 --> 00:04:57,000
+Vì vậy, khi bạn xem các tác vụ, bạn cũng có thể làm điều này.
+
+103
+00:04:57,000 --> 00:04:59,000
+Nếu tôi nhấp vào triggers (bộ kích hoạt), nó hiện đang xem
+
+104
+00:04:59,000 --> 00:05:02,000
+bộ kích hoạt tích hợp liên tục (continuous integration trigger)
+
+105
+00:05:02,000 --> 00:05:04,000
+cho pipeline xây dựng.
+
+106
+00:05:04,000 --> 00:05:07,000
+Lưu ý rằng điều này không dành riêng cho một tác vụ cụ thể,
+
+107
+00:05:07,000 --> 00:05:10,000
+và điều này được chọn theo mặc định.
+
+108
+00:05:10,000 --> 00:05:13,000
+Đây là ô kiểm tích hợp liên tục (continuous integration check box)
+
+109
+00:05:13,000 --> 00:05:15,000
+sẽ khởi chạy một bản dựng (build job)
+
+110
+00:05:15,000 --> 00:05:19,000
+bất kỳ lúc nào có thay đổi đối với nhánh master.
+
+111
+00:05:19,000 --> 00:05:21,000
+Và đây là các bộ lọc nhánh (branch filters),
+
+112
+00:05:21,000 --> 00:05:23,000
+mà, tất nhiên, bạn có thể chỉnh sửa nếu cần.
+
+113
+00:05:23,000 --> 00:05:25,000
+Vì vậy, bạn có thể bao gồm hoặc loại trừ,
+
+114
+00:05:25,000 --> 00:05:28,000
+nhưng đây là một cấu hình rất phổ biến.
+
+115
+00:05:28,000 --> 00:05:29,000
+Bất kỳ lúc nào có thay đổi đối với master,
+
+116
+00:05:29,000 --> 00:05:32,000
+nó sẽ khởi chạy pipeline xây dựng này,
+
+117
+00:05:32,000 --> 00:05:37,000
+mà tất nhiên, sẽ chạy từng tác vụ này.
+
+118
+00:05:37,000 --> 00:05:40,000
+Vì vậy, pipeline xây dựng sẽ xây dựng mã của chúng ta,
+
+119
+00:05:40,000 --> 00:05:42,000
+tạo ra một tạo phẩm (artifact).
+
+120
+00:05:42,000 --> 00:05:46,000
+Pipeline phát hành (release pipeline) sẽ triển khai mã của chúng ta.
+
+121
+00:05:46,000 --> 00:05:48,000
+Vì vậy, tôi sẽ nhấp vào release ngay bây giờ.
+
+122
+00:05:48,000 --> 00:05:50,000
+Vì vậy, đây là thứ khác đã được tạo
+
+123
+00:05:50,000 --> 00:05:54,000
+khi chúng ta thiết lập dự án DevOps đó trong Azure.
+
+124
+00:05:54,000 --> 00:05:55,000
+Và một lần nữa, tôi sẽ chỉ chọn
+
+125
+00:05:55,000 --> 00:05:58,000
+hoặc đảm bảo rằng pipeline được chọn,
+
+126
+00:05:58,000 --> 00:06:02,000
+pipeline CD (Continuous Delivery) được chọn, và nhấp vào edit.
+
+127
+00:06:02,000 --> 00:06:04,000
+Và sau đó từ edit, tôi sẽ xem,
+
+128
+00:06:04,000 --> 00:06:08,000
+drop là tạo phẩm sẽ được triển khai.
+
+129
+00:06:08,000 --> 00:06:11,000
+Đây là một bản dựng gồm năm tác vụ
+
+130
+00:06:11,000 --> 00:06:13,000
+tôi có thể điều tra nếu cần ở đây.
+
+131
+00:06:13,000 --> 00:06:15,000
+Nhưng một lưu ý đặc biệt ở đây
+
+132
+00:06:15,000 --> 00:06:18,000
+là tôi sẽ nhấp vào tia sét nhỏ đó,
+
+133
+00:06:18,000 --> 00:06:21,000
+và đây là bộ kích hoạt triển khai liên tục (continuous deployment trigger) của tôi.
+
+134
+00:06:21,000 --> 00:06:24,000
+Vì vậy, điều này được bật, nó được bật theo mặc định,
+
+135
+00:06:24,000 --> 00:06:27,000
+và bộ kích hoạt đang nói là nó sẽ tạo
+
+136
+00:06:27,000 --> 00:06:31,000
+một bản phát hành mỗi khi có bản dựng mới.
+
+137
+00:06:31,000 --> 00:06:33,000
+Vì vậy, hãy thực hiện điều đó.
+
+138
+00:06:33,000 --> 00:06:35,000
+Để làm điều đó, tôi sẽ đóng cái này
+
+139
+00:06:35,000 --> 00:06:38,000
+và chuyển sang repos để tôi có thể xem mã của mình.
+
+140
+00:06:38,000 --> 00:06:42,000
+Vì vậy, trong repos, tôi sẽ nhấp vào files,
+
+141
+00:06:42,000 --> 00:06:45,000
+và đó là repo lưu trữ mã
+
+142
+00:06:45,000 --> 00:06:48,000
+được sử dụng để tạo ứng dụng này.
+
+143
+00:06:48,000 --> 00:06:51,000
+Vì vậy, tôi sẽ mở rộng thư mục application.
+
+144
+00:06:51,000 --> 00:06:56,000
+Bây giờ tôi sẽ mở rộng thư mục ASP.NET Core, .NET Core,
+
+145
+00:06:57,000 --> 00:06:59,000
+và sau đó tôi sẽ tìm từ đây
+
+146
+00:06:59,000 --> 00:07:04,000
+trong thư mục pages chỉ là tệp index, CSHTML.
+
+147
+00:07:06,000 --> 00:07:08,000
+Vì vậy, sau khi tôi điều hướng đến đó,
+
+148
+00:07:08,000 --> 00:07:10,000
+tôi có thể chỉnh sửa điều này trong trình duyệt web.
+
+149
+00:07:10,000 --> 00:07:14,000
+Tất nhiên, chúng ta có thể clone nó vào IDE nếu cần,
+
+150
+00:07:14,000 --> 00:07:17,000
+nhưng bây giờ, tôi sẽ nhấp vào edit
+
+151
+00:07:17,000 --> 00:07:20,000
+và chỉ thực hiện một hoặc hai chỉnh sửa rất đơn giản cho mã này.
+
+152
+00:07:20,000 --> 00:07:23,000
+Bắt đầu ngay thôi. Continuous delivery (Phân phối liên tục).
+
+153
+00:07:23,000 --> 00:07:27,000
+Đây là phần mà tôi đã nói với bạn rằng chúng ta sẽ thực hiện thay đổi.
+
+154
+00:07:30,000 --> 00:07:31,000
+Và bây giờ, tôi sẽ chỉ gõ một cái gì đó
+
+155
+00:07:31,000 --> 00:07:34,000
+như continuous delivery trong môi trường mẫu.
+
+156
+00:07:34,000 --> 00:07:36,000
+Vì vậy, tôi sẽ thực hiện chỉnh sửa đó cho mã.
+
+157
+00:07:36,000 --> 00:07:38,000
+Tôi sẽ cam kết các thay đổi của mình,
+
+158
+00:07:38,000 --> 00:07:40,000
+và nếu muốn, tôi có thể thêm một bình luận,
+
+159
+00:07:40,000 --> 00:07:42,000
+nhưng nó sẽ được cam kết vào nhánh.
+
+160
+00:07:42,000 --> 00:07:44,000
+Tôi sẽ nhấp vào commit,
+
+161
+00:07:44,000 --> 00:07:46,000
+và đây sẽ là bộ kích hoạt
+
+162
+00:07:46,000 --> 00:07:51,000
+sẽ tạo một bản dựng mới và sau đó là một bản phát hành mới.
+
+163
+00:07:51,000 --> 00:07:54,000
+Tôi có thể xác minh rằng điều này đang xảy ra ngay bây giờ
+
+164
+00:07:54,000 --> 00:07:57,000
+mà không cần thêm bất kỳ sự can thiệp nào từ tôi
+
+165
+00:07:57,000 --> 00:07:59,000
+bằng cách truy cập pipelines builds.
+
+166
+00:07:59,000 --> 00:08:03,000
+Và bây giờ, đây là commit index đã cập nhật
+
+167
+00:08:03,000 --> 00:08:05,000
+vừa khởi chạy bản dựng này.
+
+168
+00:08:05,000 --> 00:08:09,000
+Vì vậy, bạn có thể thấy rằng bản dựng đang tiến triển ngay bây giờ.
+
+169
+00:08:09,000 --> 00:08:13,000
+Khi hoàn thành, nó sẽ kích hoạt một bản phát hành mới.
+
+170
+00:08:13,000 --> 00:08:14,000
+Được rồi, đây là kết quả.
+
+171
+00:08:14,000 --> 00:08:18,000
+Sau khi bản dựng được khởi chạy, bản phát hành sẽ phát hành
+
+172
+00:08:18,000 --> 00:08:22,000
+một phiên bản mới của ứng dụng vào môi trường của bạn.
+
+173
+00:08:22,000 --> 00:08:25,000
+Và khi hoàn thành, bạn sẽ có một trang chủ mới,
+
+174
+00:08:25,000 --> 00:08:27,000
+một ứng dụng web mới trông như thế này.
+
+175
+00:08:27,000 --> 00:08:29,000
+Và đây là tiêu đề mới
+
+176
+00:08:29,000 --> 00:08:32,000
+mà chúng ta vừa thêm vào mã của mình.
+
+177
+00:08:32,000 --> 00:08:36,000
+Vì vậy, như bạn vừa thấy, chỉ trong khoảng năm phút,
+
+178
+00:08:36,000 --> 00:08:41,000
+bạn có thể tạo và triển khai một ứng dụng .NET mẫu
+
+179
+00:08:42,000 --> 00:08:45,000
+bằng cách sử dụng Azure DevOps, miễn là bạn có tài khoản,
+
+180
+00:08:45,000 --> 00:08:48,000
+và bạn có thể triển khai tất cả cơ sở hạ tầng
+
+181
+00:08:48,000 --> 00:08:50,000
+cần thiết để hỗ trợ ứng dụng đó,
+
+182
+00:08:50,000 --> 00:08:53,000
+miễn là bạn có tài khoản Microsoft Azure.
+
+183
+00:08:53,000 --> 00:08:57,000
+Và tất nhiên, bạn có thể sử dụng quy trình tương tự này
+
+184
+00:08:57,000 --> 00:08:59,000
+để kỹ thuật đảo ngược và tạo một cái gì đó
+
+185
+00:08:59,000 --> 00:09:04,000
+phù hợp với các kịch bản triển khai ứng dụng của riêng bạn.

@@ -1,0 +1,656 @@
+1
+00:00:02,000 --> 00:00:05,000
+-: So now that we've spent some time defining terms
+
+2
+00:00:05,000 --> 00:00:06,000
+and setting up our dev environment,
+
+3
+00:00:06,000 --> 00:00:10,000
+let's spin this lesson creating a repo.
+
+4
+00:00:10,000 --> 00:00:12,000
+So for this example here, I'm gonna start
+
+5
+00:00:12,000 --> 00:00:15,000
+by going to GitHub and logging on to my demo account here.
+
+6
+00:00:15,000 --> 00:00:18,000
+So as you create your GitHub account
+
+7
+00:00:18,000 --> 00:00:21,000
+you will set up this first repository, Hello World.
+
+8
+00:00:21,000 --> 00:00:23,000
+And then the next thing we're gonna do to continue
+
+9
+00:00:23,000 --> 00:00:26,000
+our lab environment here is we're gonna grab a game.
+
+10
+00:00:26,000 --> 00:00:30,000
+And the game is publicly available and it's called Flatris
+
+11
+00:00:30,000 --> 00:00:33,000
+and it's related to Teris, which you may have played
+
+12
+00:00:33,000 --> 00:00:36,000
+on a Game Boy if you're of a certain age.
+
+13
+00:00:36,000 --> 00:00:39,000
+So that is if you, for those of you not familiar, Game Boy's
+
+14
+00:00:39,000 --> 00:00:42,000
+a little handheld video game device
+
+15
+00:00:42,000 --> 00:00:44,000
+that Nintendo made and was popular
+
+16
+00:00:44,000 --> 00:00:46,000
+in the late nineties and early two thousands.
+
+17
+00:00:46,000 --> 00:00:51,000
+So Flatris is a version of that, a close cousin of that
+
+18
+00:00:51,000 --> 00:00:55,000
+and it's something that is coded in the JavaScript language.
+
+19
+00:00:55,000 --> 00:00:58,000
+So what we can do now to create a copy
+
+20
+00:00:58,000 --> 00:01:02,000
+of Fork of this Flatris repository is
+
+21
+00:01:02,000 --> 00:01:07,000
+that you can just do a search for Flatris so F-L-A-T-R-I-S
+
+22
+00:01:07,000 --> 00:01:11,000
+in the search area here, and you wanna search all of GitHub.
+
+23
+00:01:11,000 --> 00:01:14,000
+So when you do the search, you'll see 24 repo results
+
+24
+00:01:14,000 --> 00:01:18,000
+at the time of the this course, and this is the one we want.
+
+25
+00:01:18,000 --> 00:01:21,000
+So in JavaScript skidding is the username
+
+26
+00:01:21,000 --> 00:01:24,000
+and then flatter is the repo.
+
+27
+00:01:24,000 --> 00:01:25,000
+Just a quick little insert here.
+
+28
+00:01:25,000 --> 00:01:29,000
+The lesson is going to ask you to find this repository
+
+29
+00:01:29,000 --> 00:01:31,000
+but instead it will go a little bit smoother
+
+30
+00:01:31,000 --> 00:01:33,000
+as we start to look into pipelines.
+
+31
+00:01:33,000 --> 00:01:38,000
+If you use this repository instead, this Flatris dash L-A-B
+
+32
+00:01:38,000 --> 00:01:42,000
+I'm going to leave the hyperlink for that in the description
+
+33
+00:01:42,000 --> 00:01:44,000
+of this lesson so that you can find it very easily
+
+34
+00:01:44,000 --> 00:01:45,000
+and create your fork that way.
+
+35
+00:01:45,000 --> 00:01:48,000
+And remember that you can use any repo you want.
+
+36
+00:01:48,000 --> 00:01:52,000
+You don't have to use this repo
+
+37
+00:01:52,000 --> 00:01:53,000
+in order to continue forward.
+
+38
+00:01:53,000 --> 00:01:55,000
+In fact, in real life,
+
+39
+00:01:55,000 --> 00:01:57,000
+you end up doing different repos anyway.
+
+40
+00:01:57,000 --> 00:02:00,000
+In this course we're going to deploy
+
+41
+00:02:00,000 --> 00:02:03,000
+other repos besides the Flatris game anyway.
+
+42
+00:02:03,000 --> 00:02:04,000
+Okay, let's carry on.
+
+43
+00:02:04,000 --> 00:02:06,000
+And then what you're gonna look for is
+
+44
+00:02:06,000 --> 00:02:08,000
+the fork option up here.
+
+45
+00:02:08,000 --> 00:02:11,000
+So this lets us fork our own copy.
+
+46
+00:02:11,000 --> 00:02:14,000
+So it takes a copy of everything that exists
+
+47
+00:02:14,000 --> 00:02:18,000
+in this repo and it puts it into our GitHub account.
+
+48
+00:02:18,000 --> 00:02:19,000
+So we're gonna click that
+
+49
+00:02:19,000 --> 00:02:23,000
+and fork a copy of this repo to our account.
+
+50
+00:02:23,000 --> 00:02:26,000
+Once that operation is done, you'll be able to go back
+
+51
+00:02:26,000 --> 00:02:29,000
+to your account and there's a couple ways to navigate
+
+52
+00:02:29,000 --> 00:02:32,000
+to your account, and then you can look at your repositories
+
+53
+00:02:32,000 --> 00:02:35,000
+and you should be able to see that repository there.
+
+54
+00:02:35,000 --> 00:02:36,000
+So it just takes a couple
+
+55
+00:02:36,000 --> 00:02:39,000
+of clicks in order to fork the code
+
+56
+00:02:39,000 --> 00:02:43,000
+that we'll be working with in this demo environment.
+
+57
+00:02:43,000 --> 00:02:44,000
+So once you're done with
+
+58
+00:02:44,000 --> 00:02:46,000
+that go ahead and give the repo a click
+
+59
+00:02:46,000 --> 00:02:48,000
+and then you can see the directory structure
+
+60
+00:02:48,000 --> 00:02:51,000
+and the files that exist in this repo.
+
+61
+00:02:51,000 --> 00:02:53,000
+And then now we're gonna look
+
+62
+00:02:53,000 --> 00:02:56,000
+for this one right here, clone or download.
+
+63
+00:02:56,000 --> 00:02:57,000
+So this introduces a couple
+
+64
+00:02:57,000 --> 00:03:00,000
+of terms that are very important to understand
+
+65
+00:03:00,000 --> 00:03:04,000
+and I've got a handout attached to this lesson that goes
+
+66
+00:03:04,000 --> 00:03:08,000
+into more detail about what a fork is versus a clone
+
+67
+00:03:08,000 --> 00:03:13,000
+and also defines other DevOps terms such as a pull request.
+
+68
+00:03:13,000 --> 00:03:15,000
+So for now, we want to do this, we want
+
+69
+00:03:15,000 --> 00:03:19,000
+to clone and this is going to create a clone
+
+70
+00:03:19,000 --> 00:03:22,000
+of this entire repository
+
+71
+00:03:22,000 --> 00:03:26,000
+and we're gonna clone it into our Azure DevOps environment.
+
+72
+00:03:26,000 --> 00:03:28,000
+So our Azure DevOps repo.
+
+73
+00:03:28,000 --> 00:03:31,000
+So we want to copy this URL right here
+
+74
+00:03:31,000 --> 00:03:32,000
+and you can just copy it here.
+
+75
+00:03:32,000 --> 00:03:34,000
+We can download it if we want to and then upload it.
+
+76
+00:03:34,000 --> 00:03:37,000
+So there's a couple different ways to come about this
+
+77
+00:03:37,000 --> 00:03:41,000
+but the easiest way perhaps is to just copy the URL.
+
+78
+00:03:41,000 --> 00:03:43,000
+And then now we're gonna go
+
+79
+00:03:43,000 --> 00:03:45,000
+into our Azure DevOps environment.
+
+80
+00:03:45,000 --> 00:03:47,000
+Now, once you're in your DevOps environment
+
+81
+00:03:47,000 --> 00:03:50,000
+in Azure go ahead and click on repos.
+
+82
+00:03:50,000 --> 00:03:51,000
+And this gets us over
+
+83
+00:03:51,000 --> 00:03:55,000
+to the repos that we have with this project.
+
+84
+00:03:55,000 --> 00:03:56,000
+Now, the very first time you open
+
+85
+00:03:56,000 --> 00:04:00,000
+up repos that is in an empty project
+
+86
+00:04:00,000 --> 00:04:02,000
+you're gonna get some options about how to get started.
+
+87
+00:04:02,000 --> 00:04:05,000
+And so the very easiest way to get started is just
+
+88
+00:04:05,000 --> 00:04:06,000
+to create a read me file.
+
+89
+00:04:06,000 --> 00:04:08,000
+And this creates essentially
+
+90
+00:04:09,000 --> 00:04:12,000
+an empty folder where you have a single file
+
+91
+00:04:12,000 --> 00:04:15,000
+and that single file is the entire repository.
+
+92
+00:04:15,000 --> 00:04:19,000
+So you can see that as I created this demo environment
+
+93
+00:04:19,000 --> 00:04:22,000
+I've already created one here, most
+
+94
+00:04:22,000 --> 00:04:25,000
+of the time you're going to choose this, and then
+
+95
+00:04:25,000 --> 00:04:28,000
+you're gonna create a new repository or import a repository.
+
+96
+00:04:28,000 --> 00:04:30,000
+So if you click on new
+
+97
+00:04:30,000 --> 00:04:33,000
+you can get started and duplicate what I've just done here
+
+98
+00:04:33,000 --> 00:04:36,000
+by giving the repository a name.
+
+99
+00:04:36,000 --> 00:04:37,000
+You'll notice here in the dropdown
+
+100
+00:04:37,000 --> 00:04:40,000
+you've got two choices here, get and TFBC.
+
+101
+00:04:40,000 --> 00:04:43,000
+So remember from previous lessons
+
+102
+00:04:43,000 --> 00:04:46,000
+that we want to almost always use a get repository
+
+103
+00:04:46,000 --> 00:04:48,000
+although there's certainly no right or wrong way
+
+104
+00:04:48,000 --> 00:04:52,000
+it's just this is going to be in most cases, most common.
+
+105
+00:04:52,000 --> 00:04:54,000
+And then if you want to add a read me
+
+106
+00:04:54,000 --> 00:04:57,000
+to describe your repository, you can, and then
+
+107
+00:04:57,000 --> 00:05:01,000
+that you can get going with essentially a blank repository.
+
+108
+00:05:01,000 --> 00:05:04,000
+This Git ignore here, you can click on the drop down here
+
+109
+00:05:04,000 --> 00:05:07,000
+and you have lots of Git ignore file templates
+
+110
+00:05:07,000 --> 00:05:09,000
+to choose from here.
+
+111
+00:05:09,000 --> 00:05:14,000
+But this also begs the question what is this file all about?
+
+112
+00:05:14,000 --> 00:05:16,000
+So I'll take a moment and define that Git ignore file.
+
+113
+00:05:16,000 --> 00:05:18,000
+And this is something that specifies
+
+114
+00:05:18,000 --> 00:05:23,000
+an intentionally untracked file that Git should ignore.
+
+115
+00:05:23,000 --> 00:05:26,000
+So if you want get to not track the changes
+
+116
+00:05:26,000 --> 00:05:28,000
+in a certain file and not push
+
+117
+00:05:28,000 --> 00:05:31,000
+and pull those changes back and forth
+
+118
+00:05:31,000 --> 00:05:34,000
+between your local computer and your cloud repository
+
+119
+00:05:34,000 --> 00:05:38,000
+then you can specify these types of files
+
+120
+00:05:38,000 --> 00:05:42,000
+or these types of patterns that Git should not track.
+
+121
+00:05:42,000 --> 00:05:46,000
+So for example, if you've got a DS store file
+
+122
+00:05:46,000 --> 00:05:48,000
+if you've got several of these files
+
+123
+00:05:48,000 --> 00:05:51,000
+in all of your directories, then you can add dot ds store
+
+124
+00:05:51,000 --> 00:05:54,000
+as a line in that Git ignore file.
+
+125
+00:05:54,000 --> 00:05:58,000
+So with all of that said when I create a new repository here
+
+126
+00:05:58,000 --> 00:05:59,000
+that's all you have to do to get going.
+
+127
+00:05:59,000 --> 00:06:01,000
+And I'm gonna cancel out
+
+128
+00:06:01,000 --> 00:06:03,000
+of this because we have a repository
+
+129
+00:06:03,000 --> 00:06:08,000
+that we want to essentially import into Azure DevOps.
+
+130
+00:06:08,000 --> 00:06:11,000
+So I'm gonna click here, import the repository.
+
+131
+00:06:11,000 --> 00:06:14,000
+The source type is Git, again Git or TFBC.
+
+132
+00:06:16,000 --> 00:06:18,000
+Clone URL, now it's asking us for the clone URL.
+
+133
+00:06:18,000 --> 00:06:23,000
+This is where you would use the copied URL
+
+134
+00:06:23,000 --> 00:06:26,000
+that you will have grabbed from that GitHub repository.
+
+135
+00:06:26,000 --> 00:06:29,000
+So again, first you fork the repository
+
+136
+00:06:29,000 --> 00:06:32,000
+for the Flatris game, and then once it's
+
+137
+00:06:32,000 --> 00:06:36,000
+in your GitHub account, now you are going to clone a copy
+
+138
+00:06:36,000 --> 00:06:39,000
+of that and you can just keep the name Flatris
+
+139
+00:06:39,000 --> 00:06:42,000
+or you can rename it if you want to, anything
+
+140
+00:06:42,000 --> 00:06:46,000
+that would help you remember what repo you're dealing with.
+
+141
+00:06:46,000 --> 00:06:47,000
+So I'll just go ahead and quickly rename
+
+142
+00:06:47,000 --> 00:06:50,000
+this one Flatris underscore Like A Boss
+
+143
+00:06:50,000 --> 00:06:51,000
+and then click on import.
+
+144
+00:06:51,000 --> 00:06:54,000
+When you're done, you'll see this screen
+
+145
+00:06:54,000 --> 00:06:55,000
+the import is successful.
+
+146
+00:06:55,000 --> 00:06:58,000
+You should be redirected to your repository page.
+
+147
+00:06:58,000 --> 00:07:02,000
+And now when you're done, you have a repo in Azure DevOps.
+
+148
+00:07:02,000 --> 00:07:04,000
+You can kind of check your homework
+
+149
+00:07:04,000 --> 00:07:06,000
+if you go back to your GitHub account
+
+150
+00:07:06,000 --> 00:07:09,000
+and you can just verify that the files
+
+151
+00:07:09,000 --> 00:07:11,000
+and directories that you see here are the files
+
+152
+00:07:11,000 --> 00:07:14,000
+and directories that you now have in Azure.
+
+153
+00:07:14,000 --> 00:07:15,000
+All right, so well done.
+
+154
+00:07:15,000 --> 00:07:20,000
+You have created a repository and you may now have two repos
+
+155
+00:07:20,000 --> 00:07:22,000
+in your project and you can navigate.
+
+156
+00:07:22,000 --> 00:07:26,000
+This is maybe a little confusing because if you click here
+
+157
+00:07:26,000 --> 00:07:28,000
+you just stay on the existing repo.
+
+158
+00:07:28,000 --> 00:07:32,000
+If you wanna switch back and forth, here's where you click
+
+159
+00:07:32,000 --> 00:07:35,000
+in your breadcrumbs here, you click that little dropdown
+
+160
+00:07:35,000 --> 00:07:38,000
+and you can navigate two different repos
+
+161
+00:07:38,000 --> 00:07:39,000
+within your project.
+
+162
+00:07:39,000 --> 00:07:42,000
+So that'll do for now, we have a repo
+
+163
+00:07:42,000 --> 00:07:46,000
+that we can use and work with and modify files
+
+164
+00:07:46,000 --> 00:07:49,000
+and create our build pipelines as we continue on.
+

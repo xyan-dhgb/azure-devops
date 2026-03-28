@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:03,000
+-: So the purpose of this lesson is to let you know
+
+2
+00:00:03,000 --> 00:00:08,000
+that I would like to take a DevOps approach to this course.
+
+3
+00:00:08,000 --> 00:00:11,000
+There are so many directions
+
+4
+00:00:11,000 --> 00:00:14,000
+that we could go to build on this foundation
+
+5
+00:00:14,000 --> 00:00:18,000
+and I wanna hear from you about that direction.
+
+6
+00:00:18,000 --> 00:00:21,000
+So, I've got a one question survey attached to this lesson.
+
+7
+00:00:21,000 --> 00:00:23,000
+If you don't wanna do it, that's fine, but again
+
+8
+00:00:23,000 --> 00:00:26,000
+it will take you 12 seconds or less.
+
+9
+00:00:26,000 --> 00:00:29,000
+You just click one button, one of the responses
+
+10
+00:00:29,000 --> 00:00:33,000
+and it would really help me in creating the next module
+
+11
+00:00:33,000 --> 00:00:37,000
+or the next course that would be most relevant for you.
+
+12
+00:00:37,000 --> 00:00:38,000
+So should we cover Docker?
+
+13
+00:00:38,000 --> 00:00:40,000
+Should we cover certification?
+
+14
+00:00:40,000 --> 00:00:42,000
+Should we expand even further on some
+
+15
+00:00:42,000 --> 00:00:44,000
+of the subjects that were touched on in this course?
+
+16
+00:00:44,000 --> 00:00:46,000
+Let me know.
+
+17
+00:00:46,000 --> 00:00:47,000
+Thanks a lot.
+

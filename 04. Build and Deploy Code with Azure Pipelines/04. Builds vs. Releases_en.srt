@@ -1,0 +1,336 @@
+1
+00:00:00,000 --> 00:00:02,000
+(whooshing)
+
+2
+00:00:02,000 --> 00:00:04,000
+-: We'll take a brief lesson here and make sure
+
+3
+00:00:04,000 --> 00:00:06,000
+we're on solid footing when it comes to the concepts
+
+4
+00:00:06,000 --> 00:00:10,000
+you'll be seeing when you build your Azure release
+
+5
+00:00:10,000 --> 00:00:12,000
+and build pipelines.
+
+6
+00:00:12,000 --> 00:00:14,000
+So we're talking here specifically about the different types
+
+7
+00:00:14,000 --> 00:00:17,000
+of builds and the agents that are involved
+
+8
+00:00:17,000 --> 00:00:20,000
+in the process of creating a pipeline.
+
+9
+00:00:20,000 --> 00:00:22,000
+So there are two kinds of pipelines
+
+10
+00:00:22,000 --> 00:00:26,000
+that you will soon be creating as we deploy an application.
+
+11
+00:00:26,000 --> 00:00:28,000
+The first is a build pipeline
+
+12
+00:00:28,000 --> 00:00:31,000
+which takes code from source control.
+
+13
+00:00:31,000 --> 00:00:32,000
+So in this case here, it's gonna grab it
+
+14
+00:00:32,000 --> 00:00:36,000
+from our Azure repo, but it doesn't have to live there.
+
+15
+00:00:36,000 --> 00:00:38,000
+Mentioned a couple times that Azure DevOps
+
+16
+00:00:38,000 --> 00:00:41,000
+can work with a lot of different tools
+
+17
+00:00:41,000 --> 00:00:43,000
+and code repositories.
+
+18
+00:00:43,000 --> 00:00:45,000
+So we take our code
+
+19
+00:00:45,000 --> 00:00:50,000
+and then we put that code through a series of steps
+
+20
+00:00:50,000 --> 00:00:53,000
+and that is the build pipeline we create.
+
+21
+00:00:53,000 --> 00:00:55,000
+It will be defined by the steps
+
+22
+00:00:55,000 --> 00:00:57,000
+that are in that build pipeline.
+
+23
+00:00:57,000 --> 00:01:01,000
+The net result of those series of steps that's done
+
+24
+00:01:01,000 --> 00:01:05,000
+to the code repository is that we end up with an artifact.
+
+25
+00:01:05,000 --> 00:01:08,000
+So we have mentioned previously the significance
+
+26
+00:01:08,000 --> 00:01:11,000
+of an artifact, but this is the thing that is created
+
+27
+00:01:11,000 --> 00:01:14,000
+by the compiling and packaging of the code.
+
+28
+00:01:14,000 --> 00:01:17,000
+The things that happen in the spilled steps
+
+29
+00:01:17,000 --> 00:01:19,000
+that result in the thing that we can deploy.
+
+30
+00:01:19,000 --> 00:01:24,000
+So when we go to deploy the thing we've created,
+
+31
+00:01:24,000 --> 00:01:27,000
+this artifact, we are now in the release pipeline.
+
+32
+00:01:27,000 --> 00:01:29,000
+So we take this artifact
+
+33
+00:01:29,000 --> 00:01:32,000
+and we do essentially the same thing.
+
+34
+00:01:32,000 --> 00:01:35,000
+We put it through a series of steps,
+
+35
+00:01:35,000 --> 00:01:37,000
+and then we release that artifact
+
+36
+00:01:37,000 --> 00:01:39,000
+into different environments
+
+37
+00:01:39,000 --> 00:01:41,000
+and those different environments can be
+
+38
+00:01:41,000 --> 00:01:44,000
+a test environment, it can be an acceptance environment,
+
+39
+00:01:44,000 --> 00:01:47,000
+and then finally, it can be a production environment.
+
+40
+00:01:47,000 --> 00:01:51,000
+And of course this is just one rather typical schematic
+
+41
+00:01:51,000 --> 00:01:53,000
+of deploying an artifact.
+
+42
+00:01:53,000 --> 00:01:56,000
+But keep in mind that it doesn't have to be this way
+
+43
+00:01:56,000 --> 00:02:00,000
+for it to fit into a DevOps framework or workflow.
+
+44
+00:02:00,000 --> 00:02:01,000
+You can just have one environment.
+
+45
+00:02:01,000 --> 00:02:03,000
+You can just publish your artifacts
+
+46
+00:02:03,000 --> 00:02:06,000
+to a production environment and be done with it.
+
+47
+00:02:06,000 --> 00:02:07,000
+Of course, that would be risky.
+
+48
+00:02:07,000 --> 00:02:09,000
+Bigger companies typically don't do this.
+
+49
+00:02:09,000 --> 00:02:12,000
+They might use different environments like this
+
+50
+00:02:12,000 --> 00:02:15,000
+but this is what we'll spend our time doing
+
+51
+00:02:15,000 --> 00:02:18,000
+in this section of the course.
+
+52
+00:02:18,000 --> 00:02:21,000
+So now that we know the end goal of our pipelines,
+
+53
+00:02:21,000 --> 00:02:23,000
+our build and our release pipelines,
+
+54
+00:02:23,000 --> 00:02:26,000
+let's talk a little bit more about the actual work
+
+55
+00:02:26,000 --> 00:02:28,000
+that's going to be done in the pipeline.
+
+56
+00:02:28,000 --> 00:02:30,000
+And from a conceptual level, as you construct
+
+57
+00:02:30,000 --> 00:02:34,000
+these pipelines, you are going to be constructing
+
+58
+00:02:34,000 --> 00:02:37,000
+or defining one or more phases
+
+59
+00:02:37,000 --> 00:02:40,000
+that each of these pipelines will utilize.
+
+60
+00:02:40,000 --> 00:02:43,000
+So a pipeline contains one or more phases
+
+61
+00:02:43,000 --> 00:02:47,000
+and the phases themselves contain one or more tasks.
+
+62
+00:02:47,000 --> 00:02:52,000
+So conceptually, this is the hierarchy of our pipelines.
+
+63
+00:02:52,000 --> 00:02:55,000
+Both our build and our release pipelines phases,
+
+64
+00:02:55,000 --> 00:02:59,000
+and then tasks, the actual heavy lifting of the tasks
+
+65
+00:02:59,000 --> 00:03:01,000
+is done by agents.
+
+66
+00:03:01,000 --> 00:03:03,000
+And so we just define the tasks.
+
+67
+00:03:03,000 --> 00:03:06,000
+We group the task sometimes into phases
+
+68
+00:03:06,000 --> 00:03:08,000
+or we just might have one phase
+
+69
+00:03:08,000 --> 00:03:11,000
+with one task or one phase with multiple tasks.
+
+70
+00:03:11,000 --> 00:03:15,000
+But the jobs that are done by these tasks
+
+71
+00:03:15,000 --> 00:03:18,000
+are carried out by agents.
+
+72
+00:03:18,000 --> 00:03:21,000
+So when the agents are doing their work
+
+73
+00:03:21,000 --> 00:03:23,000
+in terms of the hierarchy
+
+74
+00:03:23,000 --> 00:03:27,000
+they can be grouped into one or more agent pools.
+
+75
+00:03:27,000 --> 00:03:30,000
+Now, as a final note, you should know that you can create
+
+76
+00:03:30,000 --> 00:03:33,000
+and manage your own self-hosted agent pools,
+
+77
+00:03:33,000 --> 00:03:34,000
+but most of the agent pools
+
+78
+00:03:34,000 --> 00:03:36,000
+that you'll probably be working with
+
+79
+00:03:36,000 --> 00:03:39,000
+are going to be created and managed by Microsoft.
+
+80
+00:03:39,000 --> 00:03:42,000
+That's one of the ways, one of the many ways
+
+81
+00:03:42,000 --> 00:03:45,000
+that you leverage the capabilities of Azure DevOps.
+
+82
+00:03:45,000 --> 00:03:48,000
+So now that we've laid a little additional groundwork
+
+83
+00:03:48,000 --> 00:03:51,000
+in terms of creating our pipelines, let's move forward
+
+84
+00:03:51,000 --> 00:03:55,000
+and deploy an application with Azure DevOps.
+

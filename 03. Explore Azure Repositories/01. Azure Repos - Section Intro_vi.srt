@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:02,000
+Phần này giới thiệu cho chúng ta về nơi
+
+2
+00:00:02,000 --> 00:00:06,000
+mà mã của chúng ta được lưu trữ và quản lý, kho lưu trữ Azure.
+
+3
+00:00:06,000 --> 00:00:08,000
+Tại đây, chúng ta sẽ bắt đầu
+
+4
+00:00:08,000 --> 00:00:10,000
+bằng cách định nghĩa các khái niệm cần thiết khi làm việc
+
+5
+00:00:10,000 --> 00:00:12,000
+với một kho lưu trữ mã.
+
+6
+00:00:12,000 --> 00:00:15,000
+Sau đó, chúng ta sẽ tạo kho lưu trữ Azure đầu tiên của mình
+
+7
+00:00:15,000 --> 00:00:16,000
+và sau đó chúng ta sẽ kết nối
+
+8
+00:00:16,000 --> 00:00:19,000
+với một kho lưu trữ hiện có trên GitHub.
+
+9
+00:00:19,000 --> 00:00:21,000
+Và đừng lo lắng nếu bạn không phải là chuyên gia viết mã.
+
+10
+00:00:21,000 --> 00:00:24,000
+Như bạn sẽ sớm thấy, bạn không nhất thiết cần
+
+11
+00:00:24,000 --> 00:00:28,000
+phải có khả năng viết mã để quản lý một kho lưu trữ mã trong DevOps.
+
+12
+00:00:28,000 --> 00:00:30,000
+Điều đó có ích, nhưng không bắt buộc.
+
+13
+00:00:30,000 --> 00:00:34,000
+Bởi vì Azure DevOps hoạt động với rất nhiều dịch vụ khác nhau,
+
+14
+00:00:34,000 --> 00:00:36,000
+việc hiểu các khái niệm
+
+15
+00:00:36,000 --> 00:00:39,000
+quan trọng hơn bất kỳ một giải pháp cụ thể nào.
+
+16
+00:00:39,000 --> 00:00:41,000
+Vậy chúng ta hãy bắt đầu ngay thôi.

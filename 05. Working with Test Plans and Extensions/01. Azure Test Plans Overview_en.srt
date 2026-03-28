@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:02,000
+-: Congratulations, you've used Azure DevOps
+
+2
+00:00:02,000 --> 00:00:05,000
+to build and deploy code.
+
+3
+00:00:05,000 --> 00:00:06,000
+Although not mandatory,
+
+4
+00:00:06,000 --> 00:00:09,000
+you may now consider using a test plan.
+
+5
+00:00:09,000 --> 00:00:11,000
+As you can guess by this point in the course,
+
+6
+00:00:11,000 --> 00:00:13,000
+there are lots of test plans
+
+7
+00:00:13,000 --> 00:00:16,000
+that you could incorp into an Azure DevOps workflow.
+
+8
+00:00:16,000 --> 00:00:19,000
+Where this topic differs from previous lessons
+
+9
+00:00:19,000 --> 00:00:23,000
+is that you need a test plan license to use this component.
+
+10
+00:00:23,000 --> 00:00:25,000
+Now, there is a 30-day trial available
+
+11
+00:00:25,000 --> 00:00:28,000
+but if you don't wanna sign up for a test plan license,
+
+12
+00:00:28,000 --> 00:00:31,000
+you can just treat this section as a reference
+
+13
+00:00:31,000 --> 00:00:33,000
+that will get you pointed in the right direction
+
+14
+00:00:33,000 --> 00:00:34,000
+when the time comes.
+
+15
+00:00:34,000 --> 00:00:36,000
+As I do the demos,
+
+16
+00:00:36,000 --> 00:00:39,000
+you'll also learn more about potential use cases.
+
+17
+00:00:39,000 --> 00:00:40,000
+So let's get going.
+

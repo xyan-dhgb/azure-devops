@@ -1,0 +1,376 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: In this section of the course,
+
+2
+00:00:04,000 --> 00:00:06,000
+we'll take a look at Azure Boards.
+
+3
+00:00:06,000 --> 00:00:07,000
+And as you learned previously,
+
+4
+00:00:07,000 --> 00:00:09,000
+this is the place where you will plan
+
+5
+00:00:09,000 --> 00:00:12,000
+and track the work that needs to be done.
+
+6
+00:00:12,000 --> 00:00:14,000
+So if that sounds like a to-do list,
+
+7
+00:00:14,000 --> 00:00:16,000
+then really, you're correct.
+
+8
+00:00:16,000 --> 00:00:21,000
+An Azure Board is essentially a fancy prioritized to-do list
+
+9
+00:00:21,000 --> 00:00:24,000
+and most organizations refer to the items
+
+10
+00:00:24,000 --> 00:00:25,000
+that they put in their to-do list,
+
+11
+00:00:25,000 --> 00:00:27,000
+they call them stories.
+
+12
+00:00:27,000 --> 00:00:30,000
+So a story is just a specific way
+
+13
+00:00:30,000 --> 00:00:33,000
+of phrasing and formatting a to-do item.
+
+14
+00:00:33,000 --> 00:00:36,000
+So as we start creating our Azure Boards,
+
+15
+00:00:36,000 --> 00:00:39,000
+we'll encounter one of five Azure Boards' components.
+
+16
+00:00:39,000 --> 00:00:42,000
+They will be work items, boards themselves,
+
+17
+00:00:42,000 --> 00:00:46,000
+backlogs, sprints, and dashboards.
+
+18
+00:00:46,000 --> 00:00:48,000
+So we'll actually get started creating the boards
+
+19
+00:00:48,000 --> 00:00:51,000
+and populating those boards with our first to-do items
+
+20
+00:00:51,000 --> 00:00:53,000
+in the very next lesson.
+
+21
+00:00:53,000 --> 00:00:55,000
+But as we get started,
+
+22
+00:00:55,000 --> 00:00:58,000
+and as was touched on previously, when we create this,
+
+23
+00:00:58,000 --> 00:01:03,000
+we will choose from one of four formal work processes.
+
+24
+00:01:03,000 --> 00:01:05,000
+And here's what those processes are called.
+
+25
+00:01:05,000 --> 00:01:10,000
+Basic, Agile, Scrum, and something known as CMMI,
+
+26
+00:01:10,000 --> 00:01:13,000
+or the Capability Maturity Model Integration.
+
+27
+00:01:13,000 --> 00:01:16,000
+Now, a full definition of each of these work processes
+
+28
+00:01:16,000 --> 00:01:18,000
+is beyond the scope of the course.
+
+29
+00:01:18,000 --> 00:01:22,000
+This is a course about DevOps and not a course about Agile,
+
+30
+00:01:22,000 --> 00:01:26,000
+although the two are fairly closely related.
+
+31
+00:01:26,000 --> 00:01:29,000
+So I will attach a reference guide to this lesson
+
+32
+00:01:29,000 --> 00:01:30,000
+where you can dive a little bit deeper
+
+33
+00:01:30,000 --> 00:01:35,000
+into terms like Agile, Scrum, and even CMMI.
+
+34
+00:01:36,000 --> 00:01:37,000
+In this course,
+
+35
+00:01:37,000 --> 00:01:39,000
+we're going to be using the Basic work process,
+
+36
+00:01:39,000 --> 00:01:42,000
+and one reason is that it's because the default
+
+37
+00:01:42,000 --> 00:01:45,000
+and also it's the simplest to implement
+
+38
+00:01:45,000 --> 00:01:48,000
+and it's the simplest for most people to understand,
+
+39
+00:01:48,000 --> 00:01:50,000
+especially if they are moving
+
+40
+00:01:50,000 --> 00:01:54,000
+to a DevOps implementation in their organization.
+
+41
+00:01:54,000 --> 00:01:56,000
+So a Basic process
+
+42
+00:01:56,000 --> 00:02:01,000
+or a Basic workflow just consists of really three items.
+
+43
+00:02:01,000 --> 00:02:03,000
+There is something you define, a story you define,
+
+44
+00:02:03,000 --> 00:02:06,000
+and it's either in your to-do column,
+
+45
+00:02:06,000 --> 00:02:09,000
+it's doing, you're doing the work on that story,
+
+46
+00:02:09,000 --> 00:02:11,000
+or it's done.
+
+47
+00:02:11,000 --> 00:02:14,000
+So not too hard a concept to get your mind around.
+
+48
+00:02:14,000 --> 00:02:17,000
+So that's what we'll be working with in this course.
+
+49
+00:02:17,000 --> 00:02:20,000
+Now, back over in my Azure DevOps organization,
+
+50
+00:02:20,000 --> 00:02:23,000
+and at the summary of the active project
+
+51
+00:02:23,000 --> 00:02:24,000
+that we'll be working on,
+
+52
+00:02:24,000 --> 00:02:27,000
+I do want to show you an option that you have
+
+53
+00:02:27,000 --> 00:02:28,000
+after you've created
+
+54
+00:02:28,000 --> 00:02:31,000
+or even before you've created your next project,
+
+55
+00:02:31,000 --> 00:02:33,000
+and that is you can go to Project Settings
+
+56
+00:02:33,000 --> 00:02:34,000
+down here at the bottom.
+
+57
+00:02:34,000 --> 00:02:36,000
+So if you give Project Settings a click,
+
+58
+00:02:36,000 --> 00:02:38,000
+you see the project details
+
+59
+00:02:38,000 --> 00:02:40,000
+for the project that you're working with
+
+60
+00:02:40,000 --> 00:02:43,000
+and you see the process here is Basic.
+
+61
+00:02:43,000 --> 00:02:45,000
+So from here, not only can you review
+
+62
+00:02:45,000 --> 00:02:47,000
+and make some changes to, for example,
+
+63
+00:02:47,000 --> 00:02:49,000
+the visibility of a project,
+
+64
+00:02:49,000 --> 00:02:52,000
+or you can toggle on and off the different services
+
+65
+00:02:52,000 --> 00:02:54,000
+that are used for this project.
+
+66
+00:02:54,000 --> 00:02:56,000
+Remember the Nordstrom example from earlier
+
+67
+00:02:56,000 --> 00:02:59,000
+where they're using some DevOps practices
+
+68
+00:02:59,000 --> 00:03:02,000
+in things that don't necessarily have to do with code.
+
+69
+00:03:02,000 --> 00:03:05,000
+Well, maybe you'd want to turn off some of these services
+
+70
+00:03:05,000 --> 00:03:07,000
+for a particular project.
+
+71
+00:03:07,000 --> 00:03:10,000
+And we're gonna leave them all enabled here.
+
+72
+00:03:10,000 --> 00:03:12,000
+And we're gonna click on Basic.
+
+73
+00:03:12,000 --> 00:03:13,000
+And I'll just show you real quickly
+
+74
+00:03:13,000 --> 00:03:16,000
+before we leave this lesson, how to change the default.
+
+75
+00:03:16,000 --> 00:03:18,000
+So here's some of the work item types
+
+76
+00:03:18,000 --> 00:03:22,000
+that you will be able to add to a Basic work process.
+
+77
+00:03:22,000 --> 00:03:25,000
+Once you are here, scroll down,
+
+78
+00:03:25,000 --> 00:03:29,000
+and you'll see under Boards, you see this process.
+
+79
+00:03:29,000 --> 00:03:32,000
+Give that a click, and that takes you here.
+
+80
+00:03:32,000 --> 00:03:34,000
+It just kind of takes you one level up
+
+81
+00:03:34,000 --> 00:03:38,000
+in the hierarchy that you've been clicking through here.
+
+82
+00:03:38,000 --> 00:03:39,000
+But here's where you have all processes
+
+83
+00:03:39,000 --> 00:03:43,000
+as Basic, Agile, Scrum, and CMMI.
+
+84
+00:03:43,000 --> 00:03:45,000
+So you get a little bit of a definition here
+
+85
+00:03:45,000 --> 00:03:49,000
+about what each of these work-process templates are.
+
+86
+00:03:49,000 --> 00:03:50,000
+But if you want to change any of them,
+
+87
+00:03:50,000 --> 00:03:54,000
+if you're in an Agile shop and you want to set this
+
+88
+00:03:54,000 --> 00:03:57,000
+as the default process for any new projects,
+
+89
+00:03:57,000 --> 00:04:00,000
+you certainly have the ability to do that right from here.
+
+90
+00:04:00,000 --> 00:04:04,000
+But again, don't forget to refer to the reference guide
+
+91
+00:04:04,000 --> 00:04:08,000
+for further definitions of Agile, Scrum, and CMMI.
+
+92
+00:04:08,000 --> 00:04:10,000
+For now, we're using the Basic
+
+93
+00:04:10,000 --> 00:04:14,000
+and we will get going configuring a DevOps team
+
+94
+00:04:14,000 --> 00:04:17,000
+and our first DevOps board in the following lesson.
+

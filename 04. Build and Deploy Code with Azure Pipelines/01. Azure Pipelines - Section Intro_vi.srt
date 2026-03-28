@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:03,000
+: Bây giờ khi chúng ta đã sử dụng Azure DevOps để xác định
+
+2
+00:00:03,000 --> 00:00:05,000
+công việc phát triển và đã quản lý công việc đó
+
+3
+00:00:05,000 --> 00:00:06,000
+trong một kho lưu trữ Azure,
+
+4
+00:00:06,000 --> 00:00:09,000
+chúng ta đã sẵn sàng cho giai đoạn tiếp theo,
+
+5
+00:00:09,000 --> 00:00:12,000
+triển khai mã bằng Azure Pipelines.
+
+6
+00:00:12,000 --> 00:00:14,000
+Như bạn sẽ sớm thấy, có hai loại khác nhau
+
+7
+00:00:14,000 --> 00:00:18,000
+quy trình được sử dụng để đưa mã vào sản xuất,
+
+8
+00:00:18,000 --> 00:00:21,000
+quy trình xây dựng và quy trình phát hành.
+
+9
+00:00:21,000 --> 00:00:25,000
+Tóm lại, quy trình xây dựng quản lý những gì được xây dựng,
+
+10
+00:00:25,000 --> 00:00:28,000
+và quy trình phát hành quản lý nơi nào.
+
+11
+00:00:28,000 --> 00:00:31,000
+Tất nhiên, chúng ta sẽ khám phá chi tiết hơn khi tiếp tục.

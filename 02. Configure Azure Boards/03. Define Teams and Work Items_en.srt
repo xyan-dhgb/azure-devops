@@ -1,0 +1,360 @@
+1
+00:00:02,000 --> 00:00:08,000
+In this lesson, we are going to create our first DevOps board for the project, and we are also going
+
+2
+00:00:08,000 --> 00:00:13,000
+to define the people who are going to be working on this code deployment.
+
+3
+00:00:13,000 --> 00:00:19,000
+So we'll get started by logging in to DevOps, navigating to our organization if necessary.
+
+4
+00:00:19,000 --> 00:00:22,000
+And then under projects we should have a project started.
+
+5
+00:00:22,000 --> 00:00:27,000
+We can give it a click and then drill down into the details of that project.
+
+6
+00:00:27,000 --> 00:00:34,000
+Now before we start to configure our board and define the work items that are going to be done on this
+
+7
+00:00:34,000 --> 00:00:38,000
+project, let's define who is going to be part of the project.
+
+8
+00:00:38,000 --> 00:00:43,000
+So over here in the summary of your project there's a big invite button.
+
+9
+00:00:43,000 --> 00:00:45,000
+And from here it's very straightforward.
+
+10
+00:00:45,000 --> 00:00:49,000
+Now in most Azure deployments you're just going to search users.
+
+11
+00:00:49,000 --> 00:00:50,000
+You can just start typing the name.
+
+12
+00:00:50,000 --> 00:00:53,000
+You can even type in groups.
+
+13
+00:00:53,000 --> 00:00:56,000
+And this will do a search on your Active Directory database.
+
+14
+00:00:56,000 --> 00:00:59,000
+And you'll import those groups or users very quickly.
+
+15
+00:00:59,000 --> 00:01:03,000
+You'll just add them to the MacGuffin team, this project team.
+
+16
+00:01:03,000 --> 00:01:07,000
+But sometimes you'll be collaborating with people outside your organization.
+
+17
+00:01:07,000 --> 00:01:16,000
+And so in that case, all you have to do is just type in their email address like dev one at likeaboss
+
+18
+00:01:16,000 --> 00:01:18,000
+learning.com.
+
+19
+00:01:18,000 --> 00:01:23,000
+And once you're done typing that in, you will see this little message down here.
+
+20
+00:01:23,000 --> 00:01:26,000
+You're inviting users from outside of your directory.
+
+21
+00:01:26,000 --> 00:01:27,000
+It'll need to click.
+
+22
+00:01:27,000 --> 00:01:31,000
+That user will need to click on their invitation email to be able to access the organization.
+
+23
+00:01:31,000 --> 00:01:37,000
+So fine, click on add and you will have added that email address to the team.
+
+24
+00:01:37,000 --> 00:01:41,000
+So once you're done with the invitation, you'll see it'll pop you back over to the project summary.
+
+25
+00:01:41,000 --> 00:01:45,000
+And you can just wash, rinse and repeat to add additional users.
+
+26
+00:01:45,000 --> 00:01:47,000
+So I will add an additional user.
+
+27
+00:01:47,000 --> 00:01:51,000
+You can add additional users if you'd like to.
+
+28
+00:01:51,000 --> 00:01:54,000
+I suggest you add at least one, but just set up a user or two.
+
+29
+00:01:55,000 --> 00:01:58,000
+Or you can just keep it yourself and you can assign all the work tasks to yourself.
+
+30
+00:01:58,000 --> 00:02:04,000
+But I'm going to start with a team of three people with myself included on that team.
+
+31
+00:02:04,000 --> 00:02:10,000
+So notice here, when I start typing an address that is in my likeaboss learning.com directory, then
+
+32
+00:02:10,000 --> 00:02:15,000
+it shows and I can click and select and then also add.
+
+33
+00:02:15,000 --> 00:02:20,000
+And when I'm done again it'll pop me back over to the summary of the project.
+
+34
+00:02:20,000 --> 00:02:23,000
+So pretty straightforward stuff from the summary page.
+
+35
+00:02:23,000 --> 00:02:27,000
+If you need to, you can scroll towards the bottom of the page.
+
+36
+00:02:27,000 --> 00:02:32,000
+And underneath this little tile here you see the members of the team.
+
+37
+00:02:32,000 --> 00:02:34,000
+So here are the members of the team on the project.
+
+38
+00:02:34,000 --> 00:02:35,000
+There's me.
+
+39
+00:02:35,000 --> 00:02:40,000
+There's the one I invited, and there's the one I added from the internal directory that I have set
+
+40
+00:02:40,000 --> 00:02:40,000
+up.
+
+41
+00:02:40,000 --> 00:02:45,000
+So now it's time to go to the boards and start to configure our first board.
+
+42
+00:02:45,000 --> 00:02:51,000
+So I'll give boards a click so that it expands all of these subitems under boards.
+
+43
+00:02:51,000 --> 00:02:55,000
+And it should take me to the work items tab here.
+
+44
+00:02:55,000 --> 00:02:58,000
+Or what's sometimes referred to as the work items blade.
+
+45
+00:02:58,000 --> 00:03:04,000
+So from here on the right hand side you see a list of work items.
+
+46
+00:03:04,000 --> 00:03:09,000
+Again, this is just your fancy to do list for the work that needs to be done to get this app out the
+
+47
+00:03:09,000 --> 00:03:09,000
+door.
+
+48
+00:03:10,000 --> 00:03:16,000
+Now, when we click on boards, it'll take us to the first component in our Azure boards and it's work
+
+49
+00:03:16,000 --> 00:03:16,000
+items.
+
+50
+00:03:16,000 --> 00:03:22,000
+But we're going to start here and start to build our board by clicking on that guy right there.
+
+51
+00:03:22,000 --> 00:03:23,000
+Boards.
+
+52
+00:03:23,000 --> 00:03:30,000
+Now this gives us the board the MacGuffin team board, and we see the three items that are part of the
+
+53
+00:03:30,000 --> 00:03:36,000
+basic workflow process to do, doing and done, and to get started.
+
+54
+00:03:36,000 --> 00:03:39,000
+Where do you think you might click exactly?
+
+55
+00:03:39,000 --> 00:03:40,000
+You would click right there.
+
+56
+00:03:40,000 --> 00:03:44,000
+You would click on new item and you would start to build your fancy to do list.
+
+57
+00:03:44,000 --> 00:03:52,000
+So I'll give that a click and all I will enter here is just a very simple work item here.
+
+58
+00:03:52,000 --> 00:03:54,000
+And we'll call it Create git Workflow.
+
+59
+00:03:56,000 --> 00:04:02,000
+Once you are done, all you have to do is hit enter and then you see that you have a little more information.
+
+60
+00:04:02,000 --> 00:04:09,000
+Some default information is added to this item that appears in the to do column.
+
+61
+00:04:09,000 --> 00:04:15,000
+So what you're building here in to do, doing done is a very simple version of a Kanban board.
+
+62
+00:04:15,000 --> 00:04:20,000
+And if you're not familiar with the term Kanban, then I suggest a quick Google search.
+
+63
+00:04:20,000 --> 00:04:26,000
+But to save you that searching time, I'll just tell you that a Kanban board is just a visual way of
+
+64
+00:04:26,000 --> 00:04:31,000
+representing the work that is being done by a team or an organization.
+
+65
+00:04:31,000 --> 00:04:37,000
+So this card here, or this post-it note, is a representation of work that needs to be done.
+
+66
+00:04:37,000 --> 00:04:40,000
+If we were to move it over here, then we're working on that.
+
+67
+00:04:40,000 --> 00:04:46,000
+And if it's done, we are finished with that task or that item or that objective.
+
+68
+00:04:46,000 --> 00:04:51,000
+You don't have to use digital versions of Kanban boards to help you visualize the work that's being
+
+69
+00:04:51,000 --> 00:04:51,000
+done.
+
+70
+00:04:51,000 --> 00:04:55,000
+In fact, I use them just personally all the time on a whiteboard.
+
+71
+00:04:55,000 --> 00:04:58,000
+I write down stuff and I've got three columns to do, doing, and done.
+
+72
+00:04:58,000 --> 00:05:05,000
+That's kind of how I keep track of what lessons I want to generate or what scripts I want to be working
+
+73
+00:05:05,000 --> 00:05:08,000
+on so that I'm ready to record my next lesson.
+
+74
+00:05:08,000 --> 00:05:13,000
+So the only other thing we're going to do for the time being with this item.
+
+75
+00:05:13,000 --> 00:05:16,000
+This to do item is we're just going to click on the ellipsis here.
+
+76
+00:05:16,000 --> 00:05:19,000
+And that helps us open the item.
+
+77
+00:05:19,000 --> 00:05:22,000
+And here's where we can add some optional information.
+
+78
+00:05:22,000 --> 00:05:26,000
+So you can add discussion information.
+
+79
+00:05:26,000 --> 00:05:28,000
+You can add or view history.
+
+80
+00:05:28,000 --> 00:05:29,000
+You can add links.
+
+81
+00:05:29,000 --> 00:05:31,000
+You can even add files.
+
+82
+00:05:31,000 --> 00:05:37,000
+So if you've got a schematic or a diagram that would help define this task, you can certainly do so.
+
+83
+00:05:37,000 --> 00:05:42,000
+Click back on details here in the lower right and we'll just add a quick description here.
+
+84
+00:05:42,000 --> 00:05:47,000
+Something to the effect of utilizing a distributed version control something like that.
+
+85
+00:05:47,000 --> 00:05:53,000
+So when you're done typing go ahead and save and close and it'll kick you back over to the boards.
+
+86
+00:05:53,000 --> 00:06:01,000
+And then you can wash, rinse and repeat by adding new items to your basic process to do list.
+
+87
+00:06:01,000 --> 00:06:02,000
+So that's all for now.
+
+88
+00:06:02,000 --> 00:06:09,000
+We have defined who is going to be working on our project, and we've started to define the work items
+
+89
+00:06:09,000 --> 00:06:12,000
+that need to be done on that project.
+
+90
+00:06:12,000 --> 00:06:14,000
+We've got a good start with Azure boards.
+

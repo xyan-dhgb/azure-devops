@@ -1,0 +1,335 @@
+1
+00:00:00,000 --> 00:00:02,000
+(âm thanh vù vù)
+
+2
+00:00:02,000 --> 00:00:04,000
+: Chúng ta sẽ học một bài học ngắn ở đây và đảm bảo
+
+3
+00:00:04,000 --> 00:00:06,000
+chúng ta nắm vững các khái niệm
+
+4
+00:00:06,000 --> 00:00:10,000
+mà bạn sẽ thấy khi xây dựng quy trình phát hành (release) và
+
+5
+00:00:10,000 --> 00:00:12,000
+quy trình tạo bản dựng (build) Azure của mình.
+
+6
+00:00:12,000 --> 00:00:14,000
+Vì vậy, chúng ta đang nói ở đây cụ thể về các loại
+
+7
+00:00:14,000 --> 00:00:17,000
+bản dựng và các agent tham gia
+
+8
+00:00:17,000 --> 00:00:20,000
+vào quá trình tạo một pipeline.
+
+9
+00:00:20,000 --> 00:00:22,000
+Vì vậy, có hai loại pipeline
+
+10
+00:00:22,000 --> 00:00:26,000
+mà bạn sẽ sớm tạo khi chúng ta triển khai một ứng dụng.
+
+11
+00:00:26,000 --> 00:00:28,000
+Đầu tiên là pipeline tạo bản dựng (build pipeline)
+
+12
+00:00:28,000 --> 00:00:31,000
+lấy mã nguồn từ kho lưu trữ mã nguồn (source control).
+
+13
+00:00:31,000 --> 00:00:32,000
+Vì vậy, trong trường hợp này, nó sẽ lấy mã nguồn
+
+14
+00:00:32,000 --> 00:00:36,000
+từ Azure repo của chúng ta, nhưng nó không nhất thiết phải lưu trữ ở đó.
+
+15
+00:00:36,000 --> 00:00:38,000
+Đã đề cập vài lần rằng Azure DevOps
+
+16
+00:00:38,000 --> 00:00:41,000
+có thể hoạt động với nhiều công cụ
+
+17
+00:00:41,000 --> 00:00:43,000
+và kho lưu trữ mã nguồn khác nhau.
+
+18
+00:00:43,000 --> 00:00:45,000
+Vì vậy, chúng ta lấy mã nguồn của mình
+
+19
+00:00:45,000 --> 00:00:50,000
+và sau đó đưa mã nguồn đó qua một loạt các bước
+
+20
+00:00:50,000 --> 00:00:53,000
+và đó là pipeline tạo bản dựng mà chúng ta tạo ra.
+
+21
+00:00:53,000 --> 00:00:55,000
+Nó sẽ được xác định bởi các bước
+
+22
+00:00:55,000 --> 00:00:57,000
+có trong pipeline tạo bản dựng đó.
+
+23
+00:00:57,000 --> 00:01:01,000
+Kết quả cuối cùng của các bước được thực hiện
+
+24
+00:01:01,000 --> 00:01:05,000
+đối với kho lưu trữ mã nguồn là chúng ta nhận được một artifact.
+
+25
+00:01:05,000 --> 00:01:08,000
+Vì vậy, chúng ta đã đề cập trước đó về tầm quan trọng
+
+26
+00:01:08,000 --> 00:01:11,000
+của artifact, nhưng đây là thứ được tạo ra
+
+27
+00:01:11,000 --> 00:01:14,000
+bởi quá trình biên dịch và đóng gói mã nguồn.
+
+28
+00:01:14,000 --> 00:01:17,000
+Những gì xảy ra trong các bước
+
+29
+00:01:17,000 --> 00:01:19,000
+dẫn đến thứ mà chúng ta có thể triển khai.
+
+30
+00:01:19,000 --> 00:01:24,000
+Vì vậy, khi chúng ta triển khai thứ chúng ta đã tạo,
+
+31
+00:01:24,000 --> 00:01:27,000
+artifact này, chúng ta đang ở trong pipeline phát hành (release pipeline).
+
+32
+00:01:27,000 --> 00:01:29,000
+Vì vậy, chúng ta lấy artifact này
+
+33
+00:01:29,000 --> 00:01:32,000
+và chúng ta thực hiện về cơ bản là điều tương tự.
+
+34
+00:01:32,000 --> 00:01:35,000
+Chúng ta đưa nó qua một loạt các bước,
+
+35
+00:01:35,000 --> 00:01:37,000
+và sau đó chúng ta phát hành artifact đó
+
+36
+00:01:37,000 --> 00:01:39,000
+vào các môi trường khác nhau
+
+37
+00:01:39,000 --> 00:01:41,000
+và các môi trường khác nhau đó có thể là
+
+38
+00:01:41,000 --> 00:01:44,000
+môi trường thử nghiệm (test environment), môi trường chấp nhận (acceptance environment),
+
+39
+00:01:44,000 --> 00:01:47,000
+và cuối cùng là môi trường sản xuất (production environment).
+
+40
+00:01:47,000 --> 00:01:51,000
+Và tất nhiên đây chỉ là một sơ đồ khá điển hình
+
+41
+00:01:51,000 --> 00:01:53,000
+để triển khai một artifact.
+
+42
+00:01:53,000 --> 00:01:56,000
+Nhưng hãy nhớ rằng nó không nhất thiết phải như vậy
+
+43
+00:01:56,000 --> 00:02:00,000
+để nó phù hợp với một framework hoặc quy trình DevOps.
+
+44
+00:02:00,000 --> 00:02:01,000
+Bạn có thể chỉ có một môi trường.
+
+45
+00:02:01,000 --> 00:02:03,000
+Bạn có thể chỉ xuất artifact của mình
+
+46
+00:02:03,000 --> 00:02:06,000
+tới một môi trường sản xuất và hoàn thành.
+
+47
+00:02:06,000 --> 00:02:07,000
+Tất nhiên, điều đó sẽ rủi ro.
+
+48
+00:02:07,000 --> 00:02:09,000
+Các công ty lớn thường không làm điều này.
+
+49
+00:02:09,000 --> 00:02:12,000
+Họ có thể sử dụng các môi trường khác nhau như thế này
+
+50
+00:02:12,000 --> 00:02:15,000
+nhưng đây là những gì chúng ta sẽ dành thời gian thực hiện
+
+51
+00:02:15,000 --> 00:02:18,000
+trong phần này của khóa học.
+
+52
+00:02:18,000 --> 00:02:21,000
+Vì vậy, bây giờ chúng ta đã biết mục tiêu cuối cùng của các pipeline,
+
+53
+00:02:21,000 --> 00:02:23,000
+pipeline tạo bản dựng và pipeline phát hành của chúng ta,
+
+54
+00:02:23,000 --> 00:02:26,000
+hãy nói thêm một chút về công việc thực tế
+
+55
+00:02:26,000 --> 00:02:28,000
+sẽ được thực hiện trong pipeline.
+
+56
+00:02:28,000 --> 00:02:30,000
+Và từ cấp độ khái niệm, khi bạn xây dựng
+
+57
+00:02:30,000 --> 00:02:34,000
+các pipeline này, bạn sẽ xây dựng
+
+58
+00:02:34,000 --> 00:02:37,000
+hoặc xác định một hoặc nhiều giai đoạn (phases)
+
+59
+00:02:37,000 --> 00:02:40,000
+mà mỗi pipeline này sẽ sử dụng.
+
+60
+00:02:40,000 --> 00:02:43,000
+Vì vậy, một pipeline chứa một hoặc nhiều giai đoạn
+
+61
+00:02:43,000 --> 00:02:47,000
+và bản thân các giai đoạn chứa một hoặc nhiều tác vụ (tasks).
+
+62
+00:02:47,000 --> 00:02:52,000
+Vì vậy, về mặt khái niệm, đây là hệ thống phân cấp của các pipeline của chúng ta.
+
+63
+00:02:52,000 --> 00:02:55,000
+Cả pipeline tạo bản dựng và pipeline phát hành của chúng ta, các giai đoạn,
+
+64
+00:02:55,000 --> 00:02:59,000
+và sau đó là các tác vụ, việc thực hiện phần nặng nhọc của các tác vụ
+
+65
+00:02:59,000 --> 00:03:01,000
+được thực hiện bởi các agent.
+
+66
+00:03:01,000 --> 00:03:03,000
+Và vì vậy chúng ta chỉ xác định các tác vụ.
+
+67
+00:03:03,000 --> 00:03:06,000
+Đôi khi chúng ta nhóm các tác vụ vào các giai đoạn
+
+68
+00:03:06,000 --> 00:03:08,000
+hoặc chúng ta có thể chỉ có một giai đoạn
+
+69
+00:03:08,000 --> 00:03:11,000
+với một tác vụ hoặc một giai đoạn với nhiều tác vụ.
+
+70
+00:03:11,000 --> 00:03:15,000
+Nhưng các công việc được thực hiện bởi các tác vụ này
+
+71
+00:03:15,000 --> 00:03:18,000
+được thực hiện bởi các agent.
+
+72
+00:03:18,000 --> 00:03:21,000
+Vì vậy, khi các agent thực hiện công việc của họ
+
+73
+00:03:21,000 --> 00:03:23,000
+về mặt hệ thống phân cấp
+
+74
+00:03:23,000 --> 00:03:27,000
+chúng có thể được nhóm thành một hoặc nhiều nhóm agent (agent pools).
+
+75
+00:03:27,000 --> 00:03:30,000
+Bây giờ, như một lưu ý cuối cùng, bạn nên biết rằng bạn có thể tạo
+
+76
+00:03:30,000 --> 00:03:33,000
+và quản lý các nhóm agent tự host của riêng mình,
+
+77
+00:03:33,000 --> 00:03:34,000
+nhưng hầu hết các nhóm agent
+
+78
+00:03:34,000 --> 00:03:36,000
+mà bạn có thể sẽ làm việc cùng
+
+79
+00:03:36,000 --> 00:03:39,000
+sẽ được tạo và quản lý bởi Microsoft.
+
+80
+00:03:39,000 --> 00:03:42,000
+Đó là một trong những cách, một trong nhiều cách
+
+81
+00:03:42,000 --> 00:03:45,000
+mà bạn tận dụng khả năng của Azure DevOps.
+
+82
+00:03:45,000 --> 00:03:48,000
+Vì vậy, bây giờ chúng ta đã đặt một chút nền tảng bổ sung
+
+83
+00:03:48,000 --> 00:03:51,000
+về việc tạo các pipeline của chúng ta, hãy tiến lên
+
+84
+00:03:51,000 --> 00:03:55,000
+và triển khai một ứng dụng với Azure DevOps.

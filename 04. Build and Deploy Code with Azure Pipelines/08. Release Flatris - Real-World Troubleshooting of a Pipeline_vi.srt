@@ -1,0 +1,807 @@
+1
+00:00:00,000 --> 00:00:02,000
+: Bây giờ, nếu bạn làm theo chính xác,
+
+2
+00:00:02,000 --> 00:00:05,000
+thì đến lúc chúng ta tạo pipeline phát hành đó
+
+3
+00:00:05,000 --> 00:00:07,000
+mà tôi vừa trình bày với các bạn,
+
+4
+00:00:07,000 --> 00:00:09,000
+bạn sẽ gặp thông báo lỗi như thế này.
+
+5
+00:00:09,000 --> 00:00:10,000
+Bạn thấy rằng việc triển khai,
+
+6
+00:00:10,000 --> 00:00:14,000
+pipeline phát hành đã thất bại ở bước triển khai.
+
+7
+00:00:14,000 --> 00:00:16,000
+Vậy tôi sẽ dọn dẹp phần này trước khi chúng ta tiếp tục.
+
+8
+00:00:16,000 --> 00:00:19,000
+Bạn không nhất thiết phải làm vậy, nhưng bạn có thể đảm bảo
+
+9
+00:00:19,000 --> 00:00:21,000
+rằng pipeline phát hành đã được chọn
+
+10
+00:00:21,000 --> 00:00:23,000
+và sau đó đi lên trên đây và xóa nó đi.
+
+11
+00:00:23,000 --> 00:00:24,000
+Bạn có thể thêm một bình luận nếu muốn.
+
+12
+00:00:24,000 --> 00:00:27,000
+Trong trường hợp này thì tôi sẽ không làm vậy.
+
+13
+00:00:27,000 --> 00:00:29,000
+Bây giờ, tại sao điều này lại xảy ra?
+
+14
+00:00:29,000 --> 00:00:34,000
+Nó liên quan đến một thứ gì đó dành riêng cho repo này.
+
+15
+00:00:34,000 --> 00:00:37,000
+Và nếu tôi quay lại repo, đến repo flattrees này
+
+16
+00:00:37,000 --> 00:00:40,000
+tôi có thể thấy tệp này ngay tại đây.
+
+17
+00:00:40,000 --> 00:00:43,000
+Và tệp babel.config.js này cho tôi biết
+
+18
+00:00:43,000 --> 00:00:48,000
+rằng repo này đang sử dụng trình biên dịch Babel JavaScript
+
+19
+00:00:49,000 --> 00:00:50,000
+tại thời điểm build.
+
+20
+00:00:50,000 --> 00:00:53,000
+Và điều đó tạo ra các symbolic link
+
+21
+00:00:53,000 --> 00:00:57,000
+là các tham chiếu tuyệt đối mà ứng dụng này
+
+22
+00:00:57,000 --> 00:01:00,000
+tạo ra đến các tệp khác trong ứng dụng.
+
+23
+00:01:00,000 --> 00:01:02,000
+Vì vậy, tóm lại là
+
+24
+00:01:02,000 --> 00:01:04,000
+khi nó được build trong DevOps,
+
+25
+00:01:04,000 --> 00:01:07,000
+nó tạo ra các tham chiếu này trỏ
+
+26
+00:01:07,000 --> 00:01:11,000
+đến các máy chủ nằm trong Azure DevOps.
+
+27
+00:01:11,000 --> 00:01:14,000
+Bây giờ, khi tôi chuyển ứng dụng
+
+28
+00:01:14,000 --> 00:01:16,000
+sang môi trường Azure của mình
+
+29
+00:01:16,000 --> 00:01:20,000
+nơi sẽ là dịch vụ lưu trữ cho ứng dụng này
+
+30
+00:01:20,000 --> 00:01:22,000
+nó vẫn đang trỏ đến những thứ nằm trên DevOps.
+
+31
+00:01:22,000 --> 00:01:25,000
+Đó là nguyên nhân gốc rễ của vấn đề.
+
+32
+00:01:25,000 --> 00:01:27,000
+Vì vậy, chúng ta sẽ khắc phục điều này.
+
+33
+00:01:27,000 --> 00:01:30,000
+Điều này sẽ dành riêng cho repo này
+
+34
+00:01:30,000 --> 00:01:32,000
+nhưng trước tiên chúng ta sẽ thiết lập ứng dụng web của mình.
+
+35
+00:01:32,000 --> 00:01:35,000
+Sau đó, chúng ta sẽ tạo một kết nối dịch vụ
+
+36
+00:01:35,000 --> 00:01:37,000
+và sau đó chúng ta sẽ sử dụng một tệp YAML tùy chỉnh.
+
+37
+00:01:37,000 --> 00:01:38,000
+Bây giờ, hai bước đầu tiên bạn có thể sử dụng
+
+38
+00:01:38,000 --> 00:01:40,000
+cho hầu hết mọi kịch bản triển khai.
+
+39
+00:01:40,000 --> 00:01:41,000
+Và thực tế là, tôi sẽ cho bạn thấy
+
+40
+00:01:41,000 --> 00:01:43,000
+một số kịch bản triển khai khác nhau
+
+41
+00:01:43,000 --> 00:01:47,000
+khi chúng ta tiếp tục trong phần này của khóa học.
+
+42
+00:01:47,000 --> 00:01:49,000
+Nhưng bây giờ, nếu bạn chưa thực hiện,
+
+43
+00:01:49,000 --> 00:01:53,000
+hãy truy cập Azure và tạo một tài nguyên.
+
+44
+00:01:53,000 --> 00:01:54,000
+Vì vậy, bước đầu tiên ở đây là
+
+45
+00:01:54,000 --> 00:01:55,000
+bạn sẽ tạo ứng dụng web đó
+
+46
+00:01:55,000 --> 00:01:59,000
+sẽ là nơi lưu trữ cho ứng dụng.
+
+47
+00:01:59,000 --> 00:02:03,000
+Vì vậy, hãy chọn gói đăng ký của bạn, chọn nhóm tài nguyên
+
+48
+00:02:03,000 --> 00:02:07,000
+mà bạn muốn lưu trữ ứng dụng của mình.
+
+49
+00:02:07,000 --> 00:02:08,000
+Đây là phần quan trọng,
+
+50
+00:02:08,000 --> 00:02:11,000
+để đặt tên duy nhất cho ứng dụng web của bạn.
+
+51
+00:02:13,000 --> 00:02:16,000
+Vì vậy, chúng ta sẽ xem tên ứng dụng web duy nhất có khả dụng không,
+
+52
+00:02:16,000 --> 00:02:19,000
+và nó có sẵn, và ngăn xếp runtime, bạn có thể
+
+53
+00:02:19,000 --> 00:02:24,000
+chọn node 12 LTS, đó là hỗ trợ dài hạn.
+
+54
+00:02:24,000 --> 00:02:26,000
+Nếu bạn cần biết, bạn không cần biết
+
+55
+00:02:26,000 --> 00:02:30,000
+nhưng điều đó sẽ hoạt động cho cấu hình
+
+56
+00:02:30,000 --> 00:02:31,000
+của ngăn xếp runtime.
+
+57
+00:02:31,000 --> 00:02:35,000
+Khu vực và gói, tôi sẽ để tùy bạn.
+
+58
+00:02:35,000 --> 00:02:37,000
+Bạn sẽ chọn khu vực và gói
+
+59
+00:02:37,000 --> 00:02:39,000
+phù hợp với tình huống của bạn.
+
+60
+00:02:39,000 --> 00:02:42,000
+Bạn có thể sử dụng gói miễn phí để lưu trữ điều này
+
+61
+00:02:42,000 --> 00:02:46,000
+nhưng tôi đã chọn sử dụng cấp độ cao hơn một chút.
+
+62
+00:02:46,000 --> 00:02:48,000
+Vì vậy, đó là gói cơ bản.
+
+63
+00:02:48,000 --> 00:02:49,000
+Nó tốn một ít tiền mỗi tháng,
+
+64
+00:02:49,000 --> 00:02:52,000
+nhưng không tốn nhiều tiền mỗi tháng.
+
+65
+00:02:52,000 --> 00:02:54,000
+Bây giờ, nếu bạn không quen với một số khái niệm này
+
+66
+00:02:54,000 --> 00:02:59,000
+tôi thực sự khuyên bạn nên thêm Azure Fundamentals
+
+67
+00:02:59,000 --> 00:03:01,000
+vào chương trình đào tạo của mình.
+
+68
+00:03:01,000 --> 00:03:05,000
+Tôi có một khóa học tương ứng với các mục tiêu chứng nhận
+
+69
+00:03:05,000 --> 00:03:09,000
+cho kỳ thi AZ900, và nó cung cấp một cái nhìn tổng quan tuyệt vời
+
+70
+00:03:09,000 --> 00:03:11,000
+về cơ sở hạ tầng
+
+71
+00:03:11,000 --> 00:03:15,000
+mà bạn có thể cấu hình trên đám mây để lưu trữ ứng dụng web này
+
+72
+00:03:15,000 --> 00:03:18,000
+hoặc lưu trữ các dịch vụ tính toán
+
+73
+00:03:18,000 --> 00:03:21,000
+nhu cầu tính toán của toàn bộ doanh nghiệp.
+
+74
+00:03:21,000 --> 00:03:22,000
+Vì vậy, tôi sẽ hủy phần này.
+
+75
+00:03:22,000 --> 00:03:24,000
+Bạn sẽ xem lại và tạo
+
+76
+00:03:24,000 --> 00:03:27,000
+để tạo tài nguyên ứng dụng web này.
+
+77
+00:03:27,000 --> 00:03:31,000
+Nhưng cái tôi có là tôi sẽ quay lại trang chủ
+
+78
+00:03:31,000 --> 00:03:36,000
+và nó nằm trong nhóm tài nguyên này và nó là testgame-bc.
+
+79
+00:03:36,000 --> 00:03:38,000
+Và nhân tiện, nếu bạn đã có thứ gì đó,
+
+80
+00:03:38,000 --> 00:03:42,000
+bạn luôn có thể cấu hình lại nó trên tab cấu hình.
+
+81
+00:03:42,000 --> 00:03:45,000
+Bạn có thể thay đổi cấp độ giá
+
+82
+00:03:45,000 --> 00:03:49,000
+và mở rộng quy mô hoặc chia tỷ lệ ra, bạn sẽ mở rộng quy mô lên.
+
+83
+00:03:49,000 --> 00:03:51,000
+Đó thực sự cũng là cách bạn thu nhỏ quy mô.
+
+84
+00:03:51,000 --> 00:03:52,000
+Nhưng bạn sẽ nhấp vào mở rộng quy mô
+
+85
+00:03:52,000 --> 00:03:54,000
+để chọn từ các gói khác nhau.
+
+86
+00:03:54,000 --> 00:03:57,000
+Vì vậy, có gói cơ bản mà tôi đã nói trước đó.
+
+87
+00:03:57,000 --> 00:04:00,000
+Và sau đó trên tab cấu hình là nơi tôi có thể đi
+
+88
+00:04:00,000 --> 00:04:04,000
+và đặt các tham số trên cài đặt chung.
+
+89
+00:04:04,000 --> 00:04:06,000
+Vì vậy, trên cái này tôi có node 10.
+
+90
+00:04:06,000 --> 00:04:07,000
+Vâng, cái đó cũng nên hoạt động,
+
+91
+00:04:07,000 --> 00:04:10,000
+nhưng tôi sẽ thay đổi nó thành node LTS và lưu nó.
+
+92
+00:04:10,000 --> 00:04:12,000
+Và tôi không cần lệnh khởi động.
+
+93
+00:04:12,000 --> 00:04:14,000
+Được rồi, vậy đó là bước một.
+
+94
+00:04:14,000 --> 00:04:16,000
+Bây giờ, bước hai sẽ trông như thế này.
+
+95
+00:04:16,000 --> 00:04:18,000
+Trong cài đặt dự án
+
+96
+00:04:18,000 --> 00:04:20,000
+bạn chỉ cần tạo một kết nối
+
+97
+00:04:20,000 --> 00:04:24,000
+giữa DevOps và môi trường của bạn.
+
+98
+00:04:24,000 --> 00:04:27,000
+Và trong trường hợp này, môi trường là Azure.
+
+99
+00:04:27,000 --> 00:04:28,000
+Từ cài đặt dự án
+
+100
+00:04:28,000 --> 00:04:31,000
+Tôi sẽ nhấp vào Service Connections.
+
+101
+00:04:31,000 --> 00:04:33,000
+Bây giờ, tôi đã có kết nối dịch vụ này mà tôi cần
+
+102
+00:04:33,000 --> 00:04:34,000
+nhưng bạn sẽ làm,
+
+103
+00:04:34,000 --> 00:04:37,000
+là bạn sẽ tạo một kết nối dịch vụ mới.
+
+104
+00:04:37,000 --> 00:04:40,000
+Và bây giờ bạn sẽ nhấp vào Azure Resource Manager.
+
+105
+00:04:40,000 --> 00:04:45,000
+Một lần nữa, bạn có thể thấy rằng bạn có thể cấu hình trước các kết nối
+
+106
+00:04:45,000 --> 00:04:48,000
+tới rất nhiều dịch vụ khác nhau.
+
+107
+00:04:48,000 --> 00:04:51,000
+Nhưng cái sẽ giúp chúng ta xuất bản ứng dụng web này
+
+108
+00:04:51,000 --> 00:04:52,000
+là Azure Resource Manager.
+
+109
+00:04:52,000 --> 00:04:54,000
+Nhấp vào Tiếp theo.
+
+110
+00:04:54,000 --> 00:04:57,000
+Bạn có thể sẽ sử dụng một nguyên tắc dịch vụ tự động.
+
+111
+00:04:57,000 --> 00:05:00,000
+Đó là cái được đề xuất hoạt động trong hầu hết các trường hợp.
+
+112
+00:05:00,000 --> 00:05:02,000
+Và về cơ bản, điều đó có nghĩa là khi bạn nhấp
+
+113
+00:05:02,000 --> 00:05:06,000
+qua tiếp theo là bạn đặt tên cho Kết nối dịch vụ
+
+114
+00:05:06,000 --> 00:05:09,000
+và bạn chỉ định đăng ký.
+
+115
+00:05:09,000 --> 00:05:11,000
+Sau khi bạn đã chọn đăng ký
+
+116
+00:05:11,000 --> 00:05:12,000
+bạn sẽ chọn nhóm tài nguyên.
+
+117
+00:05:12,000 --> 00:05:15,000
+Vì vậy, bạn sẽ chọn từ có thể
+
+118
+00:05:15,000 --> 00:05:17,000
+nhiều nhóm tài nguyên, bất cứ nơi nào ứng dụng web
+
+119
+00:05:17,000 --> 00:05:19,000
+mà bạn đã cấu hình cư trú.
+
+120
+00:05:19,000 --> 00:05:20,000
+Và sau đó điều quan trọng là
+
+121
+00:05:20,000 --> 00:05:23,000
+bạn sẽ đặt tên cho Kết nối dịch vụ.
+
+122
+00:05:23,000 --> 00:05:25,000
+Vì vậy, bạn sẽ cần ghi nhớ tên đó
+
+123
+00:05:25,000 --> 00:05:28,000
+vì bạn sẽ sử dụng nó khi xây dựng tệp YAML.
+
+124
+00:05:28,000 --> 00:05:30,000
+Vì vậy, tôi sẽ đóng cái này
+
+125
+00:05:30,000 --> 00:05:33,000
+vì tôi đã có kết nối được cấu hình
+
+126
+00:05:33,000 --> 00:05:35,000
+mà tôi sẽ sử dụng.
+
+127
+00:05:35,000 --> 00:05:38,000
+Điều đó sẽ cho phép tôi có được bản dựng mà tôi sử dụng
+
+128
+00:05:38,000 --> 00:05:43,000
+trong Azure DevOps và đưa nó sang Microsoft Azure.
+
+129
+00:05:43,000 --> 00:05:46,000
+Bây giờ, khi nói đến việc thực sự tạo quy trình,
+
+130
+00:05:46,000 --> 00:05:49,000
+tôi sẽ quay lại các quy trình
+
+131
+00:05:49,000 --> 00:05:50,000
+và nhấp vào các quy trình ở đây.
+
+132
+00:05:50,000 --> 00:05:53,000
+Mặc dù điều này cuối cùng sẽ là một quy trình phát hành
+
+133
+00:05:53,000 --> 00:05:54,000
+tôi sẽ xây dựng toàn bộ mọi thứ
+
+134
+00:05:54,000 --> 00:05:57,000
+cùng một lúc bằng cách nhấp vào các quy trình.
+
+135
+00:05:57,000 --> 00:06:00,000
+Vì vậy, tôi sẽ nhấp vào Quy trình mới ở đây để bắt đầu.
+
+136
+00:06:00,000 --> 00:06:03,000
+Mã sẽ nằm trong Azure Repos git.
+
+137
+00:06:03,000 --> 00:06:06,000
+Chúng ta biết mã nào sẽ được phát hành vào lúc này.
+
+138
+00:06:06,000 --> 00:06:07,000
+Flattress như một ông chủ.
+
+139
+00:06:07,000 --> 00:06:10,000
+Bây giờ đây sẽ là một ứng dụng node JS,
+
+140
+00:06:10,000 --> 00:06:14,000
+và thực sự, bạn có thể chọn một trong hai cái trên cùng ở đây
+
+141
+00:06:14,000 --> 00:06:15,000
+vì bạn sẽ kết thúc bằng
+
+142
+00:06:15,000 --> 00:06:19,000
+việc thay thế quy trình YAML đã được tạo.
+
+143
+00:06:19,000 --> 00:06:24,000
+Vì vậy, Microsoft sẽ đề xuất điều này làm quy trình Xây dựng
+
+144
+00:06:24,000 --> 00:06:26,000
+nhưng thay vào đó bạn sẽ sử dụng cái này
+
+145
+00:06:26,000 --> 00:06:31,000
+và tôi sẽ để lại cái này, tất nhiên, đính kèm với bài học này.
+
+146
+00:06:31,000 --> 00:06:33,000
+Và tất cả những gì bạn phải làm là chọn mọi thứ
+
+147
+00:06:33,000 --> 00:06:37,000
+rồi sao chép rồi dán nó.
+
+148
+00:06:37,000 --> 00:06:39,000
+Vậy là xong.
+
+149
+00:06:39,000 --> 00:06:42,000
+Bây giờ, khi mã này được dán vào tệp YAML của bạn,
+
+150
+00:06:42,000 --> 00:06:44,000
+quay trở lại đầu và bạn sẽ nhận thấy
+
+151
+00:06:44,000 --> 00:06:46,000
+rằng phần trên giống nhau.
+
+152
+00:06:46,000 --> 00:06:48,000
+Các biến là những gì bạn sẽ thay đổi.
+
+153
+00:06:48,000 --> 00:06:51,000
+Bạn sẽ thay đổi điều này thành tên kết nối dịch vụ của bạn
+
+154
+00:06:51,000 --> 00:06:54,000
+ứng dụng Lennox của bạn, nhóm tài nguyên Azure của bạn
+
+155
+00:06:54,000 --> 00:06:56,000
+và sau đó cái này và cái kia sẽ giống nhau.
+
+156
+00:06:56,000 --> 00:06:57,000
+Tên ứng dụng web
+
+157
+00:06:57,000 --> 00:06:59,000
+và tên môi trường sẽ giống nhau.
+
+158
+00:06:59,000 --> 00:07:01,000
+Bạn sẽ thực hiện bốn lần chỉnh sửa đó.
+
+159
+00:07:01,000 --> 00:07:03,000
+Và sau đó tôi cũng sẽ nói về
+
+160
+00:07:03,000 --> 00:07:06,000
+những gì đang diễn ra trong tệp YAML này.
+
+161
+00:07:06,000 --> 00:07:09,000
+Vì vậy, một khi bốn biến đó được đặt
+
+162
+00:07:09,000 --> 00:07:11,000
+hãy cùng xem xét những gì đang diễn ra.
+
+163
+00:07:11,000 --> 00:07:13,000
+Tệp YAML đang cho chúng ta biết phải làm gì
+
+164
+00:07:13,000 --> 00:07:15,000
+hoặc nói với DevOps phải làm gì?
+
+165
+00:07:15,000 --> 00:07:19,000
+Một trong những điều đáng kể mà nó nói ở đây là điều này,
+
+166
+00:07:19,000 --> 00:07:20,000
+lệnh này ở đây là đáng kể
+
+167
+00:07:20,000 --> 00:07:24,000
+vì nó đang thực hiện việc xây dựng trong quá trình triển khai.
+
+168
+00:07:24,000 --> 00:07:27,000
+Vì vậy, cài đặt ứng dụng này được gọi là một cờ.
+
+169
+00:07:27,000 --> 00:07:31,000
+Nó được công nhận là một cài đặt ứng dụng trong Azure.
+
+170
+00:07:31,000 --> 00:07:33,000
+Vì vậy, điều này, một lần nữa, là đáng kể.
+
+171
+00:07:33,000 --> 00:07:35,000
+Nó sẽ đặc trưng cho bản dựng này
+
+172
+00:07:35,000 --> 00:07:37,000
+mặc dù nó có thể ảnh hưởng đến một số kho lưu trữ
+
+173
+00:07:37,000 --> 00:07:39,000
+mà bạn có thể đang làm việc.
+
+174
+00:07:39,000 --> 00:07:43,000
+Nhưng về cơ bản, nó nói là hãy chờ việc tạo
+
+175
+00:07:43,000 --> 00:07:45,000
+ứng dụng thực tế, bản dựng của ứng dụng
+
+176
+00:07:45,000 --> 00:07:50,000
+cho đến khi tất cả mã được chuyển đến đích của nó.
+
+177
+00:07:50,000 --> 00:07:52,000
+Vì vậy, bây giờ đây là phần chúng ta đang xây dựng
+
+178
+00:07:52,000 --> 00:07:53,000
+chúng ta chỉ lấy tất cả mã
+
+179
+00:07:53,000 --> 00:07:55,000
+chúng ta đang đóng gói nó vào một tệp .zip lớn.
+
+180
+00:07:55,000 --> 00:07:57,000
+Bây giờ chúng ta đang lấy tệp .zip đó
+
+181
+00:07:57,000 --> 00:08:01,000
+và chúng ta đang đặt nó vào vị trí đích của mình.
+
+182
+00:08:01,000 --> 00:08:03,000
+Vì vậy, có đích đến
+
+183
+00:08:03,000 --> 00:08:06,000
+có biến mà chúng ta đã nhập ở đây
+
+184
+00:08:06,000 --> 00:08:08,000
+và chúng ta chỉ lấy tệp .zip đó
+
+185
+00:08:08,000 --> 00:08:11,000
+và chúng ta đang đưa nó đến ứng dụng web Azure của mình.
+
+186
+00:08:11,000 --> 00:08:14,000
+Và sau đó chúng ta đang xây dựng ứng dụng web.
+
+187
+00:08:14,000 --> 00:08:19,000
+Đó là những gì đang xảy ra với tệp YAML này.
+
+188
+00:08:19,000 --> 00:08:20,000
+Và khi bạn sẵn sàng, hãy tiếp tục
+
+189
+00:08:20,000 --> 00:08:23,000
+và nhấp vào Lưu và Chạy Thông báo cam kết.
+
+190
+00:08:23,000 --> 00:08:25,000
+Nếu bạn muốn, bạn có thể chỉnh sửa nó nếu muốn.
+
+191
+00:08:25,000 --> 00:08:26,000
+Tôi sẽ không làm vậy
+
+192
+00:08:26,000 --> 00:08:29,000
+nhưng bây giờ tôi sẽ nhấp vào Lưu và Chạy.
+
+193
+00:08:29,000 --> 00:08:32,000
+Bây giờ, trước khi tôi kết thúc, điều đáng chú ý là
+
+194
+00:08:32,000 --> 00:08:36,000
+bạn có giai đoạn lưu trữ và giai đoạn triển khai.
+
+195
+00:08:36,000 --> 00:08:39,000
+Vì vậy, về cơ bản bạn có bản dựng
+
+196
+00:08:39,000 --> 00:08:42,000
+và việc phát hành kết hợp vào một tệp YAML.
+
+197
+00:08:42,000 --> 00:08:46,000
+Và đó là lý do tại sao tôi nghĩ Microsoft đã ngừng
+
+198
+00:08:46,000 --> 00:08:49,000
+có một quy trình xây dựng và một quy trình phát hành
+
+199
+00:08:49,000 --> 00:08:52,000
+là các đối tượng riêng biệt vì đôi khi bạn có thể chỉ
+
+200
+00:08:52,000 --> 00:08:56,000
+tạo một tệp YAML duy nhất xác định mọi thứ.
+
+201
+00:08:56,000 --> 00:08:57,000
+Được rồi, vậy thì việc này sẽ mất vài phút
+
+202
+00:08:57,000 --> 00:09:01,000
+và chúng ta sẽ quay lại với phần tóm tắt nhanh trong bài học tiếp theo.

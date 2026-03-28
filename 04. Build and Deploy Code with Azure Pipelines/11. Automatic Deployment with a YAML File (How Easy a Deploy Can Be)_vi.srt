@@ -1,0 +1,547 @@
+1
+00:00:00,000 --> 00:00:01,000
+: Vì vậy, chúng ta đã xem một ví dụ
+
+2
+00:00:01,000 --> 00:00:03,000
+cần một chút tinh chỉnh mã
+
+3
+00:00:03,000 --> 00:00:05,000
+trước khi chúng ta có thể triển khai,
+
+4
+00:00:05,000 --> 00:00:07,000
+và điều đó sẽ xảy ra trong nhiều trường hợp,
+
+5
+00:00:07,000 --> 00:00:11,000
+nhưng sau đó một số lần triển khai của bạn có thể diễn ra suôn sẻ
+
+6
+00:00:11,000 --> 00:00:13,000
+như tôi sắp cho bạn thấy.
+
+7
+00:00:13,000 --> 00:00:14,000
+Vì vậy, để bắt đầu điều này,
+
+8
+00:00:14,000 --> 00:00:16,000
+tôi sẽ mở một trình duyệt web,
+
+9
+00:00:16,000 --> 00:00:19,000
+và tôi sẽ mở một trình duyệt web trên nền tảng Macintosh,
+
+10
+00:00:19,000 --> 00:00:22,000
+vì tất nhiên, chúng ta đang xử lý mã
+
+11
+00:00:22,000 --> 00:00:24,000
+có nguồn gốc từ đám mây, nó được quản lý trên đám mây,
+
+12
+00:00:24,000 --> 00:00:26,000
+và sau đó nó sẽ được triển khai lên đám mây.
+
+13
+00:00:26,000 --> 00:00:29,000
+Vì vậy, thứ tôi muốn triển khai ở đây,
+
+14
+00:00:29,000 --> 00:00:31,000
+ứng dụng tôi muốn triển khai là ứng dụng này đây
+
+15
+00:00:31,000 --> 00:00:34,000
+mà bạn có thể tìm thấy trên GitHub, đó là một kho lưu trữ công khai,
+
+16
+00:00:34,000 --> 00:00:37,000
+và nó có tên là Dual Axis Illusion.
+
+17
+00:00:37,000 --> 00:00:41,000
+Nếu bạn tò mò, bạn có thể tìm kiếm nhanh trên Google về điều này,
+
+18
+00:00:41,000 --> 00:00:44,000
+và đây chỉ là một chút mã
+
+19
+00:00:44,000 --> 00:00:45,000
+đã giành giải Ảo ảnh của Năm.
+
+20
+00:00:45,000 --> 00:00:48,000
+Thực tế, nó ghi ngay ở đây trong tệp Read Me,
+
+21
+00:00:48,000 --> 00:00:49,000
+vì vậy rất đáng đọc
+
+22
+00:00:49,000 --> 00:00:54,000
+và nó thực sự là một ảo ảnh thị giác gây choáng ngợp,
+
+23
+00:00:54,000 --> 00:00:57,000
+nhưng nó rất dễ dàng để lấy và triển khai.
+
+24
+00:00:57,000 --> 00:01:02,000
+Vì vậy, tất cả những gì tôi đã làm bây giờ là tạo một bản fork của cái này,
+
+25
+00:01:02,000 --> 00:01:06,000
+và sau đó tôi đã tạo bản fork đó, giờ nó nằm trong kho lưu trữ GitHub của tôi.
+
+26
+00:01:06,000 --> 00:01:08,000
+Và để bạn biết phải làm gì từ đây,
+
+27
+00:01:08,000 --> 00:01:12,000
+bạn có thể đi tới Clone hoặc Download, lấy URL này,
+
+28
+00:01:12,000 --> 00:01:15,000
+và sau đó truy cập Azure DevOps,
+
+29
+00:01:15,000 --> 00:01:19,000
+và sau đó trong bất kỳ dự án nào bạn đã thiết lập trước đó,
+
+30
+00:01:19,000 --> 00:01:23,000
+bạn sẽ có thể truy cập Your Repos, Create a New Repo,
+
+31
+00:01:23,000 --> 00:01:26,000
+vì vậy bạn có thể tạo một kho lưu trữ mới ở đây, điều mà tôi đã làm,
+
+32
+00:01:26,000 --> 00:01:28,000
+tôi gọi nó là Brian's Mindblower,
+
+33
+00:01:28,000 --> 00:01:31,000
+đây, tất nhiên, là lời tri ân "Rick and Morty."
+
+34
+00:01:31,000 --> 00:01:33,000
+Nếu bạn chưa quen với "Rick and Morty," nhân tiện,
+
+35
+00:01:33,000 --> 00:01:37,000
+tôi khuyên bạn nên dừng những gì bạn đang làm ngay tại đây
+
+36
+00:01:37,000 --> 00:01:41,000
+và xem hết tất cả bốn mùa của "Rick and Morty."
+
+37
+00:01:41,000 --> 00:01:45,000
+Đây là điều có lẽ quan trọng hơn
+
+38
+00:01:45,000 --> 00:01:48,000
+so với việc tìm hiểu về Azure DevOps,
+
+39
+00:01:48,000 --> 00:01:50,000
+đó là xem lại "Rick and Morty."
+
+40
+00:01:50,000 --> 00:01:52,000
+Vì vậy, bạn đã có một kho lưu trữ mới,
+
+41
+00:01:52,000 --> 00:01:55,000
+và tất nhiên, khi tôi thiết lập kho lưu trữ mới,
+
+42
+00:01:55,000 --> 00:01:57,000
+điều mà bạn đã biết cách làm,
+
+43
+00:01:57,000 --> 00:02:00,000
+tôi sẽ bắt đầu với một kho lưu trữ mã trống,
+
+44
+00:02:00,000 --> 00:02:02,000
+và sau đó tôi sẽ nhập kho lưu trữ đó,
+
+45
+00:02:02,000 --> 00:02:04,000
+đó sẽ là một kho lưu trữ Git,
+
+46
+00:02:04,000 --> 00:02:09,000
+và sau đó tất cả những gì tôi sẽ làm là sao chép và dán URL
+
+47
+00:02:09,000 --> 00:02:10,000
+mà tôi sẽ lấy từ đó.
+
+48
+00:02:10,000 --> 00:02:12,000
+Vì vậy, tôi sẽ nhấp vào Import,
+
+49
+00:02:12,000 --> 00:02:16,000
+sau khi Azure DevOps hoàn tất việc nhập kho lưu trữ,
+
+50
+00:02:16,000 --> 00:02:18,000
+bạn sẽ sẵn sàng thiết lập bản dựng.
+
+51
+00:02:18,000 --> 00:02:20,000
+Vì vậy, bạn có thể nhấp vào Set Up Build,
+
+52
+00:02:20,000 --> 00:02:23,000
+bạn có thể làm điều này, bạn có thể khởi tạo điều này từ Pipelines,
+
+53
+00:02:23,000 --> 00:02:25,000
+Builds, và Create A New Build,
+
+54
+00:02:25,000 --> 00:02:28,000
+nhưng nút đó chỉ giúp bạn thực hiện quy trình nhanh hơn.
+
+55
+00:02:28,000 --> 00:02:29,000
+Và đây rồi,
+
+56
+00:02:29,000 --> 00:02:33,000
+nơi Azure DevOps đang xem xét mã
+
+57
+00:02:33,000 --> 00:02:36,000
+và nó nói, "Đây là nơi chúng tôi nghĩ bạn nên bắt đầu,
+
+58
+00:02:36,000 --> 00:02:37,000
+"đây là điểm khởi đầu
+
+59
+00:02:37,000 --> 00:02:39,000
+"để cấu hình quy trình xây dựng của bạn."
+
+60
+00:02:39,000 --> 00:02:41,000
+Vì vậy, bạn có một trình tạo quy trình khởi đầu được cung cấp,
+
+61
+00:02:41,000 --> 00:02:44,000
+một Azure Pipeline hiện có với tệp YAML,
+
+62
+00:02:44,000 --> 00:02:47,000
+nhưng tệp YAML sẽ được tạo tự động
+
+63
+00:02:47,000 --> 00:02:52,000
+nếu tôi chọn tùy chọn đầu tiên, HTML 5 Deploy.
+
+64
+00:02:52,000 --> 00:02:54,000
+Vì vậy, đây là công việc xây dựng,
+
+65
+00:02:54,000 --> 00:02:57,000
+nó tạo ra tệp YAML của Azure Pipeline
+
+66
+00:02:57,000 --> 00:03:00,000
+sẽ được liên kết với kho lưu trữ này,
+
+67
+00:03:00,000 --> 00:03:04,000
+nó sẽ chứa cấu hình cho công việc xây dựng,
+
+68
+00:03:04,000 --> 00:03:06,000
+và sau đó chúng ta chỉ cần Lưu và Chạy.
+
+69
+00:03:06,000 --> 00:03:09,000
+Vì vậy, từ đây, tôi có thể chỉnh sửa thông báo commit,
+
+70
+00:03:09,000 --> 00:03:10,000
+tôi chắc chắn không cần phải làm vậy,
+
+71
+00:03:10,000 --> 00:03:15,000
+nhưng tôi chỉ đặt là Mindblower Azure Pipeline,
+
+72
+00:03:15,000 --> 00:03:17,000
+và Lưu và Chạy.
+
+73
+00:03:17,000 --> 00:03:20,000
+Và sau đó như bạn sẽ thấy, nó sẽ không mất nhiều thời gian,
+
+74
+00:03:20,000 --> 00:03:22,000
+nhưng công việc đã được chuẩn bị, khởi tạo,
+
+75
+00:03:22,000 --> 00:03:25,000
+mã đã được lấy ra, các tệp đã được lưu trữ,
+
+76
+00:03:25,000 --> 00:03:28,000
+và sau đó công việc đã được hoàn tất.
+
+77
+00:03:28,000 --> 00:03:29,000
+Vì vậy, bây giờ nếu bạn tò mò,
+
+78
+00:03:29,000 --> 00:03:33,000
+bạn có thể kiểm tra thành phần đã được tạo,
+
+79
+00:03:33,000 --> 00:03:36,000
+hoặc bạn có thể chỉ cần thực hiện bản dựng này và phát hành bản dựng này,
+
+80
+00:03:36,000 --> 00:03:40,000
+và sau đó bạn sẽ ở trong Pipelines releases,
+
+81
+00:03:40,000 --> 00:03:42,000
+và bạn có thể thấy rằng thành phần
+
+82
+00:03:42,000 --> 00:03:43,000
+sẽ được triển khai
+
+83
+00:03:43,000 --> 00:03:45,000
+là những gì bạn vừa tạo,
+
+84
+00:03:45,000 --> 00:03:48,000
+ở đây, trong trường hợp này, Brian Mindblower.
+
+85
+00:03:48,000 --> 00:03:51,000
+Vì vậy, tôi sẽ chọn Azure App Service Deploy ở đây.
+
+86
+00:03:53,000 --> 00:03:54,000
+Bây giờ giai đoạn phát hành,
+
+87
+00:03:54,000 --> 00:03:56,000
+tất nhiên, chỉ có một tên mà bạn có thể thay đổi,
+
+88
+00:03:56,000 --> 00:03:58,000
+đây là phần quan trọng,
+
+89
+00:03:58,000 --> 00:04:03,000
+và tất cả những gì tôi thực sự phải làm bây giờ là hướng thành phần này
+
+90
+00:04:03,000 --> 00:04:06,000
+từ công việc xây dựng, chỉ cần hướng nó đến một nơi nào đó
+
+91
+00:04:06,000 --> 00:04:08,000
+trên đám mây trong Azure,
+
+92
+00:04:08,000 --> 00:04:12,000
+vì vậy tôi chỉ cần hướng nó đến đăng ký Azure.
+
+93
+00:04:12,000 --> 00:04:15,000
+Bây giờ, sau khi cấu hình xong, tôi sẽ chọn loại ứng dụng.
+
+94
+00:04:15,000 --> 00:04:18,000
+Trong trường hợp này, bạn có thể nhớ lại tham chiếu
+
+95
+00:04:18,000 --> 00:04:23,000
+đến một bản dựng Linux khi chúng ta tạo tệp YAML
+
+96
+00:04:23,000 --> 00:04:26,000
+hoặc khi tệp YAML đó được tạo bởi DevOps,
+
+97
+00:04:26,000 --> 00:04:28,000
+chúng ta không tự tạo nó ở đây.
+
+98
+00:04:28,000 --> 00:04:29,000
+Nó sẽ hoạt động trên cả hai.
+
+99
+00:04:29,000 --> 00:04:31,000
+và sau đó đây là phần duy nhất
+
+100
+00:04:31,000 --> 00:04:34,000
+mà bạn sẽ cần một số loại cấu hình trước
+
+101
+00:04:34,000 --> 00:04:36,000
+để chuyển sang Azure
+
+102
+00:04:36,000 --> 00:04:40,000
+và thiết lập một dịch vụ ứng dụng sẽ lưu trữ mã của bạn.
+
+103
+00:04:40,000 --> 00:04:41,000
+Và trong trường hợp này,
+
+104
+00:04:41,000 --> 00:04:43,000
+tôi đã tạo một dịch vụ ứng dụng ảo ảnh quang học,
+
+105
+00:04:43,000 --> 00:04:45,000
+là một dịch vụ ứng dụng Linux.
+
+106
+00:04:45,000 --> 00:04:49,000
+Vì vậy, tôi sẽ nhấp vào Lưu, tôi sẽ nhấp vào OK,
+
+107
+00:04:49,000 --> 00:04:52,000
+và bây giờ tôi đã sẵn sàng để tạo bản phát hành.
+
+108
+00:04:52,000 --> 00:04:53,000
+Vì vậy, tôi sẽ tạo bản phát hành,
+
+109
+00:04:53,000 --> 00:04:55,000
+tôi sẽ nhấp vào Tạo,
+
+110
+00:04:56,000 --> 00:04:57,000
+và thế là xong.
+
+111
+00:04:57,000 --> 00:05:00,000
+Tôi có thể xem tiến trình của bản phát hành
+
+112
+00:05:00,000 --> 00:05:03,000
+bằng cách nhấp vào siêu liên kết như bạn đã thấy,
+
+113
+00:05:03,000 --> 00:05:05,000
+và nhấp vào Đang tiến hành,
+
+114
+00:05:05,000 --> 00:05:08,000
+và bây giờ tác vụ đang được khởi tạo,
+
+115
+00:05:08,000 --> 00:05:10,000
+tạo phẩm đang được tải xuống,
+
+116
+00:05:10,000 --> 00:05:13,000
+và bây giờ mọi thứ đang được triển khai.
+
+117
+00:05:13,000 --> 00:05:16,000
+Vì vậy, như bạn có thể thấy, điều này không mất nhiều thời gian,
+
+118
+00:05:16,000 --> 00:05:18,000
+vì không có quá nhiều mã để triển khai.
+
+119
+00:05:18,000 --> 00:05:22,000
+Tôi có thể vào đây để xem các tệp nhật ký,
+
+120
+00:05:22,000 --> 00:05:26,000
+và đó là một trong những cách tôi có thể theo dõi liên kết này.
+
+121
+00:05:26,000 --> 00:05:29,000
+Đây là nơi ứng dụng được triển khai tới,
+
+122
+00:05:29,000 --> 00:05:31,000
+vì vậy trong trường hợp này, Nhấn Command và nhấp,
+
+123
+00:05:31,000 --> 00:05:34,000
+và đây là ứng dụng
+
+124
+00:05:34,000 --> 00:05:38,000
+hiện đang được lưu trữ tại azurewebsites.net.
+
+125
+00:05:38,000 --> 00:05:39,000
+Vì vậy, đó là tất cả.
+
+126
+00:05:39,000 --> 00:05:40,000
+Nó đơn giản như vậy.
+
+127
+00:05:40,000 --> 00:05:43,000
+Từ đầu đến cuối khoảng năm đến sáu phút,
+
+128
+00:05:43,000 --> 00:05:45,000
+và có lẽ còn chậm hơn do
+
+129
+00:05:45,000 --> 00:05:48,000
+tôi đã giải thích trong khi làm.
+
+130
+00:05:48,000 --> 00:05:49,000
+Phần khó, tất nhiên,
+
+131
+00:05:49,000 --> 00:05:54,000
+là viết một đoạn mã tuyệt vời
+
+132
+00:05:54,000 --> 00:05:56,000
+giống như ảo ảnh quang học này mà bạn vừa triển khai
+
+133
+00:05:56,000 --> 00:05:58,000
+nếu bạn đang theo dõi.
+
+134
+00:05:58,000 --> 00:06:00,000
+Luôn sẵn sàng trả lời bất kỳ câu hỏi nào bạn có,
+
+135
+00:06:00,000 --> 00:06:03,000
+và nếu bạn có bất kỳ đề xuất hoặc ý tưởng nào
+
+136
+00:06:03,000 --> 00:06:06,000
+về các ứng dụng khác mà chúng ta có thể nhanh chóng trình diễn
+
+137
+00:06:06,000 --> 00:06:10,000
+với DevOps trong Azure, thì vui lòng cho chúng tôi biết.

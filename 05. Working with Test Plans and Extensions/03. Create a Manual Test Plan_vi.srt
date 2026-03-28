@@ -1,0 +1,495 @@
+1
+00:00:00,000 --> 00:00:02,000
+: (âm thanh vút qua)
+
+2
+00:00:02,000 --> 00:00:04,000
+Vì vậy, chúng ta đã đề cập ngay từ đầu
+
+3
+00:00:04,000 --> 00:00:07,000
+rằng DevOps không bao gồm kế hoạch kiểm thử,
+
+4
+00:00:07,000 --> 00:00:08,000
+mặc dù có một nút kế hoạch kiểm thử
+
+5
+00:00:08,000 --> 00:00:10,000
+ở đây, phía bên trái.
+
+6
+00:00:10,000 --> 00:00:11,000
+Bạn phải có một gói đăng ký
+
+7
+00:00:11,000 --> 00:00:13,000
+để chạy một số bài kiểm thử tự động
+
+8
+00:00:13,000 --> 00:00:16,000
+mà Azure DevOps cung cấp.
+
+9
+00:00:16,000 --> 00:00:18,000
+Để bắt đầu với điều đó, bạn có thể thử nghiệm
+
+10
+00:00:18,000 --> 00:00:21,000
+với gói đăng ký dùng thử 30 ngày.
+
+11
+00:00:21,000 --> 00:00:24,000
+Và để làm điều đó, bạn không muốn vào cài đặt dự án,
+
+12
+00:00:24,000 --> 00:00:27,000
+mà thay vào đó, hãy điều hướng đến tổ chức của bạn.
+
+13
+00:00:27,000 --> 00:00:30,000
+Và sau đó điều hướng đến cài đặt tổ chức của bạn, ở đây.
+
+14
+00:00:30,000 --> 00:00:33,000
+Bây giờ tôi đang ở trang cài đặt tổ chức
+
+15
+00:00:33,000 --> 00:00:36,000
+và tôi muốn nhấp vào "Billing" (Thanh toán),
+
+16
+00:00:36,000 --> 00:00:38,000
+và sau đó về cuối trang này,
+
+17
+00:00:38,000 --> 00:00:39,000
+đây là nơi có các mục "Boards" (Bảng), "Repos" (Kho lưu trữ),
+
+18
+00:00:39,000 --> 00:00:41,000
+và "Test Plan" (Kế hoạch kiểm thử).
+
+19
+00:00:41,000 --> 00:00:43,000
+Và bạn có thể thấy rằng "Basic Plus Test Plans" (Các kế hoạch kiểm thử Cơ bản Cộng thêm)
+
+20
+00:00:43,000 --> 00:00:47,000
+Bạn thấy rằng các kế hoạch kiểm thử không được bật theo mặc định.
+
+21
+00:00:47,000 --> 00:00:50,000
+Vì vậy, để bật nó, bạn có thể bắt đầu dùng thử miễn phí.
+
+22
+00:00:50,000 --> 00:00:52,000
+Vì vậy, việc đăng ký các kế hoạch kiểm thử
+
+23
+00:00:52,000 --> 00:00:54,000
+đưa ra chủ đề về
+
+24
+00:00:54,000 --> 00:00:57,000
+"Ai sẽ là người thực hiện việc kiểm thử phần mềm của bạn?"
+
+25
+00:00:57,000 --> 00:00:59,000
+Trong nhiều nhóm triển khai lớn,
+
+26
+00:00:59,000 --> 00:01:02,000
+bạn có thể có những nhân viên QA chuyên trách, những người sẽ
+
+27
+00:01:02,000 --> 00:01:05,000
+chạy các bài kiểm thử phần mềm của bạn hoặc ít nhất là
+
+28
+00:01:05,000 --> 00:01:08,000
+cấu hình và báo cáo về các bài kiểm thử phần mềm đó.
+
+29
+00:01:08,000 --> 00:01:09,000
+Tương tự,
+
+30
+00:01:09,000 --> 00:01:11,000
+bạn có thể có những nhân viên quản lý dự án chuyên trách
+
+31
+00:01:11,000 --> 00:01:13,000
+của một nhóm phát triển, những người có thể vào
+
+32
+00:01:13,000 --> 00:01:17,000
+Azure DevOps và chỉ sử dụng chức năng bảng.
+
+33
+00:01:17,000 --> 00:01:20,000
+Bạn có thể có các nhóm phát triển và một số thành viên trong số đó
+
+34
+00:01:20,000 --> 00:01:21,000
+chỉ sử dụng kho lưu trữ hoặc chỉ sử dụng các đường ống.
+
+35
+00:01:21,000 --> 00:01:26,000
+Vì vậy, đây là một trong những hạng mục nằm
+
+36
+00:01:26,000 --> 00:01:28,000
+dưới sự bảo trợ của DevOps mà thực sự
+
+37
+00:01:28,000 --> 00:01:31,000
+là một lĩnh vực chuyên môn.
+
+38
+00:01:31,000 --> 00:01:34,000
+Vì vậy, trong mọi trường hợp, để bắt đầu với bản dùng thử miễn phí đó
+
+39
+00:01:34,000 --> 00:01:36,000
+tất cả những gì bạn phải làm là nhấp vào nút và sau đó tất cả
+
+40
+00:01:36,000 --> 00:01:41,000
+người dùng cơ bản của bạn sẽ có thể tạo một kế hoạch kiểm thử
+
+41
+00:01:41,000 --> 00:01:43,000
+và sau đó chạy kế hoạch kiểm thử đó.
+
+42
+00:01:43,000 --> 00:01:45,000
+Vì vậy, bây giờ, với gói đăng ký đang hoạt động,
+
+43
+00:01:45,000 --> 00:01:48,000
+bạn sẽ có thể chuyển sang một trong các dự án của mình,
+
+44
+00:01:48,000 --> 00:01:51,000
+và trong các dự án, dưới mục "Test Plans" (Kế hoạch kiểm thử),
+
+45
+00:01:51,000 --> 00:01:53,000
+bạn sẽ có thể điều hướng các kế hoạch kiểm thử
+
+46
+00:01:53,000 --> 00:01:55,000
+và sau đó nút này sẽ được bật.
+
+47
+00:01:55,000 --> 00:01:57,000
+Nếu bạn không có gói đăng ký đang hoạt động
+
+48
+00:01:57,000 --> 00:01:59,000
+thì nút đó sẽ không có ở đó
+
+49
+00:01:59,000 --> 00:02:02,000
+để bạn tạo một kế hoạch kiểm thử mới.
+
+50
+00:02:02,000 --> 00:02:04,000
+Bây giờ, điều đó dẫn chúng ta đến một cuộc thảo luận nhỏ bên lề
+
+51
+00:02:04,000 --> 00:02:08,000
+về trường hợp kiểm thử, bộ kiểm thử và kế hoạch kiểm thử.
+
+52
+00:02:08,000 --> 00:02:10,000
+Và tôi đã liệt kê chúng theo hệ thống phân cấp của chúng.
+
+53
+00:02:10,000 --> 00:02:12,000
+Trường hợp kiểm thử là phần chi tiết nhất
+
+54
+00:02:12,000 --> 00:02:16,000
+trong việc tạo một bài kiểm thử trong Azure DevOps.
+
+55
+00:02:16,000 --> 00:02:20,000
+Đây là hạng mục được sử dụng để xác thực một phần riêng lẻ
+
+56
+00:02:20,000 --> 00:02:22,000
+của mã hoặc bản triển khai ứng dụng của bạn.
+
+57
+00:02:22,000 --> 00:02:24,000
+Khi bạn tạo một trường hợp kiểm thử,
+
+58
+00:02:24,000 --> 00:02:26,000
+nó sẽ được chứa trong một bộ kiểm thử.
+
+59
+00:02:26,000 --> 00:02:30,000
+Vì vậy, mỗi bộ kiểm thử sẽ chứa ít nhất một trường hợp kiểm thử.
+
+60
+00:02:30,000 --> 00:02:34,000
+Và các bộ kiểm thử được sử dụng để nhóm các trường hợp kiểm thử
+
+61
+00:02:34,000 --> 00:02:37,000
+thành các kịch bản kiểm thử riêng biệt.
+
+62
+00:02:37,000 --> 00:02:41,000
+Và sau đó, kế hoạch kiểm thử là bộ chứa bao trùm
+
+63
+00:02:41,000 --> 00:02:44,000
+có thể được sử dụng để nhóm các bộ kiểm thử
+
+64
+00:02:44,000 --> 00:02:47,000
+và các trường hợp kiểm thử riêng lẻ.
+
+65
+00:02:47,000 --> 00:02:50,000
+Vì vậy, với điều đó trong tâm trí, hãy xem kế hoạch kiểm thử mới của chúng ta
+
+66
+00:02:50,000 --> 00:02:54,000
+và hãy nhập một kế hoạch kiểm thử mới ở đây.
+
+67
+00:02:54,000 --> 00:02:57,000
+Và sau khi bạn đặt tên cho kế hoạch kiểm thử,
+
+68
+00:02:57,000 --> 00:02:59,000
+tôi đã sử dụng tên "Manual Test Plan" (Kế hoạch kiểm thử thủ công),
+
+69
+00:02:59,000 --> 00:03:01,000
+bạn sẽ có một đường dẫn khu vực để chọn
+
+70
+00:03:01,000 --> 00:03:04,000
+và thường thì điều đó sẽ ánh xạ tới dự án.
+
+71
+00:03:04,000 --> 00:03:07,000
+Và sau đó bạn có một vòng lặp, và điều đó có thể được ánh xạ
+
+72
+00:03:07,000 --> 00:03:11,000
+tới một sprint cụ thể có thể liên kết
+
+73
+00:03:11,000 --> 00:03:13,000
+với việc phát triển các tính năng nhất định
+
+74
+00:03:13,000 --> 00:03:17,000
+hoặc các câu chuyện người dùng mà nhóm phát triển của bạn đang làm việc.
+
+75
+00:03:17,000 --> 00:03:19,000
+Vì vậy, nó khá đơn giản để chỉ cần
+
+76
+00:03:19,000 --> 00:03:22,000
+đặt tên cho kế hoạch kiểm thử mới, và sau đó tạo nó.
+
+77
+00:03:22,000 --> 00:03:24,000
+Và một lần nữa, tất cả những gì bạn thực sự đang làm ở đây
+
+78
+00:03:24,000 --> 00:03:28,000
+là tạo bộ chứa chính cho các trường hợp kiểm thử của bạn
+
+79
+00:03:28,000 --> 00:03:30,000
+và sau đó có thể là bộ kiểm thử của bạn.
+
+80
+00:03:30,000 --> 00:03:32,000
+Lưu ý rằng sau khi bạn đặt tên cho bộ kiểm thử của mình
+
+81
+00:03:32,000 --> 00:03:34,000
+bạn sẽ được đưa đến trang "Execute" (Thực thi).
+
+82
+00:03:34,000 --> 00:03:37,000
+Nó ghi "Hãy sử dụng tab Define (Định nghĩa) trước."
+
+83
+00:03:37,000 --> 00:03:40,000
+DevOps của bạn đang nói với bạn gần như
+
+84
+00:03:40,000 --> 00:03:42,000
+chính xác những gì cần làm, hướng dẫn bạn
+
+85
+00:03:42,000 --> 00:03:44,000
+theo cách tương tự như khi bạn tạo
+
+86
+00:03:44,000 --> 00:03:45,000
+đường ống build và release của mình.
+
+87
+00:03:45,000 --> 00:03:49,000
+Vì vậy, tôi có thể vào "Define" (Định nghĩa) như đề xuất,
+
+88
+00:03:49,000 --> 00:03:51,000
+nhấp vào "New Test Case" (Trường hợp kiểm thử mới).
+
+89
+00:03:51,000 --> 00:03:53,000
+Và sau đó, nó trông rất giống
+
+90
+00:03:53,000 --> 00:03:56,000
+với việc thêm một công việc vào bảng.
+
+91
+00:03:56,000 --> 00:03:58,000
+Trên thực tế, đó thực sự là một trường hợp kiểm thử.
+
+92
+00:03:58,000 --> 00:04:01,000
+Nó là một loại công việc đặc biệt.
+
+93
+00:04:01,000 --> 00:04:03,000
+Vì vậy, tôi sẽ không làm bạn mất thời gian xem tôi gõ cái này.
+
+94
+00:04:03,000 --> 00:04:05,000
+Vì vậy, tôi vừa đặt tên cho trường hợp kiểm thử
+
+95
+00:04:05,000 --> 00:04:07,000
+"Validation of Initial Log-on Experience" (Xác thực Trải nghiệm Đăng nhập Ban đầu).
+
+96
+00:04:07,000 --> 00:04:10,000
+Và sau đó trong kịch bản kiểm thử thủ công này
+
+97
+00:04:10,000 --> 00:04:12,000
+tôi đã cấu hình hành động.
+
+98
+00:04:12,000 --> 00:04:14,000
+Tôi chưa cấu hình, tôi chỉ gõ vào,
+
+99
+00:04:14,000 --> 00:04:16,000
+và kết quả mong đợi,
+
+100
+00:04:16,000 --> 00:04:18,000
+vì bài kiểm thử này sẽ được chuyển giao
+
+101
+00:04:18,000 --> 00:04:22,000
+cho một kiểm thử viên phần mềm trong tổ chức.
+
+102
+00:04:22,000 --> 00:04:24,000
+Vì vậy, khi tôi xong, tôi sẽ nhấp vào "Lưu và Đóng",
+
+103
+00:04:24,000 --> 00:04:27,000
+và nó sẽ lưu trường hợp kiểm thử mới đó.
+
+104
+00:04:27,000 --> 00:04:30,000
+Và trường hợp kiểm thử là một phần của bộ kiểm thử này
+
+105
+00:04:30,000 --> 00:04:31,000
+được gọi là "Kế hoạch Kiểm thử Thủ công".
+
+106
+00:04:31,000 --> 00:04:34,000
+Và sau đó, phần có khả năng là cuối cùng của quy trình này
+
+107
+00:04:34,000 --> 00:04:37,000
+sẽ là lấy bộ kiểm thử của bạn,
+
+108
+00:04:37,000 --> 00:04:40,000
+và sau đó gán nó cho một kiểm thử viên.
+
+109
+00:04:40,000 --> 00:04:42,000
+Sau đó, bạn thực hiện điều đó bằng cách chuyển sang danh sách
+
+110
+00:04:42,000 --> 00:04:44,000
+các bộ kiểm thử mà bạn đã tạo.
+
+111
+00:04:44,000 --> 00:04:48,000
+Nhấp vào dấu ba chấm, hoặc menu dấu ba chấm,
+
+112
+00:04:48,000 --> 00:04:51,000
+và sau đó gán các kiểm thử viên để chạy tất cả các bài kiểm thử.
+
+113
+00:04:51,000 --> 00:04:52,000
+Vì vậy, khá đơn giản.
+
+114
+00:04:52,000 --> 00:04:55,000
+Tại đây, bạn có một hộp thoại nơi bạn có thể tìm kiếm người dùng của mình.
+
+115
+00:04:55,000 --> 00:04:58,000
+Bất kỳ ai được chọn ở đây, bạn có thể gửi email
+
+116
+00:04:58,000 --> 00:05:00,000
+và sau đó bạn có thể thấy chủ đề của email.
+
+117
+00:05:00,000 --> 00:05:03,000
+Nhấp vào "OK" để gửi nó đi.
+
+118
+00:05:03,000 --> 00:05:06,000
+Vì vậy, đó là một chuyến tham quan nhanh chóng về những gì mong đợi
+
+119
+00:05:06,000 --> 00:05:10,000
+nếu bạn chọn đăng ký Gói Kiểm thử Azure
+
+120
+00:05:10,000 --> 00:05:15,000
+và tích hợp nó vào các triển khai DevOps tổng thể của bạn.
+
+121
+00:05:15,000 --> 00:05:17,000
+Tất nhiên, có nhiều cách khác nhau
+
+122
+00:05:17,000 --> 00:05:20,000
+để kiểm thử mã mà bạn đang xây dựng
+
+123
+00:05:20,000 --> 00:05:22,000
+và các công cụ khác có thể được tích hợp
+
+124
+00:05:22,000 --> 00:05:27,000
+vào Azure DevOps cũng có quy trình kiểm thử riêng của chúng.

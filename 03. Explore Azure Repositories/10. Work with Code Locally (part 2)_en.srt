@@ -1,0 +1,360 @@
+1
+00:00:02,000 --> 00:00:05,000
+-: Now you will notice in VS Code
+
+2
+00:00:05,000 --> 00:00:10,000
+that this game repository also has a readme file.
+
+3
+00:00:10,000 --> 00:00:12,000
+So you can give this a click
+
+4
+00:00:12,000 --> 00:00:14,000
+or you can duplicate this same thing.
+
+5
+00:00:14,000 --> 00:00:17,000
+You can use just the single-file repository
+
+6
+00:00:17,000 --> 00:00:19,000
+that we dealt with earlier.
+
+7
+00:00:19,000 --> 00:00:20,000
+There, of course, are no right or wrong answers
+
+8
+00:00:20,000 --> 00:00:24,000
+as you explore what the possibilities are with Azure DevOps.
+
+9
+00:00:24,000 --> 00:00:27,000
+But I'm gonna click on the readme file here,
+
+10
+00:00:27,000 --> 00:00:29,000
+open it up in the editor,
+
+11
+00:00:29,000 --> 00:00:31,000
+and all I'll have to do is, with the File Explorer,
+
+12
+00:00:31,000 --> 00:00:33,000
+give it a click and I'll be able to go
+
+13
+00:00:33,000 --> 00:00:36,000
+to the right-hand side of VS Code and make an edit.
+
+14
+00:00:36,000 --> 00:00:38,000
+So I will just make a very simple change here.
+
+15
+00:00:38,000 --> 00:00:42,000
+And this is a test edit of the Flatris readme and by me.
+
+16
+00:00:42,000 --> 00:00:45,000
+And then I'm just gonna do Control + S
+
+17
+00:00:45,000 --> 00:00:47,000
+and I'm gonna do a save.
+
+18
+00:00:47,000 --> 00:00:48,000
+Now that I've done the save,
+
+19
+00:00:48,000 --> 00:00:50,000
+I've got this little indicator here.
+
+20
+00:00:50,000 --> 00:00:53,000
+Then this tells me this is my source control
+
+21
+00:00:53,000 --> 00:00:56,000
+and it's telling me that I have one pending change
+
+22
+00:00:56,000 --> 00:00:59,000
+that I've made to the files in this branch.
+
+23
+00:00:59,000 --> 00:01:00,000
+So to commit the changes,
+
+24
+00:01:00,000 --> 00:01:04,000
+I'm going to give source control a click.
+
+25
+00:01:04,000 --> 00:01:05,000
+I'm going to add a message.
+
+26
+00:01:05,000 --> 00:01:08,000
+Of course, when you're dealing with bigger repositories,
+
+27
+00:01:08,000 --> 00:01:10,000
+bigger changes in your code,
+
+28
+00:01:10,000 --> 00:01:12,000
+you might have lots of changes listed here.
+
+29
+00:01:12,000 --> 00:01:16,000
+But here is just a change to,
+
+30
+00:01:16,000 --> 00:01:19,000
+so now I'll just simply type change to readme.
+
+31
+00:01:19,000 --> 00:01:21,000
+Now that I have added a comment to my change,
+
+32
+00:01:21,000 --> 00:01:22,000
+I am ready to do the commit.
+
+33
+00:01:22,000 --> 00:01:26,000
+So I'll click on Commit and commit the change.
+
+34
+00:01:26,000 --> 00:01:31,000
+So now that that is done, I am ready to merge these changes
+
+35
+00:01:31,000 --> 00:01:35,000
+into Azure and sync those changes to the cloud.
+
+36
+00:01:35,000 --> 00:01:36,000
+And I can do that by clicking
+
+37
+00:01:36,000 --> 00:01:40,000
+on that little button right there, Publish Changes.
+
+38
+00:01:40,000 --> 00:01:42,000
+So now I click that,
+
+39
+00:01:42,000 --> 00:01:44,000
+the changes are synchronizing,
+
+40
+00:01:44,000 --> 00:01:47,000
+and then you may get this on the right-hand side
+
+41
+00:01:47,000 --> 00:01:50,000
+and it's just something that is asking to run git fetch,
+
+42
+00:01:50,000 --> 00:01:52,000
+which would kind of automate the process
+
+43
+00:01:52,000 --> 00:01:55,000
+of synchronizing any changes that you're making
+
+44
+00:01:55,000 --> 00:01:56,000
+to a particular branch.
+
+45
+00:01:56,000 --> 00:01:58,000
+So I'm gonna click on Ask Me Later.
+
+46
+00:01:58,000 --> 00:02:00,000
+And that's something that's kind of beyond the scope
+
+47
+00:02:00,000 --> 00:02:02,000
+of this lesson right here.
+
+48
+00:02:02,000 --> 00:02:04,000
+What we do want to check
+
+49
+00:02:04,000 --> 00:02:06,000
+are the effects of the change we just made
+
+50
+00:02:06,000 --> 00:02:09,000
+to the repo that we have stored in Azure DevOps.
+
+51
+00:02:09,000 --> 00:02:11,000
+And to do that, I am going to navigate
+
+52
+00:02:11,000 --> 00:02:14,000
+back over to my web browser
+
+53
+00:02:14,000 --> 00:02:15,000
+and I'm going to make sure
+
+54
+00:02:15,000 --> 00:02:18,000
+that I've got the repo of concern here,
+
+55
+00:02:18,000 --> 00:02:21,000
+this Flatris game that we're working on.
+
+56
+00:02:21,000 --> 00:02:23,000
+And I'm gonna refresh the page.
+
+57
+00:02:23,000 --> 00:02:26,000
+And when I refresh the page,
+
+58
+00:02:26,000 --> 00:02:28,000
+Azure is going to see
+
+59
+00:02:28,000 --> 00:02:31,000
+that a new change has been made to one of the files here.
+
+60
+00:02:31,000 --> 00:02:35,000
+So in fact, it says, you updated this branch here
+
+61
+00:02:35,000 --> 00:02:38,000
+and do I want to create a pull request?
+
+62
+00:02:38,000 --> 00:02:40,000
+So in fact, I do.
+
+63
+00:02:40,000 --> 00:02:42,000
+And I'm gonna create the pull request
+
+64
+00:02:42,000 --> 00:02:45,000
+and it's gonna be a change to the readme in the game.
+
+65
+00:02:47,000 --> 00:02:49,000
+So I'll go ahead and add this to the title here,
+
+66
+00:02:49,000 --> 00:02:52,000
+Change to the readme in the game here.
+
+67
+00:02:52,000 --> 00:02:54,000
+And I am creating this pull request
+
+68
+00:02:54,000 --> 00:02:57,000
+to merge these changes into that branch.
+
+69
+00:02:57,000 --> 00:02:59,000
+So I'll go ahead and click on Create.
+
+70
+00:02:59,000 --> 00:03:00,000
+And now let's say
+
+71
+00:03:00,000 --> 00:03:03,000
+that this does not need to be reviewed by anyone but me.
+
+72
+00:03:03,000 --> 00:03:04,000
+And in this case, it doesn't
+
+73
+00:03:04,000 --> 00:03:06,000
+because I'm the one who made the change.
+
+74
+00:03:06,000 --> 00:03:08,000
+I am ready to complete the merge.
+
+75
+00:03:08,000 --> 00:03:12,000
+So I'll complete the pull request, complete the merge.
+
+76
+00:03:12,000 --> 00:03:15,000
+And now to verify the work that we have just done,
+
+77
+00:03:15,000 --> 00:03:18,000
+let's go back over to files in the repo,
+
+78
+00:03:18,000 --> 00:03:20,000
+let's find that readme file,
+
+79
+00:03:20,000 --> 00:03:24,000
+and let's see, indeed, if those changes have been made.
+
+80
+00:03:24,000 --> 00:03:26,000
+So let's go to contents of the readme file.
+
+81
+00:03:26,000 --> 00:03:28,000
+And as you can see,
+
+82
+00:03:28,000 --> 00:03:31,000
+this is a test edit of the Flatris readme file.
+
+83
+00:03:31,000 --> 00:03:33,000
+So I've just pushed a change
+
+84
+00:03:33,000 --> 00:03:38,000
+of code into this Azure DevOps repository.
+
+85
+00:03:38,000 --> 00:03:41,000
+And in so doing, we've taken an important step
+
+86
+00:03:41,000 --> 00:03:45,000
+in how our repos are going to get updated
+
+87
+00:03:45,000 --> 00:03:46,000
+in a real-world environment
+
+88
+00:03:46,000 --> 00:03:49,000
+using an IDE that your developers are using
+
+89
+00:03:49,000 --> 00:03:51,000
+and then getting those changes published
+
+90
+00:03:51,000 --> 00:03:53,000
+to your DevOps repos.
+

@@ -1,0 +1,548 @@
+1
+00:00:00,000 --> 00:00:01,000
+-: So we've seen an example
+
+2
+00:00:01,000 --> 00:00:03,000
+that needs a little bit of a tweak to the code
+
+3
+00:00:03,000 --> 00:00:05,000
+before we can get it deployed,
+
+4
+00:00:05,000 --> 00:00:07,000
+and that will be the case in a lot of instances,
+
+5
+00:00:07,000 --> 00:00:11,000
+but then some of your deployments can go just as smoothly
+
+6
+00:00:11,000 --> 00:00:13,000
+as I'm about to show you.
+
+7
+00:00:13,000 --> 00:00:14,000
+So to start this out,
+
+8
+00:00:14,000 --> 00:00:16,000
+I will go ahead and open up a web browser,
+
+9
+00:00:16,000 --> 00:00:19,000
+and I'll open up a web browser on a Macintosh platform,
+
+10
+00:00:19,000 --> 00:00:22,000
+because of course, we're dealing with code
+
+11
+00:00:22,000 --> 00:00:24,000
+that originates in the cloud, it's managed in the cloud,
+
+12
+00:00:24,000 --> 00:00:26,000
+and then it will be deployed to the cloud.
+
+13
+00:00:26,000 --> 00:00:29,000
+So the thing that I want to deploy here,
+
+14
+00:00:29,000 --> 00:00:31,000
+the app I wanna deploy is this one here
+
+15
+00:00:31,000 --> 00:00:34,000
+that you can find on GitHub, it's a public repository,
+
+16
+00:00:34,000 --> 00:00:37,000
+and it's called Dual Axis Illusion.
+
+17
+00:00:37,000 --> 00:00:41,000
+If you're curious, you can do a quick Google search on this,
+
+18
+00:00:41,000 --> 00:00:44,000
+and this is just a little bit of code
+
+19
+00:00:44,000 --> 00:00:45,000
+that won the Illusion of the Year.
+
+20
+00:00:45,000 --> 00:00:48,000
+In fact, it says right here in the Read Me file,
+
+21
+00:00:48,000 --> 00:00:49,000
+so it's worth reading
+
+22
+00:00:49,000 --> 00:00:54,000
+and it's really kind of a mindblower of optical illusion,
+
+23
+00:00:54,000 --> 00:00:57,000
+but it's very simple to grab and then deploy.
+
+24
+00:00:57,000 --> 00:01:02,000
+So all I've done now is I have created a fork of this,
+
+25
+00:01:02,000 --> 00:01:06,000
+and then I've created that fork, it's now in my GitHub repo.
+
+26
+00:01:06,000 --> 00:01:08,000
+And so you know what to do from here,
+
+27
+00:01:08,000 --> 00:01:12,000
+you can go Clone or Download, grab this URL,
+
+28
+00:01:12,000 --> 00:01:15,000
+and then pop on over to Azure DevOps,
+
+29
+00:01:15,000 --> 00:01:19,000
+and then in any of your projects that you've set up already,
+
+30
+00:01:19,000 --> 00:01:23,000
+you will be able to go to Your Repos, Create a New Repo,
+
+31
+00:01:23,000 --> 00:01:26,000
+so you can do a new repository here, which I have done,
+
+32
+00:01:26,000 --> 00:01:28,000
+I called it Brian's Mindblower,
+
+33
+00:01:28,000 --> 00:01:31,000
+this is, of course, a shout out to "Rick and Morty."
+
+34
+00:01:31,000 --> 00:01:33,000
+If you're not familiar with "Rick and Morty," by the way,
+
+35
+00:01:33,000 --> 00:01:37,000
+I urge you to stop what you're doing right here
+
+36
+00:01:37,000 --> 00:01:41,000
+and get caught up on all four seasons of "Rick and Morty."
+
+37
+00:01:41,000 --> 00:01:45,000
+This is just something that is probably a higher priority
+
+38
+00:01:45,000 --> 00:01:48,000
+than learning about Azure DevOps,
+
+39
+00:01:48,000 --> 00:01:50,000
+catching up on "Rick and Morty."
+
+40
+00:01:50,000 --> 00:01:52,000
+So you've got a new repo,
+
+41
+00:01:52,000 --> 00:01:55,000
+and of course, as I set up the new repo,
+
+42
+00:01:55,000 --> 00:01:57,000
+which you know how to do,
+
+43
+00:01:57,000 --> 00:02:00,000
+I'm gonna start with an empty code repository,
+
+44
+00:02:00,000 --> 00:02:02,000
+and then I'm going to import that repository,
+
+45
+00:02:02,000 --> 00:02:04,000
+it's going to be a Git repository,
+
+46
+00:02:04,000 --> 00:02:09,000
+and then all I'll do is copy and paste the URL
+
+47
+00:02:09,000 --> 00:02:10,000
+where I'm gonna grab this from.
+
+48
+00:02:10,000 --> 00:02:12,000
+So I'll go ahead and click on Import,
+
+49
+00:02:12,000 --> 00:02:16,000
+once as your DevOps finishes the import of the repository,
+
+50
+00:02:16,000 --> 00:02:18,000
+you will be ready to set up the build.
+
+51
+00:02:18,000 --> 00:02:20,000
+So you can go ahead and click on Set Up Build,
+
+52
+00:02:20,000 --> 00:02:23,000
+you could do this, you can initiate this from Pipelines,
+
+53
+00:02:23,000 --> 00:02:25,000
+Builds, and Create A New Build,
+
+54
+00:02:25,000 --> 00:02:28,000
+but that button just shortcuts the process.
+
+55
+00:02:28,000 --> 00:02:29,000
+And here we go,
+
+56
+00:02:29,000 --> 00:02:33,000
+where Azure DevOps is looking into the code
+
+57
+00:02:33,000 --> 00:02:36,000
+and it's saying, "Here's where we think you should start,
+
+58
+00:02:36,000 --> 00:02:37,000
+"here's a starting point
+
+59
+00:02:37,000 --> 00:02:39,000
+"for configuring your build pipeline."
+
+60
+00:02:39,000 --> 00:02:41,000
+So you've got a starter pipeline offered,
+
+61
+00:02:41,000 --> 00:02:44,000
+an existing Azure Pipeline with a YAML file,
+
+62
+00:02:44,000 --> 00:02:47,000
+but the YAML file will be generated automatically
+
+63
+00:02:47,000 --> 00:02:52,000
+if I select the first option, the HTML 5 Deploy.
+
+64
+00:02:52,000 --> 00:02:54,000
+So here's the build job here,
+
+65
+00:02:54,000 --> 00:02:57,000
+it creates this Azure Pipeline's YAML
+
+66
+00:02:57,000 --> 00:03:00,000
+that's going to be associated with this repository,
+
+67
+00:03:00,000 --> 00:03:04,000
+it's going to contain the configuration for the build job,
+
+68
+00:03:04,000 --> 00:03:06,000
+and then we are just going to Save and Run.
+
+69
+00:03:06,000 --> 00:03:09,000
+So from here, I can edit the commit message,
+
+70
+00:03:09,000 --> 00:03:10,000
+I certainly don't have to,
+
+71
+00:03:10,000 --> 00:03:15,000
+but I'll just do mind Mindblower Azure Pipeline,
+
+72
+00:03:15,000 --> 00:03:17,000
+and Save and Run.
+
+73
+00:03:17,000 --> 00:03:20,000
+And then as you will see, it shouldn't take very long,
+
+74
+00:03:20,000 --> 00:03:22,000
+but the job is prepared, initialized,
+
+75
+00:03:22,000 --> 00:03:25,000
+the code is checked out, the files are archived,
+
+76
+00:03:25,000 --> 00:03:28,000
+and then the job is finalized.
+
+77
+00:03:28,000 --> 00:03:29,000
+So now if you're curious,
+
+78
+00:03:29,000 --> 00:03:33,000
+you can investigate the artifact that was created,
+
+79
+00:03:33,000 --> 00:03:36,000
+or you can just take this build and release this build,
+
+80
+00:03:36,000 --> 00:03:40,000
+and then you'll be in the Pipelines releases,
+
+81
+00:03:40,000 --> 00:03:42,000
+and you could see that the artifact
+
+82
+00:03:42,000 --> 00:03:43,000
+that is going to be deployed
+
+83
+00:03:43,000 --> 00:03:45,000
+is what you have just generated,
+
+84
+00:03:45,000 --> 00:03:48,000
+here, in this case, Brian Mindblower.
+
+85
+00:03:48,000 --> 00:03:51,000
+So I'm gonna select here the Azure App Service Deploy.
+
+86
+00:03:53,000 --> 00:03:54,000
+Now the stage of the release,
+
+87
+00:03:54,000 --> 00:03:56,000
+of course, just has a name that you can change,
+
+88
+00:03:56,000 --> 00:03:58,000
+this is the important part,
+
+89
+00:03:58,000 --> 00:04:03,000
+and all I really have to do now is direct this artifact
+
+90
+00:04:03,000 --> 00:04:06,000
+from the build job, just direct it to a place somewhere
+
+91
+00:04:06,000 --> 00:04:08,000
+out on the cloud in Azure,
+
+92
+00:04:08,000 --> 00:04:12,000
+so I just need to steer it to the Azure subscription.
+
+93
+00:04:12,000 --> 00:04:15,000
+Now, once that is configured, I'll select the app type.
+
+94
+00:04:15,000 --> 00:04:18,000
+In this case here, you may remember the reference
+
+95
+00:04:18,000 --> 00:04:23,000
+to a Linux build when we made the YAML file
+
+96
+00:04:23,000 --> 00:04:26,000
+or when that YAML file was generated by DevOps,
+
+97
+00:04:26,000 --> 00:04:28,000
+we didn't make it ourselves here.
+
+98
+00:04:28,000 --> 00:04:29,000
+It should work on either one there,
+
+99
+00:04:29,000 --> 00:04:31,000
+and then this is the only one
+
+100
+00:04:31,000 --> 00:04:34,000
+where you're gonna need some kind of pre-configuration
+
+101
+00:04:34,000 --> 00:04:36,000
+of going to Azure
+
+102
+00:04:36,000 --> 00:04:40,000
+and setting up an app service that will host your code.
+
+103
+00:04:40,000 --> 00:04:41,000
+And in this case,
+
+104
+00:04:41,000 --> 00:04:43,000
+I have created an optical illusion app service,
+
+105
+00:04:43,000 --> 00:04:45,000
+which is a Linux app service.
+
+106
+00:04:45,000 --> 00:04:49,000
+So I'll click on Save, I'll click on OK,
+
+107
+00:04:49,000 --> 00:04:52,000
+and now I'm ready to create the release.
+
+108
+00:04:52,000 --> 00:04:53,000
+So I'll create the release,
+
+109
+00:04:53,000 --> 00:04:55,000
+I'll click on Create,
+
+110
+00:04:56,000 --> 00:04:57,000
+and that is it.
+
+111
+00:04:57,000 --> 00:05:00,000
+I can investigate the progress of the release
+
+112
+00:05:00,000 --> 00:05:03,000
+by clicking on the hyperlink as you've seen,
+
+113
+00:05:03,000 --> 00:05:05,000
+and click on In Progress,
+
+114
+00:05:05,000 --> 00:05:08,000
+and now the job is being initialized,
+
+115
+00:05:08,000 --> 00:05:10,000
+the artifact is being downloaded,
+
+116
+00:05:10,000 --> 00:05:13,000
+and now the thing is being deployed.
+
+117
+00:05:13,000 --> 00:05:16,000
+So as you can see, this does not take very long,
+
+118
+00:05:16,000 --> 00:05:18,000
+because there's not that much code to deploy.
+
+119
+00:05:18,000 --> 00:05:22,000
+I can go here to the log files,
+
+120
+00:05:22,000 --> 00:05:26,000
+and that's one of the ways that I can follow this link.
+
+121
+00:05:26,000 --> 00:05:29,000
+This is where the application was deployed to,
+
+122
+00:05:29,000 --> 00:05:31,000
+so in this case, Command click,
+
+123
+00:05:31,000 --> 00:05:34,000
+and there is the application
+
+124
+00:05:34,000 --> 00:05:38,000
+that's now hosted at azurewebsites.net.
+
+125
+00:05:38,000 --> 00:05:39,000
+So that's it.
+
+126
+00:05:39,000 --> 00:05:40,000
+That's just how easy it can be.
+
+127
+00:05:40,000 --> 00:05:43,000
+Start to finish about five to six minutes,
+
+128
+00:05:43,000 --> 00:05:45,000
+and probably slowed down by the fact
+
+129
+00:05:45,000 --> 00:05:48,000
+that I was explaining as I was going.
+
+130
+00:05:48,000 --> 00:05:49,000
+The hard part, of course,
+
+131
+00:05:49,000 --> 00:05:54,000
+is writing a fantastic bit of code
+
+132
+00:05:54,000 --> 00:05:56,000
+like this optical illusion that you just deployed
+
+133
+00:05:56,000 --> 00:05:58,000
+if you were following along.
+
+134
+00:05:58,000 --> 00:06:00,000
+Always here to answer any questions you have,
+
+135
+00:06:00,000 --> 00:06:03,000
+and if you have any suggestions or ideas
+
+136
+00:06:03,000 --> 00:06:06,000
+about other applications we can demonstrate really quickly
+
+137
+00:06:06,000 --> 00:06:10,000
+with DevOps in Azure, then please let us know.
+

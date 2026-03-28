@@ -1,0 +1,271 @@
+1
+00:00:00,000 --> 00:00:03,000
+: Được rồi, vậy là cuối cùng của tất cả những điều này,
+
+2
+00:00:03,000 --> 00:00:05,000
+để triển khai trò chơi Flatris đó,
+
+3
+00:00:05,000 --> 00:00:07,000
+bạn có một vài giai đoạn
+
+4
+00:00:07,000 --> 00:00:09,000
+đã được định nghĩa bởi tệp YAML đó,
+
+5
+00:00:09,000 --> 00:00:11,000
+giai đoạn lưu trữ, giai đoạn đã tạo ra một tạo tác,
+
+6
+00:00:11,000 --> 00:00:13,000
+và sau đó là giai đoạn triển khai.
+
+7
+00:00:13,000 --> 00:00:15,000
+Và bạn có thể thấy rằng điều này có thể mất một lúc.
+
+8
+00:00:15,000 --> 00:00:18,000
+Nén các tệp sẽ không mất nhiều thời gian.
+
+9
+00:00:18,000 --> 00:00:20,000
+Nhưng sau đó, khi chúng tôi có các tệp đó,
+
+10
+00:00:20,000 --> 00:00:25,000
+tệp zip đó đến đích của chúng tôi ở Azure, ứng dụng web,
+
+11
+00:00:25,000 --> 00:00:29,000
+và chúng tôi giải nén chúng rồi cài đặt tất cả các phụ thuộc
+
+12
+00:00:29,000 --> 00:00:32,000
+sau khi di chuyển ứng dụng đó, điều đó sẽ mất của chúng tôi một lúc.
+
+13
+00:00:32,000 --> 00:00:35,000
+Nhưng tôi có thể đi sâu vào những gì đã xảy ra
+
+14
+00:00:35,000 --> 00:00:39,000
+bằng cách nhấp vào một trong hai nút nhỏ đó.
+
+15
+00:00:39,000 --> 00:00:40,000
+Và sau đó tôi có thể lấy tệp nhật ký.
+
+16
+00:00:40,000 --> 00:00:43,000
+Vì vậy, trong giai đoạn lưu trữ, nó đã tạo ra một tạo tác.
+
+17
+00:00:43,000 --> 00:00:46,000
+Nếu tôi nhấp vào đó, đó là tệp nén.
+
+18
+00:00:46,000 --> 00:00:48,000
+Và bạn có thể thấy rằng nó là 17 megabyte
+
+19
+00:00:48,000 --> 00:00:52,000
+và đó là tên của tệp zip đã được tạo.
+
+20
+00:00:52,000 --> 00:00:57,000
+Nếu tôi quay lại đây và xem giai đoạn triển khai,
+
+21
+00:00:57,000 --> 00:01:01,000
+tải xuống tạo tác, thực hiện cài đặt,
+
+22
+00:01:01,000 --> 00:01:03,000
+bạn thấy lỗi này, cảnh báo này.
+
+23
+00:01:03,000 --> 00:01:05,000
+Nó chỉ không cập nhật được lịch sử triển khai.
+
+24
+00:01:05,000 --> 00:01:08,000
+Phần đó không có trong tệp YAML mà chúng ta đang sử dụng ở đây.
+
+25
+00:01:09,000 --> 00:01:12,000
+Và bây giờ chúng ta sẽ có thể xác thực công việc của mình
+
+26
+00:01:12,000 --> 00:01:15,000
+bằng cách mở URL này.
+
+27
+00:01:15,000 --> 00:01:19,000
+Và đó là nơi trò chơi Flatris sẽ chờ đợi chúng ta.
+
+28
+00:01:19,000 --> 00:01:21,000
+Được rồi, bây giờ, tùy thuộc vào
+
+29
+00:01:21,000 --> 00:01:25,000
+lượng phần cứng bạn đã dành cho việc này,
+
+30
+00:01:25,000 --> 00:01:28,000
+có thể mất vài giây hoặc vài phút để tải xong.
+
+31
+00:01:28,000 --> 00:01:30,000
+Và nó trông giống như một cái gì đó,
+
+32
+00:01:30,000 --> 00:01:31,000
+đã có một loại lỗi khởi động nào đó.
+
+33
+00:01:31,000 --> 00:01:35,000
+Nhưng nếu tôi nhấp vào Trang chủ, điều đó sẽ đưa tôi đến trò chơi
+
+34
+00:01:35,000 --> 00:01:37,000
+và tôi sẽ có thể tạo một trò chơi mới.
+
+35
+00:01:37,000 --> 00:01:40,000
+Vì vậy, nhập Brian.
+
+36
+00:01:40,000 --> 00:01:41,000
+Nhập.
+
+37
+00:01:41,000 --> 00:01:43,000
+Và tôi thấy.
+
+38
+00:01:43,000 --> 00:01:44,000
+Tuyệt vời.
+
+39
+00:01:44,000 --> 00:01:46,000
+Aha, hiểu rồi.
+
+40
+00:01:46,000 --> 00:01:47,000
+Và tôi đã sẵn sàng chơi game.
+
+41
+00:01:47,000 --> 00:01:49,000
+Vì vậy, một lần nữa, hãy vui vẻ.
+
+42
+00:01:49,000 --> 00:01:51,000
+Tận hưởng việc triển khai của bạn.
+
+43
+00:01:51,000 --> 00:01:53,000
+Vì vậy, khi chúng ta kết thúc,
+
+44
+00:01:53,000 --> 00:01:56,000
+khi ngăn xếp Flatris của tôi bắt đầu di chuyển lên trên
+
+45
+00:01:56,000 --> 00:01:58,000
+và tôi sẽ mất lượt của mình ở đây,
+
+46
+00:01:58,000 --> 00:01:59,000
+chỉ cần ghi nhớ
+
+47
+00:01:59,000 --> 00:02:03,000
+rằng các sửa đổi chúng ta đã thực hiện đối với tệp YAML
+
+48
+00:02:03,000 --> 00:02:05,000
+và đối với quy trình triển khai,
+
+49
+00:02:05,000 --> 00:02:08,000
+đó sẽ là điều bình thường vì mọi repo
+
+50
+00:02:08,000 --> 00:02:11,000
+sẽ trình bày những thách thức nhỏ độc đáo riêng của nó.
+
+51
+00:02:11,000 --> 00:02:13,000
+Bạn thực sự sẽ sử dụng
+
+52
+00:02:13,000 --> 00:02:16,000
+nhiều kỹ thuật hơn hoặc nhiều khái niệm hơn
+
+53
+00:02:16,000 --> 00:02:20,000
+đằng sau quy trình dẫn đến việc triển khai thất bại
+
+54
+00:02:20,000 --> 00:02:22,000
+trước đó trong phần này.
+
+55
+00:02:22,000 --> 00:02:24,000
+Nhưng chúng ta đã có thể khắc phục nó ở đây.
+
+56
+00:02:24,000 --> 00:02:26,000
+Và đó sẽ là bản chất của DevOps.
+
+57
+00:02:26,000 --> 00:02:28,000
+Bạn có thể sẽ sử dụng cùng một bộ kỹ năng
+
+58
+00:02:28,000 --> 00:02:30,000
+để đưa bạn 80 hoặc 90% chặng đường
+
+59
+00:02:30,000 --> 00:02:32,000
+cho hầu hết các lần triển khai của bạn.
+
+60
+00:02:32,000 --> 00:02:34,000
+Nhưng sau đó bạn sẽ phải cấu hình
+
+61
+00:02:34,000 --> 00:02:38,000
+những trường hợp ngoại lệ và cài đặt cụ thể của riêng mình.
+
+62
+00:02:38,000 --> 00:02:39,000
+Và bạn sẽ làm điều đó một cách hợp tác
+
+63
+00:02:39,000 --> 00:02:41,000
+với phần còn lại của nhóm DevOps của bạn.
+
+64
+00:02:41,000 --> 00:02:42,000
+Và đó, sau tất cả,
+
+65
+00:02:42,000 --> 00:02:44,000
+là định nghĩa của DevOps là gì.
+
+66
+00:02:44,000 --> 00:02:47,000
+Đó là sự kết hợp của chuyên môn
+
+67
+00:02:47,000 --> 00:02:50,000
+và công cụ và từ vựng từ phía vận hành
+
+68
+00:02:50,000 --> 00:02:55,000
+và phía phát triển của việc triển khai phần mềm đang hoạt động.

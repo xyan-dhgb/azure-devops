@@ -1,0 +1,272 @@
+1
+00:00:00,000 --> 00:00:03,000
+-: All right, so at the end of all of this,
+
+2
+00:00:03,000 --> 00:00:05,000
+to deploy that Flatris game,
+
+3
+00:00:05,000 --> 00:00:07,000
+you've got a couple of stages
+
+4
+00:00:07,000 --> 00:00:09,000
+that were defined by that YAML file,
+
+5
+00:00:09,000 --> 00:00:11,000
+the archive stage, which produced an artifact,
+
+6
+00:00:11,000 --> 00:00:13,000
+and then the deploy stage.
+
+7
+00:00:13,000 --> 00:00:15,000
+And you can see that this can take a while.
+
+8
+00:00:15,000 --> 00:00:18,000
+Zipping up the files shouldn't take that long.
+
+9
+00:00:18,000 --> 00:00:20,000
+But then once we get those files,
+
+10
+00:00:20,000 --> 00:00:25,000
+that zip file over to our destination in Azure, the web app,
+
+11
+00:00:25,000 --> 00:00:29,000
+and we unzip them and then we install all the dependencies
+
+12
+00:00:29,000 --> 00:00:32,000
+post movement of that application, that'll take us a while.
+
+13
+00:00:32,000 --> 00:00:35,000
+But I can drill down into what has gone on
+
+14
+00:00:35,000 --> 00:00:39,000
+by clicking on either of those two little nodes there.
+
+15
+00:00:39,000 --> 00:00:40,000
+And then I can get the log file.
+
+16
+00:00:40,000 --> 00:00:43,000
+So in the archive stage, it produced an artifact.
+
+17
+00:00:43,000 --> 00:00:46,000
+If I give that a click, there's the drop.
+
+18
+00:00:46,000 --> 00:00:48,000
+And you can see that it's 17 megabytes
+
+19
+00:00:48,000 --> 00:00:52,000
+and there's the name of the zip file that was created.
+
+20
+00:00:52,000 --> 00:00:57,000
+If I go back over here and look at the deployment stage,
+
+21
+00:00:57,000 --> 00:01:01,000
+download the artifact, do the installation,
+
+22
+00:01:01,000 --> 00:01:03,000
+you see this error, this warning.
+
+23
+00:01:03,000 --> 00:01:05,000
+It just failed to update the deployment history.
+
+24
+00:01:05,000 --> 00:01:08,000
+That part wasn't in the YAML file that we're using here.
+
+25
+00:01:09,000 --> 00:01:12,000
+And now we should be able to validate our work
+
+26
+00:01:12,000 --> 00:01:15,000
+by opening up this URL.
+
+27
+00:01:15,000 --> 00:01:19,000
+And that's where the Flatris game should be waiting for us.
+
+28
+00:01:19,000 --> 00:01:21,000
+All right, now, depending on
+
+29
+00:01:21,000 --> 00:01:25,000
+the amount of hardware you've dedicated to this thing,
+
+30
+00:01:25,000 --> 00:01:28,000
+it can take a few seconds or a few minutes to finally load.
+
+31
+00:01:28,000 --> 00:01:30,000
+And it looks like something,
+
+32
+00:01:30,000 --> 00:01:31,000
+there was some kind of a startup error.
+
+33
+00:01:31,000 --> 00:01:35,000
+But if I click on Home, that should take me to the game
+
+34
+00:01:35,000 --> 00:01:37,000
+and I should be able to make a new game.
+
+35
+00:01:37,000 --> 00:01:40,000
+So, entering Brian.
+
+36
+00:01:40,000 --> 00:01:41,000
+Enter.
+
+37
+00:01:41,000 --> 00:01:43,000
+And I see.
+
+38
+00:01:43,000 --> 00:01:44,000
+Great.
+
+39
+00:01:44,000 --> 00:01:46,000
+Aha, got it.
+
+40
+00:01:46,000 --> 00:01:47,000
+And I'm ready to play the game.
+
+41
+00:01:47,000 --> 00:01:49,000
+So again, have fun.
+
+42
+00:01:49,000 --> 00:01:51,000
+Enjoy your deployment.
+
+43
+00:01:51,000 --> 00:01:53,000
+So as we close things out,
+
+44
+00:01:53,000 --> 00:01:56,000
+as my Flatris stack starts to move towards the top
+
+45
+00:01:56,000 --> 00:01:58,000
+and I'll lose my turn here,
+
+46
+00:01:58,000 --> 00:01:59,000
+just keep in mind
+
+47
+00:01:59,000 --> 00:02:03,000
+that the modifications we made to the YAML file
+
+48
+00:02:03,000 --> 00:02:05,000
+and to the deployment pipeline,
+
+49
+00:02:05,000 --> 00:02:08,000
+that's just gonna be par for the course because every repo
+
+50
+00:02:08,000 --> 00:02:11,000
+is gonna present its own little unique challenges.
+
+51
+00:02:11,000 --> 00:02:13,000
+You'll actually end up using
+
+52
+00:02:13,000 --> 00:02:16,000
+more of the technique or more of the concepts
+
+53
+00:02:16,000 --> 00:02:20,000
+behind the procedure that resulted in a failed deployment
+
+54
+00:02:20,000 --> 00:02:22,000
+earlier on in this section.
+
+55
+00:02:22,000 --> 00:02:24,000
+But we were able to fix it here.
+
+56
+00:02:24,000 --> 00:02:26,000
+And that's just gonna be the nature of DevOps.
+
+57
+00:02:26,000 --> 00:02:28,000
+You're gonna use probably the same set of skills
+
+58
+00:02:28,000 --> 00:02:30,000
+to get you 80 or 90% of the way there
+
+59
+00:02:30,000 --> 00:02:32,000
+for most of your deployments.
+
+60
+00:02:32,000 --> 00:02:34,000
+But then you're gonna have to configure
+
+61
+00:02:34,000 --> 00:02:38,000
+kind of the edge cases and specific settings on your own.
+
+62
+00:02:38,000 --> 00:02:39,000
+And you'll do that in collaboration
+
+63
+00:02:39,000 --> 00:02:41,000
+with the rest of your DevOps team.
+
+64
+00:02:41,000 --> 00:02:42,000
+And that is, after all,
+
+65
+00:02:42,000 --> 00:02:44,000
+the very definition of what DevOps is.
+
+66
+00:02:44,000 --> 00:02:47,000
+It's the bringing together of expertise
+
+67
+00:02:47,000 --> 00:02:50,000
+and tools and vocabulary from the operations side
+
+68
+00:02:50,000 --> 00:02:55,000
+and the development side of deploying working software.
+

@@ -1,0 +1,516 @@
+1
+00:00:02,000 --> 00:00:04,000
+-: So we've seen previously
+
+2
+00:00:04,000 --> 00:00:07,000
+how we can take a very simple repo
+
+3
+00:00:07,000 --> 00:00:10,000
+and make a change right from within the web browser
+
+4
+00:00:10,000 --> 00:00:14,000
+to the code in a file and then make a commit
+
+5
+00:00:14,000 --> 00:00:18,000
+and then do a pull request to merge our code.
+
+6
+00:00:18,000 --> 00:00:21,000
+But that's not going to be a very common scenario.
+
+7
+00:00:21,000 --> 00:00:24,000
+What's going to be a much more common scenario
+
+8
+00:00:24,000 --> 00:00:25,000
+is that we're going to be working
+
+9
+00:00:25,000 --> 00:00:27,000
+with a code that does something
+
+10
+00:00:27,000 --> 00:00:30,000
+like deploys a game to a web browser
+
+11
+00:00:30,000 --> 00:00:35,000
+and we are going to make a local copy of that code,
+
+12
+00:00:35,000 --> 00:00:36,000
+work with that code in our
+
+13
+00:00:36,000 --> 00:00:38,000
+integrated development environment
+
+14
+00:00:38,000 --> 00:00:42,000
+and then do the merges and the commits from there.
+
+15
+00:00:42,000 --> 00:00:46,000
+So for this lesson, we will replicate that kind of scenario.
+
+16
+00:00:46,000 --> 00:00:49,000
+So if you haven't already, go ahead and switch over
+
+17
+00:00:49,000 --> 00:00:54,000
+to your Flatris game and that repository in Azure DevOps.
+
+18
+00:00:54,000 --> 00:00:56,000
+So you can click on the dropdown here
+
+19
+00:00:56,000 --> 00:00:58,000
+make sure that is selected.
+
+20
+00:00:58,000 --> 00:01:03,000
+And now in this repo I am going to create a clone
+
+21
+00:01:03,000 --> 00:01:06,000
+of this repo and I'm gonna do that locally.
+
+22
+00:01:06,000 --> 00:01:10,000
+To do that, I am going to go to the right hand side
+
+23
+00:01:10,000 --> 00:01:13,000
+and next to fork we are gonna create a clone.
+
+24
+00:01:13,000 --> 00:01:15,000
+And you can see the icon here kind
+
+25
+00:01:15,000 --> 00:01:18,000
+of indicates that we are going to be downloading this
+
+26
+00:01:18,000 --> 00:01:20,000
+and working with it locally.
+
+27
+00:01:20,000 --> 00:01:21,000
+So if I give this a click
+
+28
+00:01:21,000 --> 00:01:24,000
+you'll see that I've got a couple of options here.
+
+29
+00:01:24,000 --> 00:01:27,000
+And so you can clone this Git repository
+
+30
+00:01:27,000 --> 00:01:30,000
+using the command line or an IDE.
+
+31
+00:01:30,000 --> 00:01:32,000
+So if we're using the command line
+
+32
+00:01:32,000 --> 00:01:36,000
+you can use this http address
+
+33
+00:01:36,000 --> 00:01:39,000
+this URL that is the address
+
+34
+00:01:39,000 --> 00:01:43,000
+that points to this repo that stored in Azure DevOps.
+
+35
+00:01:43,000 --> 00:01:47,000
+Or there is an option here to let us clone right
+
+36
+00:01:47,000 --> 00:01:51,000
+in a selected IDE environment.
+
+37
+00:01:51,000 --> 00:01:53,000
+So you may have seen from earlier
+
+38
+00:01:53,000 --> 00:01:57,000
+that for setting up the demo environment that I'm using
+
+39
+00:01:57,000 --> 00:02:01,000
+I grabbed VS Code and I recommended that you did the same
+
+40
+00:02:01,000 --> 00:02:04,000
+if you are new to Azure DevOps, and especially if you're new
+
+41
+00:02:04,000 --> 00:02:07,000
+to any kind of development work, if you're not new
+
+42
+00:02:07,000 --> 00:02:09,000
+to development work, you may have your own set
+
+43
+00:02:09,000 --> 00:02:12,000
+of tools that's already installed and that you prefer.
+
+44
+00:02:12,000 --> 00:02:15,000
+And you could do the same thing by clicking on this dropdown
+
+45
+00:02:15,000 --> 00:02:19,000
+and you should be able to find the tool of your choosing.
+
+46
+00:02:19,000 --> 00:02:22,000
+So if I click on this option here
+
+47
+00:02:22,000 --> 00:02:25,000
+it's going to present a graphical interface to me.
+
+48
+00:02:25,000 --> 00:02:27,000
+In fact, it's going to switch over.
+
+49
+00:02:27,000 --> 00:02:30,000
+Edge is going to open up Visual Studio Code.
+
+50
+00:02:30,000 --> 00:02:34,000
+I'm gonna say yes here, and now VS Code
+
+51
+00:02:34,000 --> 00:02:37,000
+in this instance here is going to ask me where
+
+52
+00:02:37,000 --> 00:02:41,000
+is the place that you want to store this local repository?
+
+53
+00:02:41,000 --> 00:02:43,000
+So in this instance here
+
+54
+00:02:43,000 --> 00:02:45,000
+I'm just gonna create a folder on my desktop.
+
+55
+00:02:45,000 --> 00:02:47,000
+I'm gonna name it Flatris Game
+
+56
+00:02:47,000 --> 00:02:50,000
+and I am going to select the repository location.
+
+57
+00:02:50,000 --> 00:02:54,000
+So once you are done cloning your repository
+
+58
+00:02:54,000 --> 00:02:56,000
+you should be able to see it in your IDE.
+
+59
+00:02:56,000 --> 00:03:00,000
+So if not, you can always open up the folder
+
+60
+00:03:00,000 --> 00:03:03,000
+and then just go to where that repository lives.
+
+61
+00:03:03,000 --> 00:03:06,000
+So in this case here Flatris game,
+
+62
+00:03:06,000 --> 00:03:08,000
+and then Flatris Like A Boss
+
+63
+00:03:08,000 --> 00:03:09,000
+and then I would select that folder.
+
+64
+00:03:09,000 --> 00:03:13,000
+So you see that underneath this folder,
+
+65
+00:03:13,000 --> 00:03:16,000
+here are all of the files that match the files
+
+66
+00:03:16,000 --> 00:03:19,000
+in my Flatris Like A Boss repository.
+
+67
+00:03:19,000 --> 00:03:22,000
+So I've just showed you how to use the graphical interface
+
+68
+00:03:22,000 --> 00:03:24,000
+but you can also do this
+
+69
+00:03:24,000 --> 00:03:28,000
+and it may be a little more common in a command prompt
+
+70
+00:03:28,000 --> 00:03:31,000
+or an IDE with the integrated terminal to use that URL.
+
+71
+00:03:31,000 --> 00:03:33,000
+So if I copy this to the clipboard
+
+72
+00:03:33,000 --> 00:03:36,000
+I can then just open up a command prompt here.
+
+73
+00:03:36,000 --> 00:03:40,000
+So I'll go to my start menu, open up a command prompt
+
+74
+00:03:40,000 --> 00:03:42,000
+and then I'll use the git command
+
+75
+00:03:43,000 --> 00:03:47,000
+and then type in and paste that URL.
+
+76
+00:03:47,000 --> 00:03:51,000
+So now this is going to create a copy
+
+77
+00:03:51,000 --> 00:03:55,000
+of this directory in these files into, in this case here,
+
+78
+00:03:55,000 --> 00:03:58,000
+I could have changed the directory, but it's gonna go
+
+79
+00:03:58,000 --> 00:04:02,000
+to my Brian directory under users on my hard drive.
+
+80
+00:04:02,000 --> 00:04:04,000
+All right I've just showed you two ways
+
+81
+00:04:04,000 --> 00:04:07,000
+to create a local clone of a repo
+
+82
+00:04:07,000 --> 00:04:10,000
+that you have stored in Azure DevOps.
+
+83
+00:04:10,000 --> 00:04:13,000
+Now, here's where you would start to create a branch
+
+84
+00:04:13,000 --> 00:04:16,000
+in order to start changing the code
+
+85
+00:04:16,000 --> 00:04:18,000
+that is in a repository in your IDE.
+
+86
+00:04:19,000 --> 00:04:21,000
+Now, depending on which one you are
+
+87
+00:04:21,000 --> 00:04:23,000
+using, your mileage may vary.
+
+88
+00:04:23,000 --> 00:04:25,000
+So I'm showing you one example
+
+89
+00:04:25,000 --> 00:04:27,000
+with Visual Studio Code, but again
+
+90
+00:04:27,000 --> 00:04:30,000
+it may not be your favorite development environment.
+
+91
+00:04:30,000 --> 00:04:33,000
+It may not be the development environment that is a favorite
+
+92
+00:04:33,000 --> 00:04:36,000
+of the teams that you possibly are managing
+
+93
+00:04:36,000 --> 00:04:39,000
+or are getting up to speed in order to integrate with.
+
+94
+00:04:39,000 --> 00:04:42,000
+So just keep in mind that this is one example.
+
+95
+00:04:42,000 --> 00:04:43,000
+First, I wanna make sure
+
+96
+00:04:43,000 --> 00:04:47,000
+and open up the directory where my code is stored,
+
+97
+00:04:47,000 --> 00:04:48,000
+the repo is stored locally,
+
+98
+00:04:48,000 --> 00:04:52,000
+and I do that by in this case file open folder.
+
+99
+00:04:52,000 --> 00:04:53,000
+I've already done that.
+
+100
+00:04:53,000 --> 00:04:58,000
+So here is the repo that I'm using now to create a branch
+
+101
+00:04:58,000 --> 00:05:01,000
+I can either open up a terminal window.
+
+102
+00:05:01,000 --> 00:05:04,000
+So the shortcut for this is control shift and apostrophe
+
+103
+00:05:04,000 --> 00:05:07,000
+or there are other shortcuts that are available.
+
+104
+00:05:07,000 --> 00:05:09,000
+If I do control shift and P,
+
+105
+00:05:09,000 --> 00:05:12,000
+now I get this little shortcut window that will
+
+106
+00:05:12,000 --> 00:05:17,000
+send commands into the Visual Studio Code terminal window.
+
+107
+00:05:17,000 --> 00:05:19,000
+So in this case here, I could start typing
+
+108
+00:05:19,000 --> 00:05:22,000
+in git and then I want to, what do I wanna do?
+
+109
+00:05:22,000 --> 00:05:25,000
+I wanna create, I wanna create a branch.
+
+110
+00:05:25,000 --> 00:05:27,000
+So there it is.
+
+111
+00:05:27,000 --> 00:05:28,000
+So if I start typing
+
+112
+00:05:28,000 --> 00:05:33,000
+I've got this wild card search and I can create a branch.
+
+113
+00:05:33,000 --> 00:05:36,000
+So now it's asking me for the branch name.
+
+114
+00:05:36,000 --> 00:05:38,000
+So I would give this a branch name.
+
+115
+00:05:40,000 --> 00:05:42,000
+So in this case, I will use a naming convention
+
+116
+00:05:42,000 --> 00:05:44,000
+just the name of the game, Brian,
+
+117
+00:05:44,000 --> 00:05:48,000
+and then change one is what I will name this change.
+
+118
+00:05:48,000 --> 00:05:51,000
+So now you can see on the lower left hand side
+
+119
+00:05:51,000 --> 00:05:52,000
+that I'm dealing with this branch
+
+120
+00:05:52,000 --> 00:05:55,000
+I'm not dealing with the master branch anymore.
+
+121
+00:05:56,000 --> 00:05:57,000
+So with VS Code
+
+122
+00:05:57,000 --> 00:05:59,000
+I can give this a click and quickly navigate back
+
+123
+00:05:59,000 --> 00:06:02,000
+and forth between the master branch
+
+124
+00:06:02,000 --> 00:06:06,000
+and the branch that I've just created.
+
+125
+00:06:06,000 --> 00:06:10,000
+And you'll see that VS Code gives me a little indicator here
+
+126
+00:06:10,000 --> 00:06:12,000
+that I'm working with this branch.
+
+127
+00:06:12,000 --> 00:06:15,000
+This Brian change one branch of the code.
+
+128
+00:06:15,000 --> 00:06:17,000
+We will continue working with a local copy
+
+129
+00:06:17,000 --> 00:06:19,000
+of our code in an IDE in the following.
+

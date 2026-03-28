@@ -1,0 +1,184 @@
+1
+00:00:02,000 --> 00:00:08,000
+We'll take a lesson here to make sure that we have solid conceptual footing before we start to open
+
+2
+00:00:08,000 --> 00:00:11,000
+up Azure DevOps pipelines and do the button clicking.
+
+3
+00:00:11,000 --> 00:00:19,000
+Because as you'll soon see, there are a thousand different permutations of how you might do a deploy
+
+4
+00:00:19,000 --> 00:00:21,000
+with an Azure pipeline.
+
+5
+00:00:22,000 --> 00:00:28,000
+And so the exact specifics are going to be very particular to your deployment environment, what kind
+
+6
+00:00:28,000 --> 00:00:34,000
+of tools your developers use and what kind of platforms your code is deployed to.
+
+7
+00:00:34,000 --> 00:00:40,000
+So again, we just want to tie together a lot of the concepts that we've been exposed to so far in terms
+
+8
+00:00:40,000 --> 00:00:47,000
+of understanding how an Azure repo works to manage our code, understanding some of the terms that go
+
+9
+00:00:47,000 --> 00:00:53,000
+along with an Azure pipeline and understand what it's all in aid of.
+
+10
+00:00:53,000 --> 00:00:57,000
+So I've got a slide up here that encapsulates the DevOps deployment framework here.
+
+11
+00:00:57,000 --> 00:01:04,000
+And it starts with the creation of a branch, the connecting to a repository, cloning a repository
+
+12
+00:01:04,000 --> 00:01:05,000
+in most cases.
+
+13
+00:01:05,000 --> 00:01:07,000
+Create a branch pull request.
+
+14
+00:01:07,000 --> 00:01:08,000
+Merge branch.
+
+15
+00:01:08,000 --> 00:01:13,000
+We spent an entire section doing this in the Azure DevOps environment.
+
+16
+00:01:13,000 --> 00:01:15,000
+Now essentially we are here.
+
+17
+00:01:15,000 --> 00:01:23,000
+We're at this arrow that kicks off when there is a merge to the master branch of our code in the repo.
+
+18
+00:01:23,000 --> 00:01:26,000
+That's when the Azure pipeline kicks in.
+
+19
+00:01:26,000 --> 00:01:33,000
+And it grabs that code and is responsible for running the tasks that get that code deployed.
+
+20
+00:01:33,000 --> 00:01:38,000
+So in other words, you can think of the build agent and the work that you'll do in the pipeline as
+
+21
+00:01:38,000 --> 00:01:39,000
+the how.
+
+22
+00:01:39,000 --> 00:01:40,000
+This is the what.
+
+23
+00:01:40,000 --> 00:01:41,000
+This is the repo.
+
+24
+00:01:41,000 --> 00:01:42,000
+This is your code.
+
+25
+00:01:42,000 --> 00:01:43,000
+This is the how.
+
+26
+00:01:43,000 --> 00:01:48,000
+This is how it gets to your end users and how it delivers value.
+
+27
+00:01:48,000 --> 00:01:55,000
+So again, in the rest of this section we are going to use Azure Pipelines to create this build agent
+
+28
+00:01:55,000 --> 00:01:58,000
+which will do the building testing and deploying.
+
+29
+00:01:58,000 --> 00:02:03,000
+And it will run the tasks that we define in the build definition.
+
+30
+00:02:03,000 --> 00:02:04,000
+That's what it does.
+
+31
+00:02:04,000 --> 00:02:08,000
+It just kind of looks over your repo and looks over that master branch.
+
+32
+00:02:08,000 --> 00:02:13,000
+And then once that's updated, then it goes to work at doing the continuous deployment.
+
+33
+00:02:13,000 --> 00:02:16,000
+This is the implementation of the continuous deployment.
+
+34
+00:02:16,000 --> 00:02:23,000
+When this happens, the developers have confidence in the build that it has been tested and they know
+
+35
+00:02:23,000 --> 00:02:26,000
+it won't break things once it's deployed.
+
+36
+00:02:26,000 --> 00:02:27,000
+If there are problems.
+
+37
+00:02:27,000 --> 00:02:35,000
+However, the other nice thing about what the build agent does is that it can identify a commit that
+
+38
+00:02:35,000 --> 00:02:38,000
+may be the source of an issue.
+
+39
+00:02:38,000 --> 00:02:45,000
+So conceptually, these are the important components of a pipeline to understand, because you can use
+
+40
+00:02:45,000 --> 00:02:49,000
+lots of different tools to implement a DevOps deployment.
+
+41
+00:02:49,000 --> 00:02:54,000
+The advantage of Azure DevOps, or one of the advantages is that you have all of these things in one
+
+42
+00:02:54,000 --> 00:02:54,000
+place.
+
+43
+00:02:54,000 --> 00:03:02,000
+It is an integrated environment for managing your work and developing new functionality, and then deploying
+
+44
+00:03:02,000 --> 00:03:04,000
+that code into the cloud.
+
+45
+00:03:04,000 --> 00:03:10,000
+In the next lesson, we'll continue exploring this concept of comparing builds versus releases, and
+
+46
+00:03:10,000 --> 00:03:13,000
+then we'll get into the button clicking and create our first build pipeline.
+

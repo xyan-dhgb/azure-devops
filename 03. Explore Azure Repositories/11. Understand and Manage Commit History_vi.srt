@@ -1,0 +1,491 @@
+1
+00:00:00,000 --> 00:00:02,000
+(âm thanh ào ào)
+
+2
+00:00:02,000 --> 00:00:05,000
+: Một trong những lợi thế đáng kể nhất
+
+3
+00:00:05,000 --> 00:00:07,000
+khi sử dụng quy trình làm việc dựa trên Git
+
+4
+00:00:07,000 --> 00:00:11,000
+và sử dụng DevOps là bạn có lịch sử các commit của mình
+
+5
+00:00:11,000 --> 00:00:15,000
+và bạn có thể sử dụng lịch sử đó để hoàn tác một thay đổi bất cứ lúc nào
+
+6
+00:00:15,000 --> 00:00:19,000
+khi một vấn đề được giới thiệu khi bạn hợp nhất mã.
+
+7
+00:00:19,000 --> 00:00:24,000
+Vì vậy, chúng ta sẽ bắt đầu bằng cách xem kho lưu trữ của mình
+
+8
+00:00:24,000 --> 00:00:28,000
+và xem hai nơi bạn có thể xem các commit của mình
+
+9
+00:00:28,000 --> 00:00:30,000
+và sau đó thực hiện hoàn tác nếu cần.
+
+10
+00:00:30,000 --> 00:00:35,000
+Vì vậy, nếu bạn vào kho lưu trữ rồi chọn tệp,
+
+11
+00:00:35,000 --> 00:00:37,000
+bạn có thể thấy mình có thể điều tra lịch sử
+
+12
+00:00:37,000 --> 00:00:41,000
+của một tệp riêng lẻ hoặc toàn bộ kho lưu trữ.
+
+13
+00:00:41,000 --> 00:00:44,000
+Vì vậy, với kho lưu trữ được chọn ở đây,
+
+14
+00:00:44,000 --> 00:00:47,000
+tôi có thể đi tiếp đến nội dung và có một tab lịch sử.
+
+15
+00:00:47,000 --> 00:00:50,000
+Vì vậy, tab lịch sử này hiển thị cho tôi tất cả các thay đổi trước tiên
+
+16
+00:00:50,000 --> 00:00:54,000
+ở định dạng đồ họa và sau đó là commit riêng lẻ.
+
+17
+00:00:54,000 --> 00:00:56,000
+Tôi có thể nhấp vào liên kết.
+
+18
+00:00:56,000 --> 00:00:58,000
+Mỗi mục trong số này đều được siêu liên kết,
+
+19
+00:00:58,000 --> 00:01:01,000
+và nếu tôi muốn điều tra commit chi tiết hơn,
+
+20
+00:01:01,000 --> 00:01:02,000
+tôi có thể nhấp vào nó
+
+21
+00:01:02,000 --> 00:01:06,000
+và sau đó nó mở commit đó trên trang web riêng của nó.
+
+22
+00:01:06,000 --> 00:01:10,000
+Lưu ý thêm là commit được mở ra
+
+23
+00:01:10,000 --> 00:01:13,000
+và nó đưa tôi đến nút commit trong kho lưu trữ.
+
+24
+00:01:13,000 --> 00:01:15,000
+Và tất nhiên, đây là nơi khác
+
+25
+00:01:15,000 --> 00:01:19,000
+mà bạn có thể đi để điều tra các commit của mình.
+
+26
+00:01:19,000 --> 00:01:20,000
+Vì vậy, trong trường hợp này,
+
+27
+00:01:20,000 --> 00:01:23,000
+bằng cách nhấp vào commit cụ thể đó đưa tôi đến đây
+
+28
+00:01:23,000 --> 00:01:25,000
+và nó cho tôi thấy các thay đổi đã được thực hiện
+
+29
+00:01:25,000 --> 00:01:28,000
+trong chế độ xem phân biệt hai bên cạnh nhau.
+
+30
+00:01:28,000 --> 00:01:30,000
+Điều này có thể được thay đổi, tất nhiên,
+
+31
+00:01:30,000 --> 00:01:31,000
+bạn chỉ cần di chuột qua nó.
+
+32
+00:01:31,000 --> 00:01:33,000
+Nó nói nhấp để chuyển sang chế độ nội tuyến.
+
+33
+00:01:33,000 --> 00:01:34,000
+Và đó là chế độ nội tuyến.
+
+34
+00:01:34,000 --> 00:01:36,000
+Nó chỉ làm nổi bật những gì đã thay đổi
+
+35
+00:01:36,000 --> 00:01:38,000
+đối với tệp cụ thể đó.
+
+36
+00:01:38,000 --> 00:01:41,000
+Vì vậy, bây giờ chúng ta đã thấy một cách để bạn có thể đi sâu
+
+37
+00:01:41,000 --> 00:01:43,000
+vào các commit của mình và điều tra các thay đổi
+
+38
+00:01:43,000 --> 00:01:45,000
+đã được thực hiện đối với kho lưu trữ của bạn,
+
+39
+00:01:45,000 --> 00:01:47,000
+chúng ta hãy nhấp vào nút commit ở đây,
+
+40
+00:01:47,000 --> 00:01:48,000
+trong kho lưu trữ.
+
+41
+00:01:48,000 --> 00:01:51,000
+Bạn cũng có thể điều hướng đến nó ở đây.
+
+42
+00:01:51,000 --> 00:01:56,000
+Và điều này trình bày một chế độ xem khác về mã của bạn, kho lưu trữ của bạn.
+
+43
+00:01:56,000 --> 00:01:59,000
+Và những gì chế độ xem này làm về cơ bản là
+
+44
+00:01:59,000 --> 00:02:02,000
+cung cấp cho bạn toàn bộ lịch sử commit cho kho lưu trữ của bạn.
+
+45
+00:02:02,000 --> 00:02:05,000
+Vì vậy, nó sẽ rất giống với việc vào kho lưu trữ trong tệp,
+
+46
+00:02:05,000 --> 00:02:06,000
+chọn kho lưu trữ,
+
+47
+00:02:06,000 --> 00:02:09,000
+và sau đó vào tab lịch sử.
+
+48
+00:02:09,000 --> 00:02:10,000
+Vì vậy, bạn thấy ở đây,
+
+49
+00:02:10,000 --> 00:02:11,000
+đọc từ trái sang phải,
+
+50
+00:02:11,000 --> 00:02:12,000
+chúng ta thấy biểu đồ
+
+51
+00:02:12,000 --> 00:02:15,000
+của các thay đổi đã được thực hiện, nhánh mới,
+
+52
+00:02:15,000 --> 00:02:18,000
+và sau đó một lần hợp nhất mới đã được thực hiện ở đây.
+
+53
+00:02:18,000 --> 00:02:20,000
+Vì vậy, một lần nữa, đó là thay đổi và đó là lần hợp nhất.
+
+54
+00:02:20,000 --> 00:02:24,000
+Và tất cả chúng đều là các liên kết có thể nhấp mà bạn có thể truy cập.
+
+55
+00:02:24,000 --> 00:02:28,000
+Điều cũng rất hữu ích là bạn có thể thu hẹp
+
+56
+00:02:28,000 --> 00:02:31,000
+danh sách các commit có sẵn ở đây
+
+57
+00:02:31,000 --> 00:02:32,000
+theo tác giả,
+
+58
+00:02:32,000 --> 00:02:34,000
+bạn có thể lọc theo tác giả hoặc lọc theo ngày.
+
+59
+00:02:34,000 --> 00:02:36,000
+Vì vậy, điều này khá tự giải thích,
+
+60
+00:02:36,000 --> 00:02:40,000
+nhưng vì bạn đã sao chép toàn bộ kho lưu trữ trước tiên,
+
+61
+00:02:40,000 --> 00:02:42,000
+bắt đầu bằng một fork trên GitHub,
+
+62
+00:02:42,000 --> 00:02:46,000
+bạn có tất cả các commit là một phần của kho lưu trữ.
+
+63
+00:02:46,000 --> 00:02:49,000
+Vì vậy, bạn có thể thấy các thay đổi riêng lẻ đã được thực hiện.
+
+64
+00:02:49,000 --> 00:02:50,000
+Vì vậy, tôi sẽ thu hẹp điều này
+
+65
+00:02:50,000 --> 00:02:52,000
+chỉ còn những thay đổi mà tôi đã thực hiện.
+
+66
+00:02:52,000 --> 00:02:53,000
+Và tất nhiên,
+
+67
+00:02:53,000 --> 00:02:57,000
+nó chỉ cho tôi thấy một commit đã được thực hiện.
+
+68
+00:02:57,000 --> 00:03:00,000
+Bây giờ một lần nữa, tôi sẽ sử dụng siêu liên kết ở đây để điều hướng
+
+69
+00:03:00,000 --> 00:03:01,000
+đến commit cụ thể đó.
+
+70
+00:03:01,000 --> 00:03:04,000
+Và sau đó ở đây bên phải,
+
+71
+00:03:04,000 --> 00:03:08,000
+nếu tôi quyết định tôi không muốn thay đổi này trong mã của mình,
+
+72
+00:03:08,000 --> 00:03:09,000
+tôi có thể hoàn tác.
+
+73
+00:03:09,000 --> 00:03:10,000
+Khi bạn thực hiện hoàn tác này,
+
+74
+00:03:10,000 --> 00:03:14,000
+bạn thực sự tạo ra một nhánh riêng biệt được tạo ra
+
+75
+00:03:14,000 --> 00:03:16,000
+với các thay đổi đã được hoàn tác
+
+76
+00:03:16,000 --> 00:03:19,000
+và sau đó bạn tạo một yêu cầu kéo khác.
+
+77
+00:03:19,000 --> 00:03:21,000
+Và sau đó đó là yêu cầu,
+
+78
+00:03:21,000 --> 00:03:22,000
+khi yêu cầu đó được hợp nhất,
+
+79
+00:03:22,000 --> 00:03:24,000
+nó thực sự hủy bỏ các thay đổi trước đó mà bạn đã thực hiện
+
+80
+00:03:24,000 --> 00:03:26,000
+từ commit này.
+
+81
+00:03:26,000 --> 00:03:27,000
+Vì vậy, tất cả những gì tôi thực sự phải làm ở đây,
+
+82
+00:03:27,000 --> 00:03:30,000
+trong nhánh đích sẽ là master.
+
+83
+00:03:30,000 --> 00:03:31,000
+Tất cả những điều này đã được điền sẵn.
+
+84
+00:03:31,000 --> 00:03:33,000
+Bạn thực sự không phải thay đổi bất cứ điều gì
+
+85
+00:03:33,000 --> 00:03:35,000
+khi bạn hoàn tác một commit cụ thể
+
+86
+00:03:35,000 --> 00:03:37,000
+mà bạn đã điều hướng đến.
+
+87
+00:03:37,000 --> 00:03:39,000
+Vì vậy, tôi sẽ nhấp vào hoàn tác.
+
+88
+00:03:39,000 --> 00:03:40,000
+Bây giờ bạn có thể thấy
+
+89
+00:03:40,000 --> 00:03:43,000
+rằng việc hoàn tác đã thành công trong việc tạo nhánh mới này.
+
+90
+00:03:43,000 --> 00:03:45,000
+Đó là tên của nhánh đó.
+
+91
+00:03:45,000 --> 00:03:46,000
+Bây giờ tôi sẽ tạo một yêu cầu kéo.
+
+92
+00:03:46,000 --> 00:03:50,000
+Lưu ý rằng Azure DevOps dường như biết quy trình làm việc
+
+93
+00:03:50,000 --> 00:03:51,000
+cần xảy ra ngay tại đây.
+
+94
+00:03:51,000 --> 00:03:55,000
+Vì vậy, nó điền sẵn một tiêu đề khá mô tả,
+
+95
+00:03:55,000 --> 00:03:57,000
+nó xác định các commit chính xác
+
+96
+00:03:57,000 --> 00:03:59,000
+mà mô tả là giống nhau.
+
+97
+00:03:59,000 --> 00:04:02,000
+Tôi đã sẵn sàng để tạo yêu cầu kéo này.
+
+98
+00:04:02,000 --> 00:04:05,000
+Và sau đó khi yêu cầu kéo đã được tạo,
+
+99
+00:04:05,000 --> 00:04:08,000
+nó hoạt động như bất kỳ yêu cầu kéo nào khác.
+
+100
+00:04:08,000 --> 00:04:11,000
+Nó sẽ đưa bạn xuống yêu cầu kéo.
+
+101
+00:04:11,000 --> 00:04:12,000
+Và sau đó, khi cái này sẵn sàng,
+
+102
+00:04:12,000 --> 00:04:15,000
+bạn có thể hoàn tất việc hoàn tác.
+
+103
+00:04:15,000 --> 00:04:18,000
+Vì vậy, sẵn sàng để hoàn tất việc hợp nhất.
+
+104
+00:04:18,000 --> 00:04:20,000
+Và bây giờ, khi điều đó đã hoàn tất,
+
+105
+00:04:20,000 --> 00:04:21,000
+chúng ta hãy tiến hành
+
+106
+00:04:21,000 --> 00:04:24,000
+và hoàn tất quy trình bằng cách quay lại các tệp.
+
+107
+00:04:24,000 --> 00:04:26,000
+Hãy xem những thay đổi đã được thực hiện
+
+108
+00:04:26,000 --> 00:04:28,000
+hoặc chưa được thực hiện đối với README.
+
+109
+00:04:28,000 --> 00:04:30,000
+Vì vậy, tôi sẽ nhấp vào đó,
+
+110
+00:04:30,000 --> 00:04:31,000
+đưa tôi đến xem trước.
+
+111
+00:04:31,000 --> 00:04:33,000
+Tôi muốn xem xét nội dung.
+
+112
+00:04:33,000 --> 00:04:35,000
+Và khi tôi ở đây trong nội dung,
+
+113
+00:04:35,000 --> 00:04:37,000
+hãy lưu ý rằng dòng tôi đã thêm
+
+114
+00:04:37,000 --> 00:04:41,000
+vào tệp README đó giờ đã biến mất.
+
+115
+00:04:41,000 --> 00:04:42,000
+Vì vậy, như bạn đã thấy,
+
+116
+00:04:42,000 --> 00:04:46,000
+đây là cách Azure DevOps sử dụng Git
+
+117
+00:04:46,000 --> 00:04:48,000
+để hiển thị các commit trong kho lưu trữ của bạn
+
+118
+00:04:48,000 --> 00:04:51,000
+và cách bạn có thể sau đó xem xét
+
+119
+00:04:51,000 --> 00:04:54,000
+các commit đó để điều tra những gì đã xảy ra,
+
+120
+00:04:54,000 --> 00:04:55,000
+nó đã xảy ra như thế nào,
+
+121
+00:04:55,000 --> 00:04:57,000
+ai đã thực hiện các thay đổi.
+
+122
+00:04:57,000 --> 00:04:58,000
+Và sau đó, nếu bạn cần,
+
+123
+00:04:58,000 --> 00:05:01,000
+bạn luôn có thể hoàn tác bất kỳ thay đổi nào đối với mã của mình.

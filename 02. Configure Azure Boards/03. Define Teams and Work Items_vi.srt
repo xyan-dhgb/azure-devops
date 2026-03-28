@@ -1,0 +1,359 @@
+1
+00:00:02,000 --> 00:00:08,000
+Trong bài học này, chúng ta sẽ tạo bảng DevOps đầu tiên cho dự án, và chúng ta cũng sẽ
+
+2
+00:00:08,000 --> 00:00:13,000
+xác định những người sẽ làm việc triển khai mã này.
+
+3
+00:00:13,000 --> 00:00:19,000
+Vì vậy, chúng ta sẽ bắt đầu bằng cách đăng nhập vào DevOps, điều hướng đến tổ chức của chúng ta nếu cần.
+
+4
+00:00:19,000 --> 00:00:22,000
+Và sau đó trong các dự án, chúng ta sẽ có một dự án đã bắt đầu.
+
+5
+00:00:22,000 --> 00:00:27,000
+Chúng ta có thể nhấp vào đó và sau đó đi sâu vào chi tiết của dự án đó.
+
+6
+00:00:27,000 --> 00:00:34,000
+Bây giờ, trước khi chúng ta bắt đầu cấu hình bảng và xác định các mục công việc sẽ được thực hiện trên
+
+7
+00:00:34,000 --> 00:00:38,000
+dự án này, hãy xác định ai sẽ là thành viên của dự án.
+
+8
+00:00:38,000 --> 00:00:43,000
+Vì vậy, ở đây trong phần tóm tắt dự án của bạn có một nút mời lớn.
+
+9
+00:00:43,000 --> 00:00:45,000
+Và từ đây, nó rất đơn giản.
+
+10
+00:00:45,000 --> 00:00:49,000
+Hiện tại, trong hầu hết các bản triển khai Azure, bạn chỉ cần tìm kiếm người dùng.
+
+11
+00:00:49,000 --> 00:00:50,000
+Bạn chỉ cần bắt đầu gõ tên.
+
+12
+00:00:50,000 --> 00:00:53,000
+Bạn thậm chí có thể nhập nhóm.
+
+13
+00:00:53,000 --> 00:00:56,000
+Và điều này sẽ tìm kiếm trong cơ sở dữ liệu Active Directory của bạn.
+
+14
+00:00:56,000 --> 00:00:59,000
+Và bạn sẽ nhập nhanh chóng các nhóm hoặc người dùng đó.
+
+15
+00:00:59,000 --> 00:01:03,000
+Bạn chỉ cần thêm họ vào nhóm MacGuffin, nhóm dự án này.
+
+16
+00:01:03,000 --> 00:01:07,000
+Nhưng đôi khi bạn sẽ hợp tác với những người bên ngoài tổ chức của bạn.
+
+17
+00:01:07,000 --> 00:01:16,000
+Và trong trường hợp đó, tất cả những gì bạn phải làm là gõ địa chỉ email của họ, chẳng hạn như dev one tại likeaboss
+
+18
+00:01:16,000 --> 00:01:18,000
+learning.com.
+
+19
+00:01:18,000 --> 00:01:23,000
+Và sau khi bạn nhập xong, bạn sẽ thấy thông báo nhỏ này ở đây.
+
+20
+00:01:23,000 --> 00:01:26,000
+Bạn đang mời người dùng từ bên ngoài thư mục của bạn.
+
+21
+00:01:26,000 --> 00:01:27,000
+Nó sẽ cần bạn nhấp.
+
+22
+00:01:27,000 --> 00:01:31,000
+Người dùng đó sẽ cần nhấp vào email mời của họ để có thể truy cập tổ chức.
+
+23
+00:01:31,000 --> 00:01:37,000
+Vì vậy, ổn thôi, nhấp vào thêm và bạn sẽ thêm địa chỉ email đó vào nhóm.
+
+24
+00:01:37,000 --> 00:01:41,000
+Vì vậy, sau khi bạn hoàn tất việc mời, bạn sẽ thấy nó sẽ đưa bạn trở lại tóm tắt dự án.
+
+25
+00:01:41,000 --> 00:01:45,000
+Và bạn có thể cứ làm như vậy để thêm người dùng bổ sung.
+
+26
+00:01:45,000 --> 00:01:47,000
+Vì vậy, tôi sẽ thêm một người dùng bổ sung.
+
+27
+00:01:47,000 --> 00:01:51,000
+Bạn có thể thêm người dùng bổ sung nếu bạn muốn.
+
+28
+00:01:51,000 --> 00:01:54,000
+Tôi khuyên bạn nên thêm ít nhất một người, nhưng chỉ cần thiết lập một hoặc hai người dùng.
+
+29
+00:01:55,000 --> 00:01:58,000
+Hoặc bạn có thể giữ riêng cho mình và bạn có thể giao tất cả các tác vụ công việc cho mình.
+
+30
+00:01:58,000 --> 00:02:04,000
+Nhưng tôi sẽ bắt đầu với một nhóm ba người, bao gồm cả bản thân tôi trong nhóm đó.
+
+31
+00:02:04,000 --> 00:02:10,000
+Vì vậy, hãy lưu ý ở đây, khi tôi bắt đầu gõ một địa chỉ có trong thư mục likeaboss learning.com của tôi, thì
+
+32
+00:02:10,000 --> 00:02:15,000
+nó sẽ hiển thị và tôi có thể nhấp và chọn rồi thêm.
+
+33
+00:02:15,000 --> 00:02:20,000
+Và khi tôi xong, nó sẽ đưa tôi trở lại phần tóm tắt dự án.
+
+34
+00:02:20,000 --> 00:02:23,000
+Vì vậy, mọi thứ khá đơn giản từ trang tóm tắt.
+
+35
+00:02:23,000 --> 00:02:27,000
+Nếu bạn cần, bạn có thể cuộn xuống cuối trang.
+
+36
+00:02:27,000 --> 00:02:32,000
+Và bên dưới ô nhỏ này, bạn sẽ thấy các thành viên của nhóm.
+
+37
+00:02:32,000 --> 00:02:34,000
+Vì vậy, đây là các thành viên của nhóm trong dự án.
+
+38
+00:02:34,000 --> 00:02:35,000
+Có tôi.
+
+39
+00:02:35,000 --> 00:02:40,000
+Có người tôi đã mời, và có người tôi đã thêm từ thư mục nội bộ mà tôi đã thiết lập.
+
+40
+00:02:40,000 --> 00:02:40,000
+Vì vậy, bây giờ là lúc để chuyển đến các bảng và bắt đầu cấu hình bảng đầu tiên của chúng ta.
+
+41
+00:02:40,000 --> 00:02:45,000
+Vì vậy, tôi sẽ nhấp vào bảng để nó mở rộng tất cả các mục con dưới bảng.
+
+42
+00:02:45,000 --> 00:02:51,000
+Và nó sẽ đưa tôi đến tab mục công việc ở đây.
+
+43
+00:02:51,000 --> 00:02:55,000
+Hoặc những gì đôi khi được gọi là ngăn làm việc.
+
+44
+00:02:55,000 --> 00:02:58,000
+Vì vậy, từ đây ở phía bên phải, bạn sẽ thấy danh sách các mục công việc.
+
+45
+00:02:58,000 --> 00:03:04,000
+Kết thúc.
+
+46
+00:03:04,000 --> 00:03:09,000
+Một lần nữa, đây chỉ là danh sách việc cần làm "tuyệt vời" của bạn cho công việc cần được thực hiện để đưa ứng dụng này ra
+
+47
+00:03:09,000 --> 00:03:09,000
+khỏi cửa.
+
+48
+00:03:10,000 --> 00:03:16,000
+Bây giờ, khi chúng ta nhấp vào bảng, nó sẽ đưa chúng ta đến thành phần đầu tiên trong bảng Azure của chúng ta và đó là công việc
+
+49
+00:03:16,000 --> 00:03:16,000
+của nó.
+
+50
+00:03:16,000 --> 00:03:22,000
+Nhưng chúng ta sẽ bắt đầu ở đây và bắt đầu xây dựng bảng của mình bằng cách nhấp vào cái đó ngay tại đây.
+
+51
+00:03:22,000 --> 00:03:23,000
+Bảng.
+
+52
+00:03:23,000 --> 00:03:30,000
+Bây giờ điều này mang lại cho chúng ta bảng, bảng nhóm MacGuffin, và chúng ta thấy ba mục là một phần của
+
+53
+00:03:30,000 --> 00:03:36,000
+quy trình làm việc cơ bản: việc cần làm, đang làm và đã xong.
+
+54
+00:03:36,000 --> 00:03:39,000
+Bạn nghĩ bạn sẽ nhấp vào đâu?
+
+55
+00:03:39,000 --> 00:03:40,000
+Bạn sẽ nhấp vào đó.
+
+56
+00:03:40,000 --> 00:03:44,000
+Bạn sẽ nhấp vào mục mới và bạn sẽ bắt đầu xây dựng danh sách việc cần làm "tuyệt vời" của mình.
+
+57
+00:03:44,000 --> 00:03:52,000
+Vì vậy, tôi sẽ nhấp vào đó và tất cả những gì tôi sẽ nhập ở đây chỉ là một mục công việc rất đơn giản.
+
+58
+00:03:52,000 --> 00:03:54,000
+Và chúng ta sẽ gọi nó là Tạo quy trình làm việc git.
+
+59
+00:03:56,000 --> 00:04:02,000
+Khi bạn hoàn tất, tất cả những gì bạn phải làm là nhấn enter và sau đó bạn thấy rằng bạn có thêm một chút thông tin.
+
+60
+00:04:02,000 --> 00:04:09,000
+Một số thông tin mặc định được thêm vào mục này xuất hiện trong cột việc cần làm.
+
+61
+00:04:09,000 --> 00:04:15,000
+Vì vậy, những gì bạn đang xây dựng ở đây trong việc cần làm, đang làm, đã xong là một phiên bản rất đơn giản của bảng Kanban.
+
+62
+00:04:15,000 --> 00:04:20,000
+Và nếu bạn không quen với thuật ngữ Kanban, thì tôi gợi ý bạn nên tìm kiếm nhanh trên Google.
+
+63
+00:04:20,000 --> 00:04:26,000
+Nhưng để tiết kiệm thời gian tìm kiếm đó, tôi chỉ nói với bạn rằng bảng Kanban chỉ là một cách trực quan để
+
+64
+00:04:26,000 --> 00:04:31,000
+biểu diễn công việc mà một nhóm hoặc một tổ chức đang thực hiện.
+
+65
+00:04:31,000 --> 00:04:37,000
+Vì vậy, thẻ này, hoặc ghi chú dán này, là đại diện cho công việc cần được thực hiện.
+
+66
+00:04:37,000 --> 00:04:40,000
+Nếu chúng ta di chuyển nó sang đây, thì chúng ta đang làm việc đó.
+
+67
+00:04:40,000 --> 00:04:46,000
+Và nếu xong, chúng ta đã hoàn thành nhiệm vụ, mục hoặc mục tiêu đó.
+
+68
+00:04:46,000 --> 00:04:51,000
+Bạn không cần sử dụng các phiên bản kỹ thuật số của bảng Kanban để giúp bạn hình dung công việc đang được
+
+69
+00:04:51,000 --> 00:04:51,000
+thực hiện.
+
+70
+00:04:51,000 --> 00:04:55,000
+Trên thực tế, tôi cá nhân tôi sử dụng chúng mọi lúc trên bảng trắng.
+
+71
+00:04:55,000 --> 00:04:58,000
+Tôi viết ra mọi thứ và tôi có ba cột: việc cần làm, đang làm và đã xong.
+
+72
+00:04:58,000 --> 00:05:05,000
+Đó là cách tôi theo dõi những bài học nào tôi muốn tạo hoặc những kịch bản nào tôi muốn làm việc
+
+73
+00:05:05,000 --> 00:05:08,000
+để tôi sẵn sàng ghi âm bài học tiếp theo.
+
+74
+00:05:08,000 --> 00:05:13,000
+Vì vậy, điều duy nhất khác chúng ta sẽ làm trong thời gian này với mục này.
+
+75
+00:05:13,000 --> 00:05:16,000
+Mục việc cần làm này là chúng ta sẽ nhấp vào dấu ba chấm ở đây.
+
+76
+00:05:16,000 --> 00:05:19,000
+Và điều đó giúp chúng ta mở mục.
+
+77
+00:05:19,000 --> 00:05:22,000
+Và đây là nơi chúng ta có thể thêm một số thông tin tùy chọn.
+
+78
+00:05:22,000 --> 00:05:26,000
+Vì vậy, bạn có thể thêm thông tin thảo luận.
+
+79
+00:05:26,000 --> 00:05:28,000
+Bạn có thể thêm hoặc xem lịch sử.
+
+80
+00:05:28,000 --> 00:05:29,000
+Bạn có thể thêm liên kết.
+
+81
+00:05:29,000 --> 00:05:31,000
+Bạn thậm chí có thể thêm tệp.
+
+82
+00:05:31,000 --> 00:05:37,000
+Vì vậy, nếu bạn có một sơ đồ hoặc một bản vẽ giúp xác định nhiệm vụ này, bạn chắc chắn có thể làm như vậy.
+
+83
+00:05:37,000 --> 00:05:42,000
+Nhấp lại vào chi tiết ở đây ở dưới cùng bên phải và chúng ta sẽ thêm một mô tả nhanh ở đây.
+
+84
+00:05:42,000 --> 00:05:47,000
+Một cái gì đó tương tự như sử dụng một hệ thống kiểm soát phiên bản phân tán, đại loại như vậy.
+
+85
+00:05:47,000 --> 00:05:53,000
+Vì vậy, khi bạn gõ xong, hãy lưu và đóng, và nó sẽ đưa bạn trở lại bảng.
+
+86
+00:05:53,000 --> 00:06:01,000
+Và sau đó bạn có thể rửa, súc và lặp lại bằng cách thêm các mục mới vào danh sách việc cần làm cơ bản của bạn.
+
+87
+00:06:01,000 --> 00:06:02,000
+Đó là tất cả cho bây giờ.
+
+88
+00:06:02,000 --> 00:06:09,000
+Chúng ta đã xác định ai sẽ làm việc trong dự án của chúng ta, và chúng ta đã bắt đầu xác định các mục công việc
+
+89
+00:06:09,000 --> 00:06:12,000
+cần được thực hiện cho dự án đó.
+
+90
+00:06:12,000 --> 00:06:14,000
+Chúng ta đã có một khởi đầu tốt với Azure boards.

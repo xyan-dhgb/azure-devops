@@ -1,0 +1,272 @@
+1
+00:00:00,000 --> 00:00:02,000
+(air whooshing)
+
+2
+00:00:02,000 --> 00:00:04,000
+Instructor: When you are merging branches
+
+3
+00:00:04,000 --> 00:00:06,000
+into the master, it's always good practice
+
+4
+00:00:06,000 --> 00:00:09,000
+to delete those branches when you are performing
+
+5
+00:00:09,000 --> 00:00:11,000
+the poll request, and so we'll walk
+
+6
+00:00:11,000 --> 00:00:13,000
+through that workflow right here.
+
+7
+00:00:13,000 --> 00:00:17,000
+I'm going to use the MacGuffin repo, in this example here.
+
+8
+00:00:17,000 --> 00:00:20,000
+This is our stripped-down, bare-bones, (chuckles)
+
+9
+00:00:20,000 --> 00:00:23,000
+nothing-in-it repository, and what I'll do
+
+10
+00:00:23,000 --> 00:00:27,000
+with the master is I'm gonna create a dev branch.
+
+11
+00:00:27,000 --> 00:00:29,000
+So I'll just click on the dropdown here.
+
+12
+00:00:29,000 --> 00:00:31,000
+I'm gonna create a new branch,
+
+13
+00:00:31,000 --> 00:00:33,000
+and I'll call it Dev because this is the branch
+
+14
+00:00:33,000 --> 00:00:36,000
+I'm gonna use to add new files and features.
+
+15
+00:00:36,000 --> 00:00:39,000
+So macguffin/vcdev.
+
+16
+00:00:39,000 --> 00:00:41,000
+That's fine, based on the master,
+
+17
+00:00:41,000 --> 00:00:43,000
+and I'll create the branch.
+
+18
+00:00:43,000 --> 00:00:46,000
+So I'm experimenting around in this new branch,
+
+19
+00:00:46,000 --> 00:00:50,000
+and I will add a new file to this branch,
+
+20
+00:00:50,000 --> 00:00:53,000
+and I'll just add another Markdown file.
+
+21
+00:00:54,000 --> 00:00:56,000
+So I've got the new file name here
+
+22
+00:00:56,000 --> 00:00:59,000
+newfeatures.md and Create,
+
+23
+00:00:59,000 --> 00:01:02,000
+and this is the file that I can edit in the browser.
+
+24
+00:01:02,000 --> 00:01:03,000
+So there's the contents,
+
+25
+00:01:03,000 --> 00:01:05,000
+and I can do something like add a heading.
+
+26
+00:01:07,000 --> 00:01:09,000
+So here's my new file. Here's my new code.
+
+27
+00:01:09,000 --> 00:01:11,000
+You can, of course, stop the playback
+
+28
+00:01:11,000 --> 00:01:14,000
+and type whatever you want into the file.
+
+29
+00:01:14,000 --> 00:01:17,000
+I'm borrowing an idea from "Silicon Valley,"
+
+30
+00:01:17,000 --> 00:01:22,000
+the show, trying to create an app that identifies hot dogs.
+
+31
+00:01:22,000 --> 00:01:25,000
+In any event, we're ready to now do the commit,
+
+32
+00:01:25,000 --> 00:01:27,000
+and we've added some new features.
+
+33
+00:01:27,000 --> 00:01:29,000
+The branch name is this.
+
+34
+00:01:29,000 --> 00:01:30,000
+We'll do the commit.
+
+35
+00:01:31,000 --> 00:01:34,000
+After the commit, we're ready to create a poll request.
+
+36
+00:01:34,000 --> 00:01:37,000
+So we go over to Poll Requests,
+
+37
+00:01:37,000 --> 00:01:39,000
+and I'm ready to create this poll request.
+
+38
+00:01:39,000 --> 00:01:40,000
+So there's the file.
+
+39
+00:01:40,000 --> 00:01:42,000
+There's the changes to the file,
+
+40
+00:01:42,000 --> 00:01:45,000
+and as you've seen previously, you can add reviewers,
+
+41
+00:01:45,000 --> 00:01:48,000
+attach it to a work item and then here,
+
+42
+00:01:48,000 --> 00:01:49,000
+you can create a draft if you want to,
+
+43
+00:01:49,000 --> 00:01:51,000
+or you can just go ahead and click Create
+
+44
+00:01:51,000 --> 00:01:53,000
+to create the poll request.
+
+45
+00:01:53,000 --> 00:01:55,000
+So now from the Poll Request page,
+
+46
+00:01:55,000 --> 00:01:57,000
+let's do just a little bit of project management,
+
+47
+00:01:57,000 --> 00:02:00,000
+and this time we can even come back here.
+
+48
+00:02:00,000 --> 00:02:03,000
+It doesn't have to be done right at the moment
+
+49
+00:02:03,000 --> 00:02:06,000
+that it has been created, but you can attach it
+
+50
+00:02:06,000 --> 00:02:09,000
+or associate it with a particular work item here,
+
+51
+00:02:09,000 --> 00:02:13,000
+and that is going to be a very real-world example.
+
+52
+00:02:13,000 --> 00:02:14,000
+So we've attached it to this work item,
+
+53
+00:02:14,000 --> 00:02:18,000
+then when I click Complete and do the merge,
+
+54
+00:02:18,000 --> 00:02:21,000
+I can complete the associated work item after merging,
+
+55
+00:02:21,000 --> 00:02:23,000
+and this one is also significant,
+
+56
+00:02:23,000 --> 00:02:26,000
+delete this branch after the merge.
+
+57
+00:02:26,000 --> 00:02:30,000
+So when I do that, it keeps my repositories neat
+
+58
+00:02:30,000 --> 00:02:35,000
+and tidy and ready for the next branch creation.
+
+59
+00:02:35,000 --> 00:02:40,000
+In fact, if you'll notice, if I go back to Files here
+
+60
+00:02:40,000 --> 00:02:43,000
+and then in Files, I click on the master dropdown,
+
+61
+00:02:43,000 --> 00:02:47,000
+notice that I don't have a laundry list
+
+62
+00:02:47,000 --> 00:02:50,000
+of branches that can potentially confuse me.
+
+63
+00:02:50,000 --> 00:02:51,000
+I just have the master.
+
+64
+00:02:51,000 --> 00:02:54,000
+I have this new file that's been added
+
+65
+00:02:54,000 --> 00:02:56,000
+to my master repository and again,
+
+66
+00:02:56,000 --> 00:02:59,000
+I'm ready for my next change to my repo.
+
+67
+00:02:59,000 --> 00:03:01,000
+Azure DevOps even reminds us
+
+68
+00:03:01,000 --> 00:03:04,000
+with a big message at the top of this page.
+

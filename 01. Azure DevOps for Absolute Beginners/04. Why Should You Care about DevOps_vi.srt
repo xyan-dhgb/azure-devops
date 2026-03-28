@@ -1,0 +1,539 @@
+1
+00:00:02,000 --> 00:00:04,000
+: Như chúng ta đã thảo luận trước đây
+
+2
+00:00:04,000 --> 00:00:07,000
+rằng thuật ngữ DevOps là sự kết hợp
+
+3
+00:00:07,000 --> 00:00:10,000
+của hai từ "development" (phát triển) và "operations" (vận hành).
+
+4
+00:00:10,000 --> 00:00:14,000
+Nhưng điều tôi muốn truyền tải trong bài học này là nó không hề
+
+5
+00:00:14,000 --> 00:00:19,000
+theo bất kỳ cách nào chỉ là một từ thông dụng đã lan truyền trong ngành IT.
+
+6
+00:00:20,000 --> 00:00:24,000
+Thực hành DevOps có những lợi ích rất có thể định lượng được,
+
+7
+00:00:24,000 --> 00:00:27,000
+về mặt kỹ thuật và kinh doanh.
+
+8
+00:00:27,000 --> 00:00:29,000
+Và trên thực tế, tôi sẽ đính kèm một tài liệu
+
+9
+00:00:29,000 --> 00:00:32,000
+cùng với bài học này để bạn có thể nghiên cứu thêm
+
+10
+00:00:32,000 --> 00:00:34,000
+về việc định lượng chính xác đó,
+
+11
+00:00:34,000 --> 00:00:37,000
+DevOps thực sự giúp ích như thế nào.
+
+12
+00:00:37,000 --> 00:00:39,000
+Ngoài ra, như chúng ta đã đề cập trước đây,
+
+13
+00:00:39,000 --> 00:00:43,000
+nó có nghĩa là một sự chuyển đổi từ cấu trúc phát hành tập trung
+
+14
+00:00:43,000 --> 00:00:47,000
+về mã nguồn của bạn sang quy trình phát hành thích ứng,
+
+15
+00:00:47,000 --> 00:00:51,000
+mà lần lượt dẫn đến chu kỳ phát triển ngắn hơn,
+
+16
+00:00:51,000 --> 00:00:55,000
+tần suất triển khai tăng lên và thời gian đưa ra thị trường nhanh hơn.
+
+17
+00:00:55,000 --> 00:00:58,000
+Nhưng đây là câu hỏi cốt lõi của bài học này:
+
+18
+00:00:58,000 --> 00:01:01,000
+Tại sao bạn nên quan tâm đến điều này?
+
+19
+00:01:01,000 --> 00:01:04,000
+Chà, thứ nhất, bởi vì, như tôi đã đề cập, nó đã được chứng minh.
+
+20
+00:01:04,000 --> 00:01:07,000
+Vì vậy, có nhiều nghiên cứu đã được thực hiện
+
+21
+00:01:07,000 --> 00:01:11,000
+kéo dài nhiều năm đã theo dõi các tổ chức
+
+22
+00:01:11,000 --> 00:01:14,000
+đã chuyển đổi sang thực hành DevOps,
+
+23
+00:01:14,000 --> 00:01:18,000
+và kết quả là họ triển khai các thay đổi nhiều hơn 10 lần, 20 lần,
+
+24
+00:01:18,000 --> 00:01:22,000
+30 lần và với thời gian chờ đợi ngắn hơn,
+
+25
+00:01:22,000 --> 00:01:25,000
+đôi khi là gấp 100 lần hoặc hơn.
+
+26
+00:01:25,000 --> 00:01:27,000
+Vì vậy, hãy ghi nhớ điều đó.
+
+27
+00:01:27,000 --> 00:01:28,000
+Những gì bạn đang học
+
+28
+00:01:28,000 --> 00:01:31,000
+trong khóa học này không chỉ là một từ thông dụng
+
+29
+00:01:31,000 --> 00:01:36,000
+mà là một phương pháp thực hành có giá trị thực tế có thể đo lường được
+
+30
+00:01:36,000 --> 00:01:38,000
+đối với các doanh nghiệp áp dụng các phương pháp này.
+
+31
+00:01:38,000 --> 00:01:40,000
+Lý do thứ hai bạn nên quan tâm
+
+32
+00:01:40,000 --> 00:01:42,000
+là vì nó giúp cuộc sống của bạn dễ dàng hơn.
+
+33
+00:01:42,000 --> 00:01:44,000
+Nếu bạn đang làm việc trực tiếp
+
+34
+00:01:44,000 --> 00:01:46,000
+trong lĩnh vực phát triển hoặc vận hành
+
+35
+00:01:46,000 --> 00:01:49,000
+và bạn không sử dụng DevOps, hy vọng,
+
+36
+00:01:49,000 --> 00:01:52,000
+bạn có thể sử dụng khóa học này để cung cấp thông tin cho một cuộc thảo luận
+
+37
+00:01:52,000 --> 00:01:55,000
+để giúp dẫn dắt sự thay đổi trong tổ chức của bạn.
+
+38
+00:01:55,000 --> 00:01:58,000
+Và nếu bạn có, bạn có lẽ đã hiểu rằng công nghệ
+
+39
+00:01:58,000 --> 00:02:01,000
+và đặc biệt là việc triển khai mã nguồn
+
+40
+00:02:01,000 --> 00:02:04,000
+là động lực thúc đẩy doanh nghiệp của bạn,
+
+41
+00:02:04,000 --> 00:02:06,000
+đó là một môi trường áp lực cao.
+
+42
+00:02:06,000 --> 00:02:08,000
+Nếu mã nguồn gây ra sự cố,
+
+43
+00:02:08,000 --> 00:02:10,000
+dù là bên ngoài hay cho khách hàng của bạn,
+
+44
+00:02:10,000 --> 00:02:13,000
+nó có thể dẫn đến sự sụp đổ của doanh nghiệp.
+
+45
+00:02:13,000 --> 00:02:15,000
+Điều đó có thể dẫn đến tình trạng kiệt sức nghề nghiệp,
+
+46
+00:02:15,000 --> 00:02:17,000
+môi trường có rủi ro cao đó.
+
+47
+00:02:17,000 --> 00:02:19,000
+DevOps giảm công việc không theo kế hoạch,
+
+48
+00:02:19,000 --> 00:02:23,000
+tăng cường mối quan hệ giữa những người lao động,
+
+49
+00:02:23,000 --> 00:02:24,000
+môi trường hợp tác đó,
+
+50
+00:02:24,000 --> 00:02:26,000
+và kết quả của hai điều này,
+
+51
+00:02:26,000 --> 00:02:28,000
+nó làm giảm căng thẳng trong công việc.
+
+52
+00:02:28,000 --> 00:02:30,000
+Nhưng có lẽ lý do quan trọng nhất
+
+53
+00:02:30,000 --> 00:02:33,000
+khiến bạn nên quan tâm
+
+54
+00:02:33,000 --> 00:02:35,000
+là đây là một kỹ năng có nhu cầu cao.
+
+55
+00:02:35,000 --> 00:02:37,000
+Các công ty khác, họ đã thấy
+
+56
+00:02:37,000 --> 00:02:39,000
+những giá trị có thể đo lường được của DevOps,
+
+57
+00:02:39,000 --> 00:02:42,000
+và do đó, nó đã trở thành tiêu chuẩn
+
+58
+00:02:42,000 --> 00:02:44,000
+và nó đặc biệt được sử dụng bởi các công ty lớn
+
+59
+00:02:44,000 --> 00:02:47,000
+phải liên tục phát hành phần mềm.
+
+60
+00:02:47,000 --> 00:02:48,000
+Tôi đang nói về điều gì ở đây?
+
+61
+00:02:48,000 --> 00:02:50,000
+Ai đang sử dụng DevOps?
+
+62
+00:02:50,000 --> 00:02:51,000
+Hãy xem xét một vài ví dụ
+
+63
+00:02:51,000 --> 00:02:55,000
+về một số công ty mà bạn có thể đã từng nghe nói đến.
+
+64
+00:02:55,000 --> 00:02:57,000
+Ví dụ đầu tiên, và có lẽ là ví dụ nổi tiếng nhất
+
+65
+00:02:57,000 --> 00:03:00,000
+trong thế giới DevOps là Amazon.
+
+66
+00:03:00,000 --> 00:03:03,000
+Amazon sử dụng công cụ DevOps của riêng mình.
+
+67
+00:03:03,000 --> 00:03:05,000
+Nếu bạn đã từng nghe nói về AWS, đó là một công cụ khác
+
+68
+00:03:05,000 --> 00:03:09,000
+hoặc một bộ công cụ có thể được sử dụng cùng với AWS,
+
+69
+00:03:09,000 --> 00:03:13,000
+Amazon Web Services, để triển khai các phương pháp DevOps.
+
+70
+00:03:13,000 --> 00:03:16,000
+Dù sao đi nữa, Amazon không phải lúc nào cũng vậy,
+
+71
+00:03:16,000 --> 00:03:18,000
+họ không phải lúc nào cũng có AWS.
+
+72
+00:03:18,000 --> 00:03:20,000
+Họ từng chạy trên các máy chủ chuyên dụng.
+
+73
+00:03:20,000 --> 00:03:23,000
+Vì vậy, kết quả của sự chuyển đổi sang DevOps
+
+74
+00:03:23,000 --> 00:03:26,000
+và thứ được gọi là quản lý dự án linh hoạt,
+
+75
+00:03:26,000 --> 00:03:29,000
+và chúng ta sẽ nói thêm về điều đó khi tiếp tục,
+
+76
+00:03:29,000 --> 00:03:33,000
+bây giờ người ta nói rằng họ triển khai mã nguồn mới
+
+77
+00:03:33,000 --> 00:03:35,000
+cứ sau 12 giây.
+
+78
+00:03:35,000 --> 00:03:37,000
+Một công ty khác được hưởng lợi rất nhiều
+
+79
+00:03:37,000 --> 00:03:39,000
+từ DevOps là Netflix.
+
+80
+00:03:39,000 --> 00:03:42,000
+Như bạn có thể biết, họ đã phát triển
+
+81
+00:03:42,000 --> 00:03:44,000
+từ một công ty chuyên gửi DVD
+
+82
+00:03:44,000 --> 00:03:46,000
+và khiến Blockbuster phá sản
+
+83
+00:03:46,000 --> 00:03:49,000
+sang truyền phát video qua web.
+
+84
+00:03:49,000 --> 00:03:51,000
+Và một khi họ thực hiện bước chuyển đổi này
+
+85
+00:03:51,000 --> 00:03:56,000
+từ gửi các sản phẩm vật lý sang gửi dữ liệu qua mạng,
+
+86
+00:03:56,000 --> 00:03:59,000
+tất nhiên, họ đã phải xây dựng một cơ sở hạ tầng khổng lồ
+
+87
+00:03:59,000 --> 00:04:02,000
+để mọi thứ hoạt động trơn tru.
+
+88
+00:04:02,000 --> 00:04:04,000
+Cơ sở hạ tầng đó dễ bị lỗi,
+
+89
+00:04:04,000 --> 00:04:07,000
+và nếu nó gặp sự cố, điều đó có nghĩa là doanh thu bị mất,
+
+90
+00:04:07,000 --> 00:04:09,000
+có nghĩa là mất hàng triệu đô la.
+
+91
+00:04:09,000 --> 00:04:11,000
+Vì vậy, một trong những điều họ đã làm với DevOps
+
+92
+00:04:11,000 --> 00:04:13,000
+là họ đã giúp đảm bảo
+
+93
+00:04:13,000 --> 00:04:16,000
+rằng dịch vụ của họ luôn hoạt động và sẵn sàng,
+
+94
+00:04:16,000 --> 00:04:19,000
+rằng bộ phim của bạn không bị dừng giữa chừng,
+
+95
+00:04:19,000 --> 00:04:23,000
+và nếu mọi người muốn xem tập mới nhất
+
+96
+00:04:23,000 --> 00:04:25,000
+của "Stranger Things" hoặc "Mind Hunter",
+
+97
+00:04:25,000 --> 00:04:28,000
+rằng tất cả lưu lượng truy cập đó sẽ không làm sập máy chủ của họ.
+
+98
+00:04:28,000 --> 00:04:30,000
+Một ví dụ nổi tiếng khác về sự chuyển đổi
+
+99
+00:04:30,000 --> 00:04:35,000
+từ thế giới không có DevOps sang thực hành DevOps là Nordstrom.
+
+100
+00:04:35,000 --> 00:04:39,000
+Trước DevOps, Nordstrom sử dụng phương pháp thác nước rất truyền thống
+
+101
+00:04:39,000 --> 00:04:41,000
+cho việc quản lý dự án và triển khai mã nguồn.
+
+102
+00:04:41,000 --> 00:04:44,000
+Và kết quả là, họ đã làm,
+
+103
+00:04:44,000 --> 00:04:46,000
+những gì cuối cùng họ làm là họ đã triển khai,
+
+104
+00:04:46,000 --> 00:04:48,000
+ví dụ, một ứng dụng di động.
+
+105
+00:04:48,000 --> 00:04:50,000
+Họ mất hai năm để triển khai ứng dụng di động.
+
+106
+00:04:50,000 --> 00:04:53,000
+Đến khi nó cuối cùng đến được tay người dùng,
+
+107
+00:04:53,000 --> 00:04:54,000
+nó đã lỗi thời
+
+108
+00:04:54,000 --> 00:04:57,000
+và họ phải bắt đầu lại từ đầu.
+
+109
+00:04:57,000 --> 00:04:59,000
+Vì vậy, điều đó quay trở lại vấn đề mà tôi đã xác định
+
+110
+00:04:59,000 --> 00:05:02,000
+trong bài học trước về việc, nó đi vào sản xuất,
+
+111
+00:05:02,000 --> 00:05:06,000
+mọi người báo cáo sự cố, và sau đó bạn lại quay về điểm xuất phát.
+
+112
+00:05:06,000 --> 00:05:07,000
+Vì vậy, nhóm ứng dụng di động của Nordstrom
+
+113
+00:05:07,000 --> 00:05:11,000
+thực sự dẫn đầu cuộc cách mạng DevOps của họ,
+
+114
+00:05:11,000 --> 00:05:14,000
+và kết quả là, số lượng lỗi đã giảm,
+
+115
+00:05:14,000 --> 00:05:17,000
+số lượng bản phát hành đã tăng từ khoảng một hoặc hai mỗi năm
+
+116
+00:05:17,000 --> 00:05:21,000
+lên một hoặc hai mỗi tháng, và quan trọng nhất,
+
+117
+00:05:21,000 --> 00:05:25,000
+Nordstrom đã sử dụng các phương pháp DevOps đó
+
+118
+00:05:25,000 --> 00:05:28,000
+trên tất cả các nhóm của họ, áp dụng văn hóa được cải thiện đó
+
+119
+00:05:28,000 --> 00:05:30,000
+trong toàn bộ tổ chức của họ.
+
+120
+00:05:30,000 --> 00:05:33,000
+Vì vậy, điểm mấu chốt của tất cả những điều này là nếu bạn đến
+
+121
+00:05:33,000 --> 00:05:36,000
+từ nền tảng phát triển và có thể viết mã,
+
+122
+00:05:36,000 --> 00:05:38,000
+đó là một kỹ năng rất có giá trị.
+
+123
+00:05:38,000 --> 00:05:41,000
+Cách mà mã nguồn sẽ đi ra thế giới,
+
+124
+00:05:41,000 --> 00:05:43,000
+trong tương lai, rất có thể,
+
+125
+00:05:44,000 --> 00:05:46,000
+sẽ tuân theo các phương pháp DevOps.
+
+126
+00:05:46,000 --> 00:05:47,000
+Nếu mặt khác bạn đến
+
+127
+00:05:47,000 --> 00:05:49,000
+từ nền tảng quản trị nhiều hơn
+
+128
+00:05:49,000 --> 00:05:52,000
+và đã thực hiện triển khai tại chỗ (on-premises deployments)
+
+129
+00:05:52,000 --> 00:05:55,000
+với mã nguồn từ một nhóm phát triển,
+
+130
+00:05:55,000 --> 00:05:59,000
+bạn sẽ thực sự muốn bảo vệ tương lai cho các kỹ năng của mình
+
+131
+00:05:59,000 --> 00:06:03,000
+bằng cách học các phương pháp của DevOps.
+
+132
+00:06:03,000 --> 00:06:06,000
+Và như đã đề cập, tôi có một tài liệu đính kèm
+
+133
+00:06:06,000 --> 00:06:08,000
+với bài học này, nơi bạn có thể tìm thấy các liên kết
+
+134
+00:06:08,000 --> 00:06:11,000
+và đọc thêm nhiều thông tin về một số công ty
+
+135
+00:06:11,000 --> 00:06:14,000
+và các nghiên cứu điển hình mà tôi đã đề cập trong bài học này.

@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:04,000
+-: We'll start our look at Azure DevOps by looking at boards.
+
+2
+00:00:04,000 --> 00:00:07,000
+Boards are where teams will define the work
+
+3
+00:00:07,000 --> 00:00:08,000
+that needs to be done,
+
+4
+00:00:08,000 --> 00:00:10,000
+using definitions and frameworks
+
+5
+00:00:10,000 --> 00:00:13,000
+that integrate with most modern development teams.
+
+6
+00:00:13,000 --> 00:00:15,000
+It's all fairly straightforward stuff,
+
+7
+00:00:15,000 --> 00:00:17,000
+and if you're familiar with work management software,
+
+8
+00:00:17,000 --> 00:00:20,000
+like Jira or Ravetree, or with frameworks,
+
+9
+00:00:20,000 --> 00:00:21,000
+like Agile and Scrum,
+
+10
+00:00:21,000 --> 00:00:24,000
+you'll understand boards rather quickly.
+
+11
+00:00:24,000 --> 00:00:26,000
+And even if you're not familiar, that's okay.
+
+12
+00:00:26,000 --> 00:00:29,000
+I provide the necessary context as we continue.
+

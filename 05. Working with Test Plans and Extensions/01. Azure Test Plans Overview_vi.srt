@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:02,000
+: Chúc mừng, bạn đã sử dụng Azure DevOps
+
+2
+00:00:02,000 --> 00:00:05,000
+để xây dựng và triển khai mã.
+
+3
+00:00:05,000 --> 00:00:06,000
+Mặc dù không bắt buộc,
+
+4
+00:00:06,000 --> 00:00:09,000
+giờ bạn có thể cân nhắc sử dụng kế hoạch kiểm thử.
+
+5
+00:00:09,000 --> 00:00:11,000
+Như bạn có thể đoán vào thời điểm này của khóa học,
+
+6
+00:00:11,000 --> 00:00:13,000
+có rất nhiều kế hoạch kiểm thử
+
+7
+00:00:13,000 --> 00:00:16,000
+mà bạn có thể tích hợp vào quy trình làm việc của Azure DevOps.
+
+8
+00:00:16,000 --> 00:00:19,000
+Điểm khác biệt của chủ đề này so với các bài học trước
+
+9
+00:00:19,000 --> 00:00:23,000
+là bạn cần giấy phép kế hoạch kiểm thử để sử dụng thành phần này.
+
+10
+00:00:23,000 --> 00:00:25,000
+Hiện tại, có bản dùng thử 30 ngày
+
+11
+00:00:25,000 --> 00:00:28,000
+nhưng nếu bạn không muốn đăng ký giấy phép kế hoạch kiểm thử,
+
+12
+00:00:28,000 --> 00:00:31,000
+bạn có thể coi phần này như một tài liệu tham khảo
+
+13
+00:00:31,000 --> 00:00:33,000
+sẽ chỉ cho bạn hướng đi đúng đắn
+
+14
+00:00:33,000 --> 00:00:34,000
+khi đến lúc.
+
+15
+00:00:34,000 --> 00:00:36,000
+Khi tôi thực hiện các bản demo,
+
+16
+00:00:36,000 --> 00:00:39,000
+bạn cũng sẽ tìm hiểu thêm về các trường hợp sử dụng tiềm năng.
+
+17
+00:00:39,000 --> 00:00:40,000
+Vậy chúng ta bắt đầu thôi.

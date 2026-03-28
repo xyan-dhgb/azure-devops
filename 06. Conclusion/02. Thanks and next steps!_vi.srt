@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:02,000
+Giảng viên: Xin chúc mừng bạn đã hoàn thành
+
+2
+00:00:02,000 --> 00:00:03,000
+khóa học này.
+
+3
+00:00:03,000 --> 00:00:06,000
+Hãy dành thời gian để ăn mừng những thành tựu của mình
+
+4
+00:00:06,000 --> 00:00:09,000
+theo bất kỳ cách nào có ý nghĩa đối với bạn.
+
+5
+00:00:09,000 --> 00:00:12,000
+Chúng ta đã bao quát nhiều nội dung, đủ để quản lý
+
+6
+00:00:12,000 --> 00:00:15,000
+và triển khai các ứng dụng trong môi trường DevOps,
+
+7
+00:00:15,000 --> 00:00:19,000
+nhưng chúng ta mới chỉ lướt qua bề nổi của những gì có thể làm được.
+
+8
+00:00:19,000 --> 00:00:22,000
+Chúng ta đã học, bạn đã học, về boards, repos,
+
+9
+00:00:22,000 --> 00:00:25,000
+pipelines và test plans, nhưng khi tiếp tục,
+
+10
+00:00:25,000 --> 00:00:28,000
+hãy nhớ rằng DevOps là một framework,
+
+11
+00:00:28,000 --> 00:00:30,000
+và nó có thể sử dụng nhiều công cụ.
+
+12
+00:00:30,000 --> 00:00:33,000
+Khi bạn áp dụng DevOps cho nhóm của mình,
+
+13
+00:00:33,000 --> 00:00:37,000
+bạn có thể gặp các công cụ và thuật ngữ như Docker,
+
+14
+00:00:37,000 --> 00:00:42,000
+Jenkins, Maven, Kubernetes, NuGet, Node.js,
+
+15
+00:00:42,000 --> 00:00:46,000
+Terraform, Salt, Chef, Ansible, Puppet.
+
+16
+00:00:46,000 --> 00:00:47,000
+Bạn đã hình dung ra rồi đấy.
+
+17
+00:00:47,000 --> 00:00:49,000
+Danh sách này còn kéo dài mãi mãi.
+
+18
+00:00:49,000 --> 00:00:52,000
+Điều này có thể gây choáng ngợp, nhưng tin tốt là
+
+19
+00:00:52,000 --> 00:00:54,000
+bạn giờ đã có nền tảng
+
+20
+00:00:54,000 --> 00:00:56,000
+để tiếp tục học hỏi của mình.
+
+21
+00:00:56,000 --> 00:00:59,000
+Vì vậy, bạn có thể sử dụng nền tảng này để bổ sung các công cụ
+
+22
+00:00:59,000 --> 00:01:03,000
+vào bộ công cụ, để đọc tài liệu về Docker,
+
+23
+00:01:03,000 --> 00:01:06,000
+chẳng hạn, và hiểu cách nó có thể phù hợp
+
+24
+00:01:06,000 --> 00:01:08,000
+vào hệ sinh thái DevOps.
+
+25
+00:01:08,000 --> 00:01:10,000
+Bạn thậm chí có thể muốn sử dụng nền tảng này
+
+26
+00:01:10,000 --> 00:01:14,000
+để theo đuổi chứng chỉ về Azure DevOps.
+
+27
+00:01:14,000 --> 00:01:16,000
+Tôi đã đính kèm một tài nguyên nữa
+
+28
+00:01:16,000 --> 00:01:18,000
+cho bài học này chứa thông tin
+
+29
+00:01:18,000 --> 00:01:20,000
+về nơi và cách bắt đầu.
+
+30
+00:01:20,000 --> 00:01:25,000
+Khi tôi ghi âm điều này, có 60.000 việc làm DevOps đang chờ
+
+31
+00:01:25,000 --> 00:01:28,000
+trên LinkedIn, và như tôi đã đề cập trong phần giới thiệu khóa học,
+
+32
+00:01:28,000 --> 00:01:31,000
+các công ty trên toàn thế giới đang hướng tới DevOps,
+
+33
+00:01:31,000 --> 00:01:32,000
+và có sự thiếu hụt nhân sự
+
+34
+00:01:32,000 --> 00:01:34,000
+hiểu về các công cụ và khái niệm này.
+
+35
+00:01:34,000 --> 00:01:38,000
+Nhân tiện, nếu tôi có thể trả lời bất kỳ câu hỏi nào bạn có,
+
+36
+00:01:38,000 --> 00:01:40,000
+tôi luôn sẵn sàng hỗ trợ các khóa học tôi giảng dạy.
+
+37
+00:01:40,000 --> 00:01:42,000
+Bạn có thể đăng câu hỏi lên mục Hỏi & Đáp
+
+38
+00:01:42,000 --> 00:01:45,000
+của khóa học, và bạn luôn có thể gửi email cho tôi
+
+39
+00:01:45,000 --> 00:01:48,000
+theo địa chỉ hiển thị trên màn hình.
+
+40
+00:01:48,000 --> 00:01:51,000
+Cuối cùng, hãy nhớ rằng việc chia sẻ đánh giá luôn là
+
+41
+00:01:51,000 --> 00:01:53,000
+lời cảm ơn tuyệt vời nhất mà một tác giả có thể nhận được.
+
+42
+00:01:53,000 --> 00:01:55,000
+Cảm ơn bạn đã theo dõi và chúc mọi điều tốt đẹp nhất
+
+43
+00:01:55,000 --> 00:01:57,000
+khi bạn tiếp tục hành trình DevOps của mình.
